@@ -8,125 +8,148 @@ Was aus dem Entwurf noch nicht bestätigt ist, steht in OFFENE_PRUEFSTELLEN.md.
 
 FILME = {
  "885716472": {
-  "title": "CVENT im Spark Frankfurt",
+  "title": "Eventfilm: CVENT im Spark, Frankfurt",
   "dur": "PT2M1S",
-  "len": "2:01"
+  "len": "2:01",
+  "date": "2023-11-17"
  },
  "1053796329": {
-  "title": "Sommerfest Gauditours Firmenevent",
+  "title": "Firmenevent: Sommerfest Gauditours, Frankfurt",
   "dur": "PT2M8S",
-  "len": "2:08"
+  "len": "2:08",
+  "date": "2025-02-05"
  },
  "1010291924": {
-  "title": "CommerzReal Hoteleröffnung",
+  "title": "Eventfilm: Hoteleröffnung CommerzReal",
   "dur": "PT2M8S",
-  "len": "2:08"
+  "len": "2:08",
+  "date": "2024-09-17"
  },
  "987127540": {
-  "title": "Brand USA – Gaia Lounge Frankfurt",
+  "title": "Eventfilm: Brand USA in der Gaia Lounge, Frankfurt",
   "dur": "PT1M4S",
-  "len": "1:04"
+  "len": "1:04",
+  "date": "2024-07-19"
  },
  "850891077": {
-  "title": "Eventfilm-Showreel",
+  "title": "Eventfilm-Showreel – Mayorov Media Frankfurt",
   "dur": "PT0M37S",
-  "len": "0:37"
+  "len": "0:37",
+  "date": "2023-08-02"
  },
  "1095708301": {
-  "title": "SER Summit",
+  "title": "Konferenzfilm: SER Summit 2025, Frankfurt",
   "dur": "PT2M30S",
-  "len": "2:30"
+  "len": "2:30",
+  "date": "2025-06-23"
  },
  "866799621": {
-  "title": "Investment Management Exhibition @ Steigenberger – Same Day Editing and Delivery",
+  "title": "Same-Day-Eventfilm: Investment Management Exhibition 2023, Frankfurt",
   "dur": "PT2M35S",
   "len": "2:35",
   "date": "2023-09-21"
  },
  "915282007": {
-  "title": "ESCRS Congress Frankfurt",
+  "title": "Kongressfilm: ESCRS Congress, Frankfurt",
   "dur": "PT2M44S",
-  "len": "2:44"
+  "len": "2:44",
+  "date": "2024-02-21"
  },
  "893516099": {
-  "title": "GITC – Gulf Investment and Technology Conference 2023",
+  "title": "Konferenzfilm: GITC – Gulf Investment and Technology Conference 2023",
   "dur": "PT3M23S",
-  "len": "3:23"
+  "len": "3:23",
+  "date": "2023-12-11"
  },
  "774902431": {
-  "title": "Commerzbank Innovation Summit",
+  "title": "Konferenzfilm: Commerzbank Innovation Summit",
   "dur": "PT2M51S",
-  "len": "2:51"
+  "len": "2:51",
+  "date": "2022-11-24"
  },
  "1163336941": {
-  "title": "Eigenkapitalforum mit Interviews",
+  "title": "Konferenzfilm mit Interviews: Eigenkapitalforum",
   "dur": "PT3M1S",
-  "len": "3:01"
+  "len": "3:01",
+  "date": "2026-02-09"
  },
  "846428069": {
-  "title": "Behind the Scenes: Event-Photography",
+  "title": "Behind the Scenes: Eventfotografie",
   "dur": "PT0M21S",
   "len": "0:21",
   "date": "2023-07-18"
  },
  "954359975": {
-  "title": "Geiger Recruiting (16:9)",
+  "title": "Recruitingfilm: Geiger – Ausbildung und Karriere (16:9)",
   "dur": "PT0M54S",
   "len": "0:54",
   "date": "2024-06-06"
  },
  "1064687077": {
-  "title": "Recruitingfilm Pflegefachkraft, Rheumazentrum RLP",
+  "title": "Recruitingfilm: Pflegefachkraft – Rheumazentrum RLP",
   "dur": "PT3M22S",
-  "len": "3:22"
+  "len": "3:22",
+  "date": "2025-03-11"
  },
  "937465825": {
-  "title": "Capcora Imagefilm",
+  "title": "Imagefilm: Capcora",
   "dur": "PT1M1S",
-  "len": "1:01"
+  "len": "1:01",
+  "date": "2024-04-21"
  },
  "769673585": {
-  "title": "Imagefilm GEW – Gewerkschaft Erziehung und Wissenschaft",
+  "title": "Imagefilm: GEW – Gewerkschaft Erziehung und Wissenschaft",
   "dur": "PT2M50S",
-  "len": "2:50"
+  "len": "2:50",
+  "date": "2022-11-10"
  },
  "769671330": {
-  "title": "Recruitingfilm Thinkport GmbH",
+  "title": "Recruitingfilm: Thinkport GmbH",
   "dur": "PT3M8S",
-  "len": "3:08"
+  "len": "3:08",
+  "date": "2022-11-10"
  },
  "954360110": {
-  "title": "Geiger Recruiting Lagerlogistik (Hochformat 9:16)",
+  "title": "Recruitingfilm Hochformat: Geiger – Lagerlogistik (9:16)",
   "dur": "PT0M35S",
   "len": "0:35",
   "date": "2024-06-06"
  },
  "1019813680": {
-  "title": "Geiger Wiesn",
+  "title": "Firmenevent: Geiger Wiesn",
   "dur": "PT1M31S",
-  "len": "1:31"
+  "len": "1:31",
+  "date": "2024-10-15"
  },
  "490733983": {
-  "title": "fbb biomed – Magic Targets for Paul Ehrlich’s Magic Bullets",
+  "title": "Wissenschaftsfilm: Magic Targets for Paul Ehrlich’s Magic Bullets – fbb biomed (Frankfurter Teil)",
   "dur": "PT6M9S",
   "len": "6:09",
   "date": "2020-12-14"
  },
  "777942527": {
-  "title": "Ausstellungsteaser Museum für Kommunikation",
+  "title": "Ausstellungsteaser: „STREIT“ – Museum für Kommunikation Frankfurt",
   "dur": "PT1M33S",
   "len": "1:33",
   "date": "2022-12-04"
  },
  "480902768": {
-  "title": "Trailer Ausstellung Museum für Kommunikation Frankfurt",
+  "title": "Ausstellungstrailer: Museum für Kommunikation Frankfurt",
   "dur": "PT2M15S",
-  "len": "2:15"
+  "len": "2:15",
+  "date": "2020-11-18"
  },
  "751280973": {
-  "title": "Investment Management Exhibition 2022",
+  "title": "Eventfilm: Investment Management Exhibition 2022, Frankfurt",
   "dur": "PT1M36S",
-  "len": "1:36"
+  "len": "1:36",
+  "date": "2022-09-19"
+ },
+ "891442064": {
+  "title": "TV-Dokumentation: Mittendrin – Flughafen Frankfurt, Flugzeug-Lackierer (Hessischer Rundfunk)",
+  "len": "15:54",
+  "dur": "PT15M54S",
+  "date": "2023-12-05"
  }
 }
 
@@ -428,10 +451,12 @@ PAGES = [
   'faq': [],
   "html": """<p class="intro">Bei einer Ausstellungseröffnung passiert alles gleichzeitig: Reden im Foyer, Gäste in den Räumen, Exponate, die erklärt werden wollen. Der Film soll beides zeigen – das Ereignis und den Inhalt.</p>
 <p class="glance"><strong>Auf einen Blick:</strong> Ausstellung vorab gedreht · Eröffnung ohne Zusatzlicht begleitet</p>
-<dl class="facts"><dt>Ort</dt><dd>Museum für Kommunikation Frankfurt</dd><dt>Ausstellung</dt><dd>„STREIT. Eine Annäherung“</dd></dl>
+<dl class="facts"><dt>Ort</dt><dd>Museum für Kommunikation Frankfurt</dd><dt>Ausstellung</dt><dd>„STREIT. Eine Annäherung“</dd><dt>Lieferung</dt><dd>Ausstellungsteaser (1:33)</dd></dl>
 <figure class="fig"><img src="{{ROOT}}assets/img/content/ausstellungseroeffnung-foyer.jpg" alt="Volles Foyer bei der Eröffnung: Reden ohne Zusatzlicht drehen." loading="lazy" width="1600" height="800"><figcaption>Volles Foyer bei der Eröffnung: Reden ohne Zusatzlicht drehen.</figcaption></figure>
-<h3>Filme für das Museum für Kommunikation</h3>
-<div class="vgrid">{{VID:777942527}}{{VID:480902768}}</div>
+<h3>Der Film zum Projekt</h3>
+<div class="vgrid">{{VID:777942527}}</div>
+<h3>Weiterer Film für das Museum</h3>
+<div class="vgrid">{{VID:480902768}}</div>
 <h2>Die Herausforderung</h2>
 <p>Ein volles Foyer und dazu Ausstellungsräume mit Spotlicht auf den Exponaten. Mit großem Licht würden wir die Stimmung zerstören und die Gäste stören.</p>
 <p>Die Ausstellung lebt von Texten und Objekten. Im Film müssen sie lesbar und verständlich sein, ohne dass er zur Führung wird.</p>

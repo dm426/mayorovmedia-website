@@ -149,6 +149,11 @@ T = {
 }
 
 LEGAL = {
+ "formular_mail": """<h2>6. Kontaktformular, Buchungsformular, E-Mail und Telefon</h2>
+<p>Wenn Sie uns über ein Formular, per E-Mail oder telefonisch kontaktieren, verarbeiten wir Ihre Angaben (z. B. Name, Firma, E-Mail, Telefon, Eventdatum, Ort, gewähltes Paket, Nachricht) zur Bearbeitung der Anfrage oder Buchung. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Auftrag geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Die Formulare übergeben Ihre Angaben an Ihr E-Mail-Programm; die Nachricht erreicht uns als gewöhnliche E-Mail.</p>""",
+ "formular_dienst": """<h2>6. Kontaktformular, Buchungsformular, E-Mail und Telefon</h2>
+<p>Wenn Sie uns über ein Formular, per E-Mail oder telefonisch kontaktieren, verarbeiten wir Ihre Angaben (z. B. Name, Firma, E-Mail, Telefon, Eventdatum, Ort, gewähltes Paket, Nachricht) zur Bearbeitung der Anfrage oder Buchung. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Auftrag geht, sonst Art. 6 Abs. 1 lit. f DSGVO.</p>
+<p>Für den Versand der Formulare nutzen wir den Dienst Web3Forms (web3forms.com). Beim Absenden werden Ihre Formularangaben und Ihre IP-Adresse an Web3Forms übertragen, dort auf Spam geprüft und als E-Mail an uns weitergeleitet. Dabei kann eine Verarbeitung außerhalb der Europäischen Union stattfinden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO (zuverlässige Zustellung und Schutz vor Spam). Wenn Sie das nicht möchten, erreichen Sie uns jederzeit direkt per E-Mail oder Telefon. Zum Schutz vor Spam enthalten die Formulare außerdem unsichtbare Prüffelder; dafür werden keine Daten an Dritte gegeben.</p>""",
  "impressum": """<h1>Impressum</h1>
 <p>Angaben gemäß § 5 DDG</p>
 <p>Daniel Mayorov<br>Mayorov Media<br>Seehofstr. 35<br>60594 Frankfurt am Main<br>Deutschland</p>
@@ -171,10 +176,9 @@ LEGAL = {
 <p>Für die Verwaltung Ihrer Einwilligung nutzen wir das Cookie-Consent-Werkzeug von FreePrivacyPolicy.com. Ohne Ihre Einwilligung werden nur technisch notwendige Cookies gesetzt. Ihre Auswahl können Sie jederzeit über den Link „Cookie-Einstellungen“ am Seitenende ändern. Rechtsgrundlage: § 25 Abs. 2 TDDDG und Art. 6 Abs. 1 lit. f DSGVO, für einwilligungspflichtige Dienste § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO.</p>
 <h2>5. Google Analytics</h2>
 <p>Nur mit Ihrer Einwilligung nutzen wir Google Analytics 4, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, um die Nutzung dieser Website auszuwerten. Dabei können Cookies gesetzt und Nutzungsdaten (z. B. gekürzte IP-Adresse, besuchte Seiten, Gerät, ungefährer Standort) an Google übertragen werden, auch in die USA. Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG, die Sie jederzeit widerrufen können. Google ist unter dem EU-US Data Privacy Framework zertifiziert. Werbe-Tracking (z. B. Google Ads) setzen wir nicht ein.</p>
-<h2>6. Kontaktformular, E-Mail und Telefon</h2>
-<p>Wenn Sie uns über das Formular, per E-Mail oder telefonisch kontaktieren, verarbeiten wir Ihre Angaben (Name, E-Mail, Telefon, Nachricht) zur Bearbeitung der Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Auftrag geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Das Formular übergibt Ihre Angaben an Ihr E-Mail-Programm; die Nachricht erreicht uns als gewöhnliche E-Mail.</p>
+{{FORMULAR}}
 <h2>7. Terminbuchung über Calendly</h2>
-<p>Für die Direktbuchung verlinken wir auf Calendly (Calendly LLC, USA). Bei einer Buchung gehen Ihre Angaben an Calendly. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b und f DSGVO; die Übermittlung in die USA stützt sich auf Standardvertragsklauseln.</p>
+<p>Für Telefontermine verlinken wir auf Calendly (Calendly LLC, USA). Erst wenn Sie dort einen Termin wählen, gehen Ihre Angaben an Calendly. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b und f DSGVO; die Übermittlung in die USA stützt sich auf Standardvertragsklauseln.</p>
 <h2>8. Vimeo</h2>
 <p>Videos auf dieser Website stammen von Vimeo (Vimeo.com, Inc., USA). Ein Video wird erst geladen, wenn Sie es anklicken. Erst dann wird eine Verbindung zu Vimeo hergestellt und Ihre IP-Adresse übertragen; die Einbindung erfolgt mit der Einstellung „Do Not Track“. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
 <h2>9. Ihre Rechte</h2>

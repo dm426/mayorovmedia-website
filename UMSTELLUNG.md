@@ -1,0 +1,30 @@
+# Umstellung von Carrd auf die neue Website (geplant: 08.12.2026)
+
+Reihenfolge einhalten. Schritt 1 und 2 macht Claude, Schritt 3 braucht Daniels Wix-Zugang.
+
+## 0. Vorher erledigen
+- Web3Forms: Konto bestätigen, Formular anlegen, Access Key in die Datei `web3forms_key.txt` schreiben, `python3 build.py`, hochladen. Ohne Key öffnen die Formulare das Mailprogramm des Besuchers.
+- Formular einmal echt testen (Kontakt und Buchung), Mail muss bei dm@mayorovmedia.com ankommen.
+
+## 1. Website auf die Domain vorbereiten
+- Bauen mit `CUSTOM_DOMAIN=1 python3 build.py` – das legt `docs/CNAME` mit `mayorovmedia.com` an. Hochladen.
+- In GitHub: Repository → Settings → Pages → Custom domain `mayorovmedia.com` eintragen, speichern.
+Ab diesem Moment leitet die Vorschau-Adresse dm426.github.io/mayorovmedia-website auf mayorovmedia.com um.
+
+## 2. DNS bei Wix umstellen (Domain mayorovmedia.com)
+Alte Einträge, die auf Carrd zeigen, ersetzen durch:
+| Typ | Name | Wert |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | dm426.github.io |
+Die MX-Einträge (E-Mail, Google Workspace) NICHT anfassen – sonst kommen keine Mails mehr an.
+
+## 3. Prüfen
+- Nach wenigen Minuten bis einigen Stunden zeigt mayorovmedia.com die neue Seite.
+- In GitHub Pages „Enforce HTTPS" einschalten, sobald das Zertifikat ausgestellt ist (kann bis zu einer Stunde dauern).
+- Startseite, Buchung, FAQ, ein Fallbeispiel und beide Formulare unter der echten Domain testen.
+- Danach die Schritte aus SEO.md („Nach der Domain-Umstellung").
+- Carrd erst kündigen, wenn alles läuft.

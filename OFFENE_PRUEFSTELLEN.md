@@ -16,7 +16,7 @@ entschieden: alles einbauen, gelb markierte Stellen weglassen. So wurde das umge
 - Klinik-Dreh: Name und Ort der Klinik, Datum, Auftraggeber, Zweck des Films.
 - Geiger: genauer Firmenname, Drehdatum, Hinweis auf den 175-Jahre-Film, FPV-Drohne.
 - Mainufer: Drehmonat.
-- Museum: Datum des Eröffnungsabends, was genau geliefert wurde.
+- Museum: Datum des Eröffnungsabends. (Teaser 777942527 gilt laut Daniel als Film zum Fallbeispiel – eingebaut.)
 - Eventtag: Teamgröße je Paket; die zwei Filme „How a Show is made".
 - IME 2023: Location, Uhrzeit der Lieferung, Titelbild mit Event-Branding.
 - Leistungsseiten: Fragen zu Filmlänge, Drehgenehmigung, Kurzfristigkeit, Rohdaten, Livestream, Anzahl Fotos, Sponsoren-Nutzung, Drehdauer, Einwilligungs-Vorlage, englische Fassung.
@@ -28,3 +28,11 @@ entschieden: alles einbauen, gelb markierte Stellen weglassen. So wurde das umge
 - Zuordnung der Fotos zum Geiger-Recruiting-Dreh 2024.
 - Nennung von Kunden und Filmen (Geiger, Museum für Kommunikation, IME, fbb biomed, Referenzfilme der Leistungsseiten).
 - Freigaben für Fotos mit erkennbaren Personen (Klinik, OP, Geiger, Mainufer).
+
+## Neu am 07.12.2026 (abends)
+- **Bewertungen auf der Startseite (`reviews.json`):** Viele stammen offenbar von Messe-Kunden (formnext, ACHEMA) und damit vom ExpoMedia-Profil. Daniel entscheidet: so lassen oder nur die 12 Mayorov-Media-Bewertungen zeigen?
+- **Web3Forms:** Konto ist angefragt, Daniel muss den Link aus der Mail bestätigen und den Access Key liefern. Bis dahin öffnen die Formulare das Mailprogramm.
+- **Datenschutzerklärung:** Der Abschnitt zum Formular-Dienst nennt Web3Forms ohne Firmenanschrift (auf deren Seite nicht abrufbar). Vor dem Start mit Daniels Datenschutz-Generator oder Rechtsberatung abgleichen.
+- **FAQ:** Antworten zu Region/Anfahrt, Kurzfristigkeit, Livestream und Sprachen sind vorsichtig formuliert und enthalten keine Preise. Daniel bitte einmal gegenlesen (`faq.py`).
+- **Buchungsformular:** Formulierung „verbindliche Anfrage, Auftrag kommt mit unserer Bestätigung zustande" bitte prüfen; Stornobedingungen sind nicht verlinkt.
+- **Spanisch:** Übersetzung von Claude, nicht von einer Muttersprachlerin gegengelesen.
