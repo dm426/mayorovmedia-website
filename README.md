@@ -7,7 +7,9 @@ Veröffentlicht wird mit GitHub Pages aus dem Ordner `docs/` im Zweig `main`.
 
 | Datei / Ordner | Inhalt |
 |---|---|
-| `content.py` | Alle Texte (Deutsch/Englisch), Pakete, Videos, Blogbeiträge, Impressum/Datenschutz |
+| `content.py` | Startseite (Deutsch/Englisch), Pakete, Videos, Blog, Impressum/Datenschutz |
+| `pages.py` | Leistungsseiten, Fallbeispiele (Projekte) und Ratgeber samt Filmverzeichnis |
+| `OFFENE_PRUEFSTELLEN.md` | Was aus dem Content-Entwurf noch unbestätigt oder weggelassen ist |
 | `reviews.json` | Kundenbewertungen |
 | `static/` | Bilder, Schriften, Video, CSS, JavaScript (Quelle) |
 | `build.py` | Baut aus den Inhalten die fertigen Seiten |
@@ -16,7 +18,7 @@ Veröffentlicht wird mit GitHub Pages aus dem Ordner `docs/` im Zweig `main`.
 
 ## Seite ändern
 
-1. Texte in `content.py` (oder Bilder in `static/`) ändern.
+1. Texte in `content.py` bzw. `pages.py` (oder Bilder in `static/`) ändern.
 2. Seiten neu bauen: `python3 build.py`
 3. Änderung committen und nach `main` bringen – GitHub Pages aktualisiert die Seite danach automatisch (ca. 1–2 Minuten).
 
@@ -28,6 +30,8 @@ Nicht direkt in `docs/` ändern: Der Ordner wird bei jedem Bauen neu erzeugt.
 - Impressum/Datenschutz: Daniel Mayorov, Seehofstr. 35, 60594 Frankfurt am Main.
 - Pakete: 2 Std. 890 €, 4 Std. 1.490 €, 8 Std. 1.990 €; Fotos 400 € extra.
 - Mayorov Media bleibt getrennt von ExpoMedia.
+- Nichts Unbestätigtes veröffentlichen: gelbe „Prüfen"-Stellen aus Entwürfen weglassen und in `OFFENE_PRUEFSTELLEN.md` notieren.
+- Vimeo-Filme laden erst nach Klick (Datenschutz); Vorschaubilder liegen lokal in `static/img/video/`.
 
 ## Eigene Domain (noch offen)
 

@@ -2,10 +2,12 @@
 """Baut die Website als statische Seiten in den Ordner docs/.
 
 Aufruf:  CONTACT_EMAIL=<Kontaktadresse> python3 build.py
-Inhalte: content.py (Texte DE/EN, Blogbeiträge), static/ (Bilder, CSS, JS)
+Inhalte: content.py (Startseite DE/EN, Blog, Impressum), pages.py (Leistungsseiten, Fallbeispiele, Ratgeber),
+         static/ (Bilder, CSS, JS)
 """
 import html, json, os, shutil, datetime
 from content import T, VIDEOS, GALLERY, LOGOS, REVIEWS, POSTS, LEGAL
+from pages import PAGES, FILME
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "docs")
@@ -74,6 +76,8 @@ def nav(lang, root, home, other_href):
       <a href="{home}#filme">{t['nav_films']}</a>
       <a href="{home}#preise">{t['nav_prices']}</a>
       <a href="{home}#stimmen">{t['nav_reviews']}</a>
+      <a href="{root}projekte/">{'Projekte' if lang == 'de' else 'Projects (DE)'}</a>
+      <a href="{root}ratgeber/">{'Ratgeber' if lang == 'de' else 'Guides (DE)'}</a>
       <a href="{root}blog/">{blog}</a>
       <a href="{home}#kontakt">{t['nav_contact']}</a>
     </nav>
@@ -171,6 +175,15 @@ def home(lang):
         action = f'action="{FORM_ENDPOINT}" method="post"'
     else:
         action = f'action="mailto:{EMAIL}" method="post" enctype="text/plain" data-mailto="{EMAIL}"'
+    leistungen = ""
+    if lang == "de":
+        cards = "".join(f'<a class="card" href="{p["path"].strip("/")}/"><h3>{e(p["h1"])}</h3><p>{e(p["desc"])}</p></a>' for p in PAGES if p["kind"] == "leistung")
+        leistungen = f"""<section class="panel" id="leistungen">
+  <h2>Leistungen</h2>
+  <div class="cards">{cards}</div>
+  <p class="note"><a href="projekte/">Fallbeispiele ansehen</a> · <a href="ratgeber/">Ratgeber lesen</a></p>
+</section>
+"""
     h += f"""<main id="main">
 <section class="hero">
   <video class="hero-bg" autoplay muted loop playsinline poster="{root}assets/img/hero-poster.jpg" aria-hidden="true"><source src="{root}assets/video/bg.mp4" type="video/mp4"></video>
@@ -199,6 +212,7 @@ def home(lang):
   {cta(lang)}
 </section>
 
+{leistungen}
 <section class="panel" id="filme">
   <h2>{t['films_h']}</h2>
   <p class="note">{t['films_note']}</p>
@@ -265,6 +279,85 @@ def simple_page(lang, title, desc, path, body, root, alt=None, extra=""):
             + f'<main id="main"><article class="panel prose">{fill(body, root)}</article></main>\n' + footer(lang, root))
 
 
+# ---------- Leistungsseiten, Fallbeispiele, Ratgeber (pages.py) ----------
+AUTHOR = ('<aside class="author"><strong>Über den Autor:</strong> Daniel Mayorov ist Gründer von Mayorov Media in Frankfurt und dreht '
+          'Konferenzen, Firmenevents, Imagefilme und TV-Beiträge, unter anderem für den Hessischen Rundfunk. Er ist Dozent für Bewegtbild '
+          'an der Deutschen Akademie für Change &amp; Kommunikation (DEACK) und arbeitet in Frankfurt mit Partnern wie dem '
+          'Businessfotografen Jens Braune zusammen.</aside>')
+CTA_TEXT = {
+    "event": ("Sie planen eine Konferenz oder ein Firmenevent in Frankfurt oder Rhein-Main?",
+              "Schicken Sie uns Datum und Programm – Sie erhalten ein Angebot zum Festpreis. Pakete ab 890 € (2 Std.) · erster Schnitt in 48 Stunden · Fotos auf Wunsch.",
+              "Angebot anfragen"),
+    "firma": ("Sie möchten Ihr Unternehmen mit echten Menschen zeigen?",
+              "Wir planen den Drehtag mit Ihnen so, dass Ihr Betrieb weiterläuft.", "Erstgespräch vereinbaren"),
+}
+SECTION = {"leistung": None, "projekt": ("projekte/", "Projekte"), "ratgeber": ("ratgeber/", "Ratgeber")}
+
+
+def film_tile(vid, root):
+    f = FILME[vid]
+    return (f'<button class="vid" type="button" data-vimeo="{vid}" data-h="" aria-label="Video abspielen: {e(f["title"])}">'
+            f'<img src="{root}assets/img/video/{vid}.jpg" alt="" loading="lazy" width="960" height="540">'
+            f'<span class="play" aria-hidden="true"></span><span class="vt">{e(f["title"])} ({f["len"]})</span></button>')
+
+
+def content_page(p):
+    import re as _re
+    depth = p["path"].strip("/").count("/") + 1
+    root = "../" * depth
+    body = _re.sub(r"\{\{VID:(\d+)\}\}", lambda m: film_tile(m.group(1), root), p["html"])
+    if p["videos"]:
+        body = body.replace('<div class="vgrid">', '<p class="note left">Ein Klick auf ein Video lädt es von Vimeo.</p><div class="vgrid">', 1)
+    if p["kind"] == "leistung" and p["path"] == "/eventfotograf-frankfurt/":
+        gal = "".join(f'<figure><img src="{root}assets/img/gallery/{f}" alt="{e(a)}" loading="lazy" width="1200" height="800"></figure>' for f, a, _ in GALLERY)
+        body = body.replace("<h2>Was Sie davon haben</h2>", f'<div class="gal">{gal}</div>\n<h2>Was Sie davon haben</h2>', 1)
+    sec = SECTION[p["kind"]]
+    crumb = f'<p class="crumb"><a href="{root}">Startseite</a>' + (f' › <a href="{root}{sec[0]}">{sec[1]}</a>' if sec else "") + "</p>"
+    more = ""
+    if p["links"]:
+        more = '<h2>Weiterlesen</h2><ul class="more">' + "".join(f'<li><a href="{root}{h.lstrip("/")}">{e(t)}</a></li>' for h, t in p["links"]) + "</ul>"
+    c = CTA_TEXT[p["cta"] or "event"]
+    cta_box = (f'<div class="cta-box"><p class="big">{c[0]}</p><p>{c[1]}</p><div class="cta"><a class="btn" href="{root}#kontakt">{c[2]}</a>'
+               f'<a class="btn ghost" href="tel:{PHONE}">{PHONE_H}</a></div><p class="note">{mail_link()}</p></div>')
+    author = AUTHOR if p["kind"] in ("projekt", "ratgeber") else ""
+    html_ = f'{crumb}\n<p class="kick">{e(p["kicker"])}</p>\n<h1>{e(p["h1"])}</h1>\n{body}{more}\n{cta_box}\n{author}'
+    url = SITE + p["path"]
+    biz = {"@type": "ProfessionalService", "name": "Mayorov Media", "url": SITE + "/", "telephone": PHONE,
+           "address": {"@type": "PostalAddress", "streetAddress": "Seehofstr. 35", "postalCode": "60594", "addressLocality": "Frankfurt am Main", "addressCountry": "DE"},
+           "areaServed": "Frankfurt Rhein-Main"}
+    graph = []
+    if p["kind"] == "leistung":
+        graph.append({"@type": "Service", "name": p["h1"], "description": p["desc"], "url": url, "areaServed": "Frankfurt Rhein-Main", "provider": biz})
+    else:
+        art = {"@type": "Article", "headline": p["h1"], "description": p["desc"], "mainEntityOfPage": url, "datePublished": "2026-12-07",
+               "author": {"@type": "Person", "name": "Daniel Mayorov"}, "publisher": {"@type": "Organization", "name": "Mayorov Media", "url": SITE + "/"}}
+        if p["image"]:
+            art["image"] = f"{SITE}/assets/img/content/{p['image']}"
+        graph.append(art)
+    if p["faq"]:
+        graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
+    for vid in p["videos"]:
+        f = FILME[vid]
+        if f.get("date"):
+            graph.append({"@type": "VideoObject", "name": f["title"], "description": f"{f['title']} – ein Film von Mayorov Media, Frankfurt.",
+                          "thumbnailUrl": f"{SITE}/assets/img/video/{vid}.jpg", "uploadDate": f["date"], "duration": f["dur"],
+                          "embedUrl": f"https://player.vimeo.com/video/{vid}"})
+    extra = f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)}</script>\n'
+    return simple_page("de", p["title"], p["desc"], p["path"], html_, root, extra=extra)
+
+
+def overview(kind, title, h1, intro, path):
+    cards = ""
+    for p in PAGES:
+        if p["kind"] != kind:
+            continue
+        href = "../" + p["path"].strip("/") + "/"
+        img = f'<img src="../assets/img/content/{p["image"]}" alt="" loading="lazy" width="600" height="400">' if p["image"] else '<span class="noimg" aria-hidden="true"></span>'
+        cards += f'<a class="post-card" href="{href}">{img}<div><p class="date">{e(p["kicker"])}</p><h2>{e(p["h1"])}</h2><p>{e(p["desc"])}</p></div></a>'
+    body = f'<p class="crumb"><a href="../">Startseite</a></p><h1>{h1}</h1><p>{intro}</p><div class="posts">{cards}</div>'
+    return simple_page("de", title, intro, path, body, "../")
+
+
 def write(rel, text):
     p = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -299,9 +392,15 @@ def main():
     write("blog/index.html", simple_page("de", "Blog: Eventfilm & Eventfotografie in Frankfurt | Mayorov Media",
                                          "Einblicke in Dreharbeiten, Abläufe und Tipps rund um Eventfilm und Eventfotografie in Frankfurt und Rhein-Main.",
                                          "/blog/", f'<h1>Blog</h1><p>Einblicke in Dreharbeiten, Abläufe und Tipps rund um Eventfilm und Eventfotografie in Frankfurt.</p><div class="posts">{cards}</div>', "../"))
+    for p in PAGES:
+        write(p["path"].strip("/") + "/index.html", content_page(p))
+    write("projekte/index.html", overview("projekt", "Projekte & Fallbeispiele: Eventfilm, Konferenz, Imagefilm | Mayorov Media", "Projekte",
+                                          "Fallbeispiele aus unserer Arbeit in Frankfurt und Rhein-Main: Konferenzaufzeichnung, Recruitingfilm, Interviewfilm, Eventfilm am selben Tag.", "/projekte/"))
+    write("ratgeber/index.html", overview("ratgeber", "Ratgeber: Eventfilm, Konferenzvideo und Interview-Dreh | Mayorov Media", "Ratgeber",
+                                          "Antworten auf die Fragen, die Veranstalter und Unternehmen vor einem Dreh haben: Kosten, Ablauf, Checklisten.", "/ratgeber/"))
     write("404.html", simple_page("de", "Seite nicht gefunden | Mayorov Media", "Diese Seite gibt es nicht.", "/404.html",
                                   '<h1>Seite nicht gefunden</h1><p>Diese Seite gibt es nicht (mehr). <a href="/">Zur Startseite</a></p>', "/"))
-    urls = ["/", "/en/", "/blog/", "/impressum/", "/datenschutz/"] + [f"/blog/{p['slug']}/" for p in POSTS]
+    urls = ["/", "/en/", "/projekte/", "/ratgeber/", "/blog/", "/impressum/", "/datenschutz/"] + [p["path"] for p in PAGES] + [f"/blog/{p['slug']}/" for p in POSTS]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc></url>\n" for u in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
