@@ -134,7 +134,7 @@ def footer(lang, root):
     t, u = T[lang], U[lang]
     services = "".join(f'<li><a href="{root}{p["path"].strip("/")}/">{e(p["h1"])}{"" if lang == "de" else " (DE)"}</a></li>' for p in PAGES if p["kind"] == "leistung")
     more = "".join(f'<li><a href="{link(lang, root, tg)}">{n}</a></li>' for n, tg in u["foot_links"])
-    conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none")}}
+    conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
   <div class="foot-in">
     <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p>{u['foot_claim']}</p></div>
@@ -267,7 +267,7 @@ def home(lang):
     extra = ld(dict(BIZ, makesOffer=offers, description=t["desc"]),
                {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Mayorov Media", "inLanguage": LANGS, "publisher": {"@id": SITE + "/#business"}})
     logos = "".join(f'<li><img src="{root}assets/img/logos/{f}" alt="{e(n)}" height="36" loading="lazy"></li>' for n, f in LOGOS)
-    refs = "".join(f"<li>{x}</li>" for x in REFS[lang])
+    refs = "".join(f"<li>{fill(x, root)}</li>" for x in REFS[lang])
     vids = "".join(video_tile(v["id"], vt(v), root, t["play"], v.get("h", "")) for v in VIDEOS[:6])
     last = VIDEOS[6]
     pk = ""

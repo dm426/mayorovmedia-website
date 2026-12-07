@@ -209,3 +209,5 @@ p{margin:0 0 1rem}
 #leistungen .note a{color:var(--accent)}
 
 html,body{overflow-x:clip}
+.form-msg.info{color:#fff;background:#1f3550}
+.refs a{color:var(--accent)}

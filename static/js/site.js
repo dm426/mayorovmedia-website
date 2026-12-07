@@ -85,6 +85,7 @@
       if (!cfg.key) {
         // Ohne Formular-Dienst: Nachricht im Mailprogramm öffnen
         location.href = 'mailto:' + cfg.mail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+        out.textContent = msg.mail_hint || ''; out.classList.add('info'); out.hidden = false;
         return;
       }
       btn.disabled = true; btn.textContent = msg.sending || '…';

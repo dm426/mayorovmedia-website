@@ -108,7 +108,7 @@ U = {
   "err_limit": "Sie haben gerade mehrere Anfragen gesendet. Bitte rufen Sie uns an oder schreiben Sie eine E-Mail.",
   "call_h": "Lieber erst kurz sprechen?", "call_p": "Wählen Sie einen Telefontermin im Kalender. Der Kalender läuft über Calendly.", "call_btn": "Telefontermin wählen",
   "contact_intro": "Schreiben Sie uns Datum und Art Ihres Events. Sie erhalten schnell eine Antwort mit Festpreis.",
-  "required": "Pflichtfeld", "optional": "optional",
+  "mail_hint": 'Ihr E-Mail-Programm öffnet sich mit der fertigen Anfrage. Bitte klicken Sie dort auf „Senden“ – erst dann ist die Anfrage bei uns.', "required": "Pflichtfeld", "optional": "optional",
  },
  "en": {
   "nav": [("Service", "#service"), ("Films", "#filme"), ("Prices", "#preise"), ("FAQ", "@faq"), ("Contact", "#kontakt")],
@@ -144,7 +144,7 @@ U = {
   "err_limit": "You have just sent several requests. Please call us or send an email.",
   "call_h": "Prefer a quick call first?", "call_p": "Pick a call slot in our calendar. The calendar is provided by Calendly.", "call_btn": "Choose a call slot",
   "contact_intro": "Tell us the date and type of your event. You will quickly receive a reply with a fixed price.",
-  "required": "required", "optional": "optional",
+  "mail_hint": 'Your email program opens with the completed request. Please click “Send” there – only then does the request reach us.', "required": "required", "optional": "optional",
  },
  "es": {
   "nav": [("Servicio", "#service"), ("Vídeos", "#filme"), ("Precios", "#preise"), ("Preguntas", "@faq"), ("Contacto", "#kontakt")],
@@ -180,27 +180,27 @@ U = {
   "err_limit": "Acaba de enviar varias solicitudes. Llámenos o envíenos un correo.",
   "call_h": "¿Prefiere hablar antes?", "call_p": "Elija una cita telefónica en nuestro calendario. El calendario funciona con Calendly.", "call_btn": "Elegir cita telefónica",
   "contact_intro": "Indíquenos la fecha y el tipo de evento. Recibirá pronto una respuesta con precio fijo.",
-  "required": "obligatorio", "optional": "opcional",
+  "mail_hint": 'Se abre su programa de correo con la solicitud ya redactada. Pulse «Enviar» allí: solo entonces nos llega la solicitud.', "required": "obligatorio", "optional": "opcional",
  },
 }
 
 # Referenzen (Quelle: UEBERGABE_07-12-2026_REFERENZEN.md – öffentlich belegt oder von Daniel bestätigt)
 REFS = {
  "de": [
-  "<strong>Hessischer Rundfunk:</strong> Daniel Mayorov ist Co-Autor der Folge „David designt Discover – Einsatz für die Flugzeug-Lackierer“ der Doku-Reihe „Mittendrin – Flughafen Frankfurt“ (2023).",
-  "<strong>Museum für Kommunikation Frankfurt:</strong> Filmschnitt für die Ausstellung „Back to Future“ (2020–2021).",
+  "<strong>Hessischer Rundfunk:</strong> Daniel Mayorov ist Co-Autor der Folge „David designt Discover – Einsatz für die Flugzeug-Lackierer“ der Doku-Reihe <a href='https://de.wikipedia.org/wiki/Mittendrin_%E2%80%93_Flughafen_Frankfurt/Episodenliste' target='_blank' rel='noopener'>„Mittendrin – Flughafen Frankfurt“</a> (2023).",
+  "<strong>Museum für Kommunikation Frankfurt:</strong> Filmschnitt für die Ausstellung <a href='https://www.mfk-frankfurt.de/tag/back-to-future/' target='_blank' rel='noopener'>„Back to Future“</a> (2020–2021). Siehe auch das <a href='{{ROOT}}projekte/ausstellungseroeffnung-museum-frankfurt/'>Fallbeispiel Ausstellungseröffnung</a>.",
   "<strong>Capcora:</strong> Fotos und Clip zum Jubiläumsabend „10 Years of Capcora“.",
   "<strong>DEACK – Deutsche Akademie für Change &amp; Kommunikation:</strong> Daniel Mayorov ist dort Dozent für Bewegtbild.",
   "<strong>Jens Braune, Businessfotograf in Frankfurt:</strong> Partner für Foto, Video und Content bei Veranstaltungen."],
  "en": [
-  "<strong>Hessischer Rundfunk (German public TV):</strong> Daniel Mayorov is co-author of an episode of the documentary series “Mittendrin – Flughafen Frankfurt” (2023).",
-  "<strong>Museum für Kommunikation Frankfurt:</strong> film editing for the exhibition “Back to Future” (2020–2021).",
+  "<strong>Hessischer Rundfunk (German public TV):</strong> Daniel Mayorov is co-author of an episode of the documentary series <a href='https://de.wikipedia.org/wiki/Mittendrin_%E2%80%93_Flughafen_Frankfurt/Episodenliste' target='_blank' rel='noopener'>“Mittendrin – Flughafen Frankfurt”</a> (2023).",
+  "<strong>Museum für Kommunikation Frankfurt:</strong> film editing for the exhibition <a href='https://www.mfk-frankfurt.de/tag/back-to-future/' target='_blank' rel='noopener'>“Back to Future”</a> (2020–2021).",
   "<strong>Capcora:</strong> photos and clip for the anniversary evening “10 Years of Capcora”.",
   "<strong>DEACK – German Academy for Change &amp; Communication:</strong> Daniel Mayorov teaches moving image there.",
   "<strong>Jens Braune, business photographer in Frankfurt:</strong> partner for photo, video and event content."],
  "es": [
-  "<strong>Hessischer Rundfunk (televisión pública alemana):</strong> Daniel Mayorov es coautor de un episodio de la serie documental «Mittendrin – Flughafen Frankfurt» (2023).",
-  "<strong>Museum für Kommunikation Frankfurt:</strong> montaje de vídeo para la exposición «Back to Future» (2020–2021).",
+  "<strong>Hessischer Rundfunk (televisión pública alemana):</strong> Daniel Mayorov es coautor de un episodio de la serie documental <a href='https://de.wikipedia.org/wiki/Mittendrin_%E2%80%93_Flughafen_Frankfurt/Episodenliste' target='_blank' rel='noopener'>«Mittendrin – Flughafen Frankfurt»</a> (2023).",
+  "<strong>Museum für Kommunikation Frankfurt:</strong> montaje de vídeo para la exposición <a href='https://www.mfk-frankfurt.de/tag/back-to-future/' target='_blank' rel='noopener'>«Back to Future»</a> (2020–2021).",
   "<strong>Capcora:</strong> fotos y clip de la velada de aniversario «10 Years of Capcora».",
   "<strong>DEACK – Academia Alemana de Cambio y Comunicación:</strong> Daniel Mayorov es allí docente de imagen en movimiento.",
   "<strong>Jens Braune, fotógrafo corporativo en Frankfurt:</strong> socio para foto, vídeo y contenido en eventos."],
