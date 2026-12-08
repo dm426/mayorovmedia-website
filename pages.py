@@ -666,11 +666,11 @@ PAGES = [
 FILME.update({'790785844': {'title': 'Behind the Scenes: So entsteht eine Show (Kurzfassung)', 'dur': 'PT1M22S', 'len': '1:22', 'date': '2023-01-19'}, '783682791': {'title': 'Behind the Scenes: So entsteht eine Show', 'dur': 'PT3M54S', 'len': '3:54', 'date': '2022-12-22'}, '718310627': {'title': 'Eventfilm: Pokalfinale im Carl-Benz-Stadion, Mannheim', 'dur': 'PT2M29S', 'len': '2:29', 'date': '2022-06-08'}})
 for _p in PAGES:
     if _p["path"] == "/einblicke/eventtag-hinter-den-kulissen/":
-        _p["videos"] = ["790785844", "783682791", "846428069"]
+        _p["videos"] = ["562393646", "783682791", "846428069"]
         _p["html"] = _p["html"].replace('<h3>Kurzer Einblick im Film</h3>\n<div class="vgrid">{{VID:846428069}}</div>',
-            '<h3>Unser Team bei der Arbeit</h3>\n<div class="vgrid">{{VID:790785844}}{{VID:783682791}}{{VID:846428069}}</div>\n'
-            '<p>Die beiden Filme „So entsteht eine Show“ zeigen unser Team bei einer Show-Produktion, der dritte Clip beim Fotografieren auf einem Event.</p>')
-        assert "790785844" in _p["html"]
+            '<h3>Unser Team bei der Arbeit</h3>\n<div class="vgrid">{{VID:562393646}}{{VID:783682791}}{{VID:846428069}}</div>\n'
+            '<p>Das Making-of der Ceratizit-Show und „So entsteht eine Show“ zeigen unser Team bei einer Show-Produktion, der dritte Clip beim Fotografieren auf einem Event.</p>')
+        assert "562393646" in _p["html"]
     if _p["path"] == "/eventfilm-frankfurt/":
         _p["videos"] = ["885716472", "1053796329", "1010291924", "987127540", "718310627", "850891077"]
         _p["html"] = _p["html"].replace("{{VID:987127540}}{{VID:850891077}}", "{{VID:987127540}}{{VID:718310627}}{{VID:850891077}}")
@@ -681,3 +681,6 @@ for _p in PAGES:
 # Nachtrag 08.12.2026: vier Clips „How we work“ (Postproduktion, quadratisch)
 FILME.update({'793651980': {'title': 'How we work: Light ’em up! – Lichtakzente setzen', 'len': '0:38', 'dur': 'PT0M38S', 'date': '2023-01-28'}, '793651930': {'title': 'How we work: Focus Fix – Schärfe korrigieren', 'len': '0:19', 'dur': 'PT0M19S', 'date': '2023-01-28'}, '793652229': {'title': 'How we work: Transitions – Übergänge im Schnitt', 'len': '0:29', 'dur': 'PT0M29S', 'date': '2023-01-28'}, '793652156': {'title': 'How we work: Logo clean up – Logos bereinigen', 'len': '0:36', 'dur': 'PT0M36S', 'date': '2023-01-28'}})
 HWW = ['793651980', '793651930', '793652229', '793652156']
+
+# 08.12.2026: Ceratizit-Film ersetzt das erste Behind-the-Scenes-Video (Daniel)
+FILME["562393646"] = {"title": "Industriefilm: Ceratizit – Making-of der Show", "len": "4:50", "dur": "PT4M50S", "date": "2021-06-13"}

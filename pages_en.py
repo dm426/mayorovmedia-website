@@ -357,8 +357,8 @@ PAGES["/einblicke/eventtag-hinter-den-kulissen/"] = {
 <dl class="facts"><dt>For whom</dt><dd>Organisers who want to know what happens on the event day</dd><dt>Delivery time</dt><dd>First cut within 48 hours, photos on request</dd><dt>Revisions</dt><dd>none, 2 or 3 rounds depending on the package</dd></dl>
 {{FIG:eventtag-transportwagen-equipment.jpg|The evening before: everything goes onto one trolley.}}
 <h3>Our team at work</h3>
-<div class="vgrid">{{VID:790785844}}{{VID:783682791}}{{VID:846428069}}</div>
-<p>The two “How a show is made” films show our team during a show production; the third clip shows us photographing an event.</p>
+<div class="vgrid">{{VID:562393646}}{{VID:783682791}}{{VID:846428069}}</div>
+<p>The making-of of the Ceratizit show and “How a show is made” show our team during a show production; the third clip shows us photographing an event.</p>
 <h2>The evening before: packing</h2>
 <p>Cameras, lenses, sound, lights, tripods, batteries and memory cards go onto one trolley so that we get from the car to the hall in a single trip. Anything whose failure would cost us the day is packed twice.</p>
 <h2>On the event day: filming</h2>
@@ -502,3 +502,5 @@ PAGES["/ratgeber/eventfilm-kosten/"] = {
 }
 
 FILMS.update({'793651980': 'How we work: Light ’em up! – adding light accents', '793651930': 'How we work: Focus Fix – correcting focus', '793652229': 'How we work: Transitions – transitions in the edit', '793652156': 'How we work: Logo clean up – cleaning up logos'})
+
+FILMS["562393646"] = "Industrial film: Ceratizit – making-of of the show"

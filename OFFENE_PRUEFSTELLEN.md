@@ -56,4 +56,4 @@ entschieden: alles einbauen, gelb markierte Stellen weglassen. So wurde das umge
 - **To-do Woche ab 14.12.2026:** Kopfvideo der Startseite neu – 20–30 Sekunden aus den Show-Clips, die das Team am Set zeigen; Datei kommt von Daniel.
 - Auf dem Vimeo-Kanal gibt es vier kurze Clips „[HOW WE WORK]" (Light 'em up!, Focus Fix, Transitions, Logo clean up; quadratisches Format). Noch nicht eingebaut – Daniel fragen.
 - **How-we-work-Clips (08.12.2026 eingebaut):** Startseite „So arbeiten wir" und Blogbeitrag `/blog/how-we-work-postproduktion/`. Die deutschen Zusatztitel und die vier Kurzbeschreibungen im Blog sind aus Titel und Vorschaubild abgeleitet (Claude kann die Clips nicht ansehen) – Daniel bitte gegenlesen. Blogbeitrag nur deutsch.
-- **Ceratizit-Film:** laut Daniel bei Vimeo „public", das Einbetten ist aber weiter gesperrt (Stand 08.12.2026, 20:30). Nötig ist die getrennte Einstellung „Einbetten: überall".
+- **Ceratizit-Film:** erledigt am 08.12.2026 – Einbetten bei Vimeo auf „Überall" gestellt, Film ersetzt das erste Behind-the-Scenes-Video (Startseite und Eventtag-Seite).
