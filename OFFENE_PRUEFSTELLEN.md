@@ -36,3 +36,9 @@ entschieden: alles einbauen, gelb markierte Stellen weglassen. So wurde das umge
 - **FAQ:** Antworten zu Region/Anfahrt, Kurzfristigkeit, Livestream und Sprachen sind vorsichtig formuliert und enthalten keine Preise. Daniel bitte einmal gegenlesen (`faq.py`).
 - **Buchungsformular:** Formulierung „verbindliche Anfrage, Auftrag kommt mit unserer Bestätigung zustande" bitte prüfen; Stornobedingungen sind nicht verlinkt.
 - **Spanisch:** Übersetzung von Claude, nicht von einer Muttersprachlerin gegengelesen.
+
+## Stand 08.12.2026
+- Web3Forms-Key eingebaut, Formulare senden direkt. Datenschutztext nennt jetzt den Betreiber (Web3Creative, Kerala/Indien), Speicherung, Drittland und DPA. Noch offen für Daniel: im Web3Forms-Konto die Aufbewahrungsdauer der Einsendungen so kurz wie möglich stellen.
+- Referenz-Links von Daniel geliefert und eingetragen (Capcora LinkedIn, DEACK Dozentenseite, Jens Braune Partnerseite).
+- Bewertungen: Daniel will auch aktuelle Messekunden zeigen – bleibt wie es ist.
+- FAQ und Buchungstext: Daniel korrigiert selbst (Text am 08.12. im Chat übergeben).
