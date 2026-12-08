@@ -49,3 +49,9 @@ entschieden: alles einbauen, gelb markierte Stellen weglassen. So wurde das umge
 - **„So entsteht eine Show":** Beschreibung („Show-Produktion") ist aus Titel und Vorschaubild abgeleitet; Kunde und Anlass bitte von Daniel bestätigen lassen.
 - **Kennzahl „5,0 ★ bei Google"** stützt sich auf das Mayorov-Media-Profil (12 Bewertungen, Stand 07.12.2026).
 - **Heller Entwurf** wartet auf Daniels Freigabe.
+
+## Stand 08.12.2026 (20:30)
+- Erledigt: Fotos mit erkennbaren Personen (Klinik, OP, Geiger, Mainufer) sind von Daniel freigegeben. Helles Design freigegeben.
+- **Ceratizit-Film (Vimeo 562393646, „[INDUSTRIEFILM] Ceratizit MakingOff Show"):** soll das erste Behind-the-Scenes-Video ersetzen (Startseite „So arbeiten wir" und Eventtag-Seite, Vimeo 790785844). Geht noch nicht: Vimeo sperrt das Einbetten dieses Films (Privatsphäre-Einstellung). Daniel muss bei Vimeo „Einbetten: überall" oder die Domain mayorovmedia.com erlauben, dann tauschen.
+- **To-do Woche ab 14.12.2026:** Kopfvideo der Startseite neu – 20–30 Sekunden aus den Show-Clips, die das Team am Set zeigen; Datei kommt von Daniel.
+- Auf dem Vimeo-Kanal gibt es vier kurze Clips „[HOW WE WORK]" (Light 'em up!, Focus Fix, Transitions, Logo clean up; quadratisches Format). Noch nicht eingebaut – Daniel fragen.

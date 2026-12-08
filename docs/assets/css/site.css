@@ -267,3 +267,19 @@ html.hell .fig img{box-shadow:0 8px 24px rgba(20,20,30,.1)}
 html.hell .foot{background:#17161b;margin-top:60px;--muted:#c9c8d0}
 html.hell .cta-box{background:var(--card)}
 html.hell .prose h1{font-size:clamp(1.9rem,4.6vw,2.7rem);letter-spacing:-.01em}
+
+/* Korrekturen 08.12.2026: Lesbarkeit der Knöpfe, Google-Logo, Kopfzeile im hellen Design */
+.g img{height:18px;width:auto;flex:none}
+.btn{font-size:.92rem;letter-spacing:.09em;font-weight:700;padding:.9em 1.9em}
+.btn.small{font-size:.84rem;letter-spacing:.08em;padding:.6em 1.2em}
+html.hell .top,html.hell .hero{--muted:#e3e2e8;--line:#6a6975}
+html.hell .top nav a{color:#e3e2e8}
+html.hell .langs a{color:#e3e2e8}
+html.hell .btn{background:#a31d00;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+html.hell .btn:hover{background:#c42805}
+html.hell .btn.ghost{background:#fff;border:2px solid var(--text);color:var(--text)!important;box-shadow:none}
+html.hell .btn.ghost:hover{background:var(--text);color:#fff!important}
+html.hell .hero .btn.ghost{background:rgba(0,0,0,.55);border:2px solid #fff;color:#fff!important}
+html.hell .hero .btn.ghost:hover{background:#fff;color:#17161b!important}
+html.hell #filme .btn.ghost,html.hell #team .btn.ghost{background:transparent;border-color:#fff;color:#fff!important}
+html.hell .langs a[aria-current]{background:#fff;color:#000}

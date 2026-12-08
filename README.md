@@ -57,3 +57,8 @@ Siehe `UMSTELLUNG.md`.
 - **Heller Entwurf:** Die Adresse mit `?design=hell` zeigt die ganze Seite im hellen Entwurf, `?design=dunkel` schaltet zurück (gilt nur im eigenen Browserfenster). Die Regeln stehen am Ende von `static/css/site.css` unter `html.hell`. Nach Daniels Freigabe wird der Entwurf zum Standard und der Umschalter in `build.py` (`head()`) entfernt.
 - **Hintergrundvideo:** wird erst nach dem Seitenaufbau geladen; am Handy die kleinere Fassung `bg-s.mp4`, im Datensparmodus nur das Standbild.
 - **Neu auf der Startseite:** Kennzahlen-Leiste und Abschnitt „So arbeiten wir" mit den Behind-the-Scenes-Clips (Vimeo 790785844, 783682791, 846428069). Fußball-Beispiel (Vimeo 718310627) steht bei den Referenzfilmen der Eventfilm-Seite.
+
+## Stand 08.12.2026 (20:30)
+- **Helles Design ist Standard** (Daniel: „hell übernehmen"). Der Umschalter `?design=` ist entfernt; `<html class="hell">` steht fest in `head()`. Die dunklen Grundregeln bleiben in `site.css` als Basis, die hellen Regeln stehen darunter.
+- **Feste Regeln aus Daniels Korrektur:** Knöpfe mindestens 0,92rem groß und mit klarem Kontrast (auf Hell: weiß mit dunklem Rand oder Rot mit Weiß); das Google-Logo bei den Bewertungen ist 18 px hoch (`.g img`).
+- **Domain:** `docs/CNAME` wird bei jedem Bau geschrieben. Nie entfernen.

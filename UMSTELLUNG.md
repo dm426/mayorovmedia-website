@@ -28,3 +28,9 @@ Die MX-Einträge (E-Mail, Google Workspace) NICHT anfassen – sonst kommen kein
 - Startseite, Buchung, FAQ, ein Fallbeispiel und beide Formulare unter der echten Domain testen.
 - Danach die Schritte aus SEO.md („Nach der Domain-Umstellung").
 - Carrd erst kündigen, wenn alles läuft.
+
+## Umstellung am 08.12.2026 (von Daniel freigegeben: „Domain umstellen")
+- Stand vorher: A-Eintrag `@` → 172.66.0.70 (Carrd), `www` CNAME → mayorovmedia.com, Nameserver Wix, MX Google (bleibt unverändert).
+- `docs/CNAME` wird jetzt bei jedem Bau geschrieben (kein Schalter mehr nötig).
+- Bei Wix: den A-Eintrag 172.66.0.70 durch die vier GitHub-Adressen ersetzen (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153), `www` CNAME auf `dm426.github.io` stellen. MX nicht anfassen.
+- Danach bei GitHub Pages „Enforce HTTPS" einschalten, sobald das Zertifikat ausgestellt ist.

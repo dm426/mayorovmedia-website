@@ -9,7 +9,7 @@ Inhalte:  content.py  Startseite DE/EN, Blog, Impressum, Datenschutz
           faq.py      Häufige Fragen (DE/EN/ES)
           static/     Bilder, CSS, JavaScript
 Schalter: web3forms_key.txt   Zugangsschlüssel des Formular-Dienstes (ohne Datei öffnet das Formular das Mailprogramm)
-          CUSTOM_DOMAIN=1     schreibt docs/CNAME für die eigene Domain (erst bei der Umstellung setzen)
+          docs/CNAME wird immer geschrieben (eigene Domain mayorovmedia.com, seit 08.12.2026)
 """
 import datetime, html, json, os, re, shutil
 from content import T, VIDEOS, GALLERY, LOGOS, REVIEWS, POSTS, LEGAL
@@ -110,7 +110,7 @@ def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/i
         alt += f'<link rel="alternate" hreflang="x-default" href="{SITE}{alts["de"]}">\n'
     loc = {"de": "de_DE", "en": "en_GB", "es": "es_ES"}[lang]
     return f"""<!doctype html>
-<html lang="{lang}">
+<html lang="{lang}" class="hell">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -131,7 +131,6 @@ def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/i
 <link rel="apple-touch-icon" href="{root}assets/img/apple-touch-icon.png">
 <link rel="preload" href="{root}assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}assets/css/site.css">
-<script>try{{var q=location.search.match(/[?&]design=(hell|dunkel)/);if(q)sessionStorage.setItem('mm_design',q[1]);if(sessionStorage.getItem('mm_design')==='hell')document.documentElement.className='hell'}}catch(e){{}}</script>
 {extra}</head>
 <body>
 <a class="skip" href="#main">{U[lang]['skip']}</a>
@@ -737,9 +736,9 @@ def main():
     write("sitemap.xml", sm)
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     write(".nojekyll", "")
-    if os.environ.get("CUSTOM_DOMAIN"):
-        write("CNAME", DOMAIN + "\n")
-    print("gebaut:", len(urls), "Seiten | Kontaktadresse:", bool(EMAIL), "| Formular-Dienst:", "Web3Forms" if W3F_KEY else "nein (Mailprogramm)", "| CNAME:", bool(os.environ.get("CUSTOM_DOMAIN")))
+    # Seit der Domain-Umstellung am 08.12.2026 immer: ohne diese Datei verliert GitHub Pages die eigene Domain.
+    write("CNAME", DOMAIN + "\n")
+    print("gebaut:", len(urls), "Seiten | Kontaktadresse:", bool(EMAIL), "| Formular-Dienst:", "Web3Forms" if W3F_KEY else "nein (Mailprogramm)", "| CNAME:", DOMAIN)
     return urls
 
 
