@@ -283,3 +283,8 @@ html.hell .hero .btn.ghost{background:rgba(0,0,0,.55);border:2px solid #fff;colo
 html.hell .hero .btn.ghost:hover{background:#fff;color:#17161b!important}
 html.hell #filme .btn.ghost,html.hell #team .btn.ghost{background:transparent;border-color:#fff;color:#fff!important}
 html.hell .langs a[aria-current]{background:#fff;color:#000}
+
+/* Quadratische Clips (How we work) */
+.vid.sq{aspect-ratio:1/1}
+.vgrid.four,.prose .vgrid.four{grid-template-columns:repeat(4,1fr)}
+@media(max-width:700px){.vgrid.four,.prose .vgrid.four{grid-template-columns:1fr 1fr}}

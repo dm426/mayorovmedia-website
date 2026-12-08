@@ -186,6 +186,23 @@ LEGAL = {
 }
 
 POSTS = [
+ {"slug": "how-we-work-postproduktion", "date": "2026-12-08", "date_h": "08.12.2026",
+  "title": "How we work: Vier Handgriffe aus unserer Postproduktion",
+  "teaser": "Licht, Schärfe, Übergänge, Logos: Vier kurze Clips zeigen, was nach dem Dreh am Schnittplatz mit Ihrem Eventfilm passiert.",
+  "image": "how-we-work-postproduktion.jpg", "image_alt": "Standbild aus dem Clip „How we work: Light ’em up!“",
+  "html": """<p>Ein Eventfilm entsteht nur zur Hälfte am Drehtag. Die andere Hälfte passiert danach am Schnittplatz. Was dort geschieht, sieht der Kunde normalerweise nicht. Deshalb haben wir vier kurze Clips gemacht, jeder unter 40 Sekunden lang.</p>
+<p class="note left">Ein Klick auf ein Video lädt es von Vimeo.</p>
+<div class="vgrid four">{{SQ:793651980}}{{SQ:793651930}}{{SQ:793652229}}{{SQ:793652156}}</div>
+<h2>1. Light ’em up! – Licht in der Nachbearbeitung</h2>
+<p>Auf einem Event bestimmen wir das Licht selten selbst. In der Nachbearbeitung holen wir deshalb aus dem Bild heraus, was vor Ort nicht einzurichten war.</p>
+<h2>2. Focus Fix – Schärfe korrigieren</h2>
+<p>Bei Interviews im laufenden Betrieb sitzt die Schärfe nicht in jeder Sekunde perfekt. Der Clip zeigt, wie wir das im Schnitt nachführen.</p>
+<h2>3. Transitions – Übergänge</h2>
+<p>Übergänge geben einem Eventfilm Tempo. Gut gemacht fallen sie nicht auf, sondern tragen von einer Szene in die nächste.</p>
+<h2>4. Logo clean up – Logos bereinigen</h2>
+<p>Manchmal ist im Bild ein Logo zu sehen, das dort nicht hingehört. Der Clip zeigt, wie wir solche Stellen bereinigen.</p>
+<h2>Was das für Ihren Film bedeutet</h2>
+<p>Diese Arbeit steckt in jedem unserer <a href="{{ROOT}}#preise">Pakete</a>: Die Postproduktion ist immer inklusive, der erste Schnitt kommt innerhalb von 48 Stunden. Wie ein Drehtag davor abläuft, lesen Sie unter <a href="{{ROOT}}einblicke/eventtag-hinter-den-kulissen/">So läuft ein Eventtag bei uns</a>.</p>"""},
  {"slug": "eventfilm-in-48-stunden-ablauf", "date": "2026-12-07", "date_h": "07.12.2026",
   "title": "Eventfilm in 48 Stunden: So läuft die Zusammenarbeit ab",
   "teaser": "Von der Buchung bis zum fertigen Film: Was Sie vor, während und nach Ihrem Event in Frankfurt von uns erwarten können.",

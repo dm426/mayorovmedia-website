@@ -13,7 +13,7 @@ Schalter: web3forms_key.txt   Zugangsschlüssel des Formular-Dienstes (ohne Date
 """
 import datetime, html, json, os, re, shutil
 from content import T, VIDEOS, GALLERY, LOGOS, REVIEWS, POSTS, LEGAL
-from pages import PAGES, FILME
+from pages import PAGES, FILME, HWW
 from faq import FAQ, CATS
 from i18n import PATHS, HOME_SEO, ES, U, REFS, HR_FILM
 import pages_en, pages_es
@@ -209,7 +209,11 @@ def write(rel, text):
 
 
 # ---------- Bausteine ----------
-def video_tile(vid, title, root, play, h=""):
+def video_tile(vid, title, root, play, h="", sq=False):
+    if sq:
+        return (f'<button class="vid sq" type="button" data-vimeo="{vid}" data-h="{h}" aria-label="{e(play)}: {e(title)}">'
+                f'<img src="{root}assets/img/video/{vid}.jpg" alt="" loading="lazy" width="960" height="960">'
+                f'<span class="play" aria-hidden="true"></span><span class="vt">{e(title)}</span></button>')
     return (f'<button class="vid" type="button" data-vimeo="{vid}" data-h="{h}" aria-label="{e(play)}: {e(title)}">'
             f'<img src="{root}assets/img/video/{vid}.jpg" alt="" loading="lazy" width="960" height="540">'
             f'<span class="play" aria-hidden="true"></span><span class="vt">{e(title)}</span></button>')
@@ -329,6 +333,9 @@ def home(lang):
   <h2>{hw["team_h"]}</h2>
   <p>{hw["team_p"]}</p>
   <div class="vgrid">{bts}</div>
+  <h3 class="sub-h">{hw["post_h"]}</h3>
+  <p>{hw["post_p"]}</p>
+  <div class="vgrid four">{"".join(video_tile(v, f"{film_title(lang, v)} ({FILME[v]['len']})", root, t["play"], sq=True) for v in HWW)}</div>
   <p class="note"><a href="{root}{lpath(lang, "/einblicke/eventtag-hinter-den-kulissen/").strip("/")}/">{hw["team_link"]}</a></p>
 </section>
 
@@ -535,13 +542,13 @@ AUTHOR = UI_DE["author"]
 # Startseite: Abschnitte, die es in allen drei Sprachen gibt
 HOME_EXTRA = {
     "de": {"stats_label": 'Kennzahlen', "stats": [('10', 'Jahre Erfahrung'), ('400+', 'Events begleitet'), ('48 h', 'bis zum ersten Schnitt'), ('5,0 ★', 'bei Google')], "services_h": "Leistungen", "see_cases": "Fallbeispiele ansehen", "see_guides": "Ratgeber lesen",
-           "team_h": "So arbeiten wir", "team_link": "So läuft ein Eventtag bei uns",
+           "team_h": "So arbeiten wir", "post_h": "Postproduktion", "post_p": "Die Hälfte eines Films entsteht am Schnittplatz. Vier kurze Clips zeigen Handgriffe aus unserer Nachbearbeitung.", "team_link": "So läuft ein Eventtag bei uns",
            "team_p": "Hinter jedem Film steht ein eingespieltes Team für Kamera, Ton, Licht, Bildregie und Schnitt. Drei kurze Einblicke zeigen, wie es bei uns am Set zugeht."},
     "en": {"stats_label": 'Key figures', "stats": [('10', 'years of experience'), ('400+', 'events covered'), ('48 h', 'to the first cut'), ('5.0 ★', 'on Google')], "services_h": "Services", "see_cases": "See case studies", "see_guides": "Read the guides",
-           "team_h": "How we work", "team_link": "What an event day looks like for us",
+           "team_h": "How we work", "post_h": "Post-production", "post_p": "Half of a film is made at the editing desk. Four short clips show techniques from our post-production.", "team_link": "What an event day looks like for us",
            "team_p": "Behind every film there is a well-rehearsed team for camera, sound, lighting, live vision mixing and editing. Three short clips show what it looks like on set."},
     "es": {"stats_label": 'Cifras', "stats": [('10', 'años de experiencia'), ('400+', 'eventos grabados'), ('48 h', 'hasta el primer montaje'), ('5,0 ★', 'en Google')], "services_h": "Servicios", "see_cases": "Ver casos prácticos", "see_guides": "Leer las guías",
-           "team_h": "Así trabajamos", "team_link": "Así es un día de evento con nosotros",
+           "team_h": "Así trabajamos", "post_h": "Posproducción", "post_p": "La mitad de un vídeo se hace en la sala de montaje. Cuatro clips breves muestran técnicas de nuestra posproducción.", "team_link": "Así es un día de evento con nosotros",
            "team_p": "Detrás de cada vídeo hay un equipo coordinado de cámara, sonido, iluminación, realización y montaje. Tres clips breves muestran cómo trabajamos en el set."},
 }
 SECTION = {"leistung": None, "projekt": ("projekte/", "Projekte"), "ratgeber": ("ratgeber/", "Ratgeber")}
@@ -709,7 +716,7 @@ def main():
 <h1>{e(p['title'])}</h1>
 <p class="date">{p['date_h']}</p>
 <img class="post-img" src="../../assets/img/gallery/{p['image']}" alt="{e(p['image_alt'])}" width="1200" height="800">
-{p['html']}
+{re.sub(r"\{\{SQ:(\d+)\}\}", lambda m: video_tile(m.group(1), f"{FILME[m.group(1)]['title']} ({FILME[m.group(1)]['len']})", "../../", "Video abspielen", sq=True), p['html'])}
 {AUTHOR}"""
         write(f"blog/{p['slug']}/index.html", page("de", p["title"] + ("" if len(p["title"]) > 45 else " | Mayorov Media"), p["teaser"], f"/blog/{p['slug']}/", body, "../../",
                                                     extra=ld(art, crumbs_ld([("Startseite", "/"), ("Blog", "/blog/"), (p["title"], f"/blog/{p['slug']}/")])),
