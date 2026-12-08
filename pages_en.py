@@ -501,4 +501,4 @@ PAGES["/ratgeber/eventfilm-kosten/"] = {
 """,
 }
 
-FILMS.update({'793651980': 'How we work: Light ’em up! – lighting in post-production', '793651930': 'How we work: Focus Fix – correcting focus', '793652229': 'How we work: Transitions – transitions in the edit', '793652156': 'How we work: Logo clean up – cleaning up logos'})
+FILMS.update({'793651980': 'How we work: Light ’em up! – adding light accents', '793651930': 'How we work: Focus Fix – correcting focus', '793652229': 'How we work: Transitions – transitions in the edit', '793652156': 'How we work: Logo clean up – cleaning up logos'})

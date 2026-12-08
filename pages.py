@@ -679,5 +679,5 @@ for _p in PAGES:
         assert "718310627" in _p["html"] and "Sportevents" in _p["html"]
 
 # Nachtrag 08.12.2026: vier Clips „How we work“ (Postproduktion, quadratisch)
-FILME.update({'793651980': {'title': 'How we work: Light ’em up! – Licht in der Nachbearbeitung', 'len': '0:38', 'dur': 'PT0M38S', 'date': '2023-01-28'}, '793651930': {'title': 'How we work: Focus Fix – Schärfe korrigieren', 'len': '0:19', 'dur': 'PT0M19S', 'date': '2023-01-28'}, '793652229': {'title': 'How we work: Transitions – Übergänge im Schnitt', 'len': '0:29', 'dur': 'PT0M29S', 'date': '2023-01-28'}, '793652156': {'title': 'How we work: Logo clean up – Logos bereinigen', 'len': '0:36', 'dur': 'PT0M36S', 'date': '2023-01-28'}})
+FILME.update({'793651980': {'title': 'How we work: Light ’em up! – Lichtakzente setzen', 'len': '0:38', 'dur': 'PT0M38S', 'date': '2023-01-28'}, '793651930': {'title': 'How we work: Focus Fix – Schärfe korrigieren', 'len': '0:19', 'dur': 'PT0M19S', 'date': '2023-01-28'}, '793652229': {'title': 'How we work: Transitions – Übergänge im Schnitt', 'len': '0:29', 'dur': 'PT0M29S', 'date': '2023-01-28'}, '793652156': {'title': 'How we work: Logo clean up – Logos bereinigen', 'len': '0:36', 'dur': 'PT0M36S', 'date': '2023-01-28'}})
 HWW = ['793651980', '793651930', '793652229', '793652156']

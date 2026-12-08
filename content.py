@@ -188,13 +188,13 @@ LEGAL = {
 POSTS = [
  {"slug": "how-we-work-postproduktion", "date": "2026-12-08", "date_h": "08.12.2026",
   "title": "How we work: Vier Handgriffe aus unserer Postproduktion",
-  "teaser": "Licht, Schärfe, Übergänge, Logos: Vier kurze Clips zeigen, was nach dem Dreh am Schnittplatz mit Ihrem Eventfilm passiert.",
+  "teaser": "Lichtakzente, Schärfe, Übergänge, Logos: Vier kurze Clips zeigen, was nach dem Dreh am Schnittplatz mit Ihrem Eventfilm passiert.",
   "image": "how-we-work-postproduktion.jpg", "image_alt": "Standbild aus dem Clip „How we work: Light ’em up!“",
   "html": """<p>Ein Eventfilm entsteht nur zur Hälfte am Drehtag. Die andere Hälfte passiert danach am Schnittplatz. Was dort geschieht, sieht der Kunde normalerweise nicht. Deshalb haben wir vier kurze Clips gemacht, jeder unter 40 Sekunden lang.</p>
 <p class="note left">Ein Klick auf ein Video lädt es von Vimeo.</p>
 <div class="vgrid four">{{SQ:793651980}}{{SQ:793651930}}{{SQ:793652229}}{{SQ:793652156}}</div>
-<h2>1. Light ’em up! – Licht in der Nachbearbeitung</h2>
-<p>Auf einem Event bestimmen wir das Licht selten selbst. In der Nachbearbeitung holen wir deshalb aus dem Bild heraus, was vor Ort nicht einzurichten war.</p>
+<h2>1. Light ’em up! – Lichtakzente setzen</h2>
+<p>Mit Effekten arbeiten, Lichtakzente setzen. Heben Sie hervor, was wichtig ist.</p>
 <h2>2. Focus Fix – Schärfe korrigieren</h2>
 <p>Bei Interviews im laufenden Betrieb sitzt die Schärfe nicht in jeder Sekunde perfekt. Der Clip zeigt, wie wir das im Schnitt nachführen.</p>
 <h2>3. Transitions – Übergänge</h2>
