@@ -34,3 +34,4 @@ Die MX-Einträge (E-Mail, Google Workspace) NICHT anfassen – sonst kommen kein
 - `docs/CNAME` wird jetzt bei jedem Bau geschrieben (kein Schalter mehr nötig).
 - Bei Wix: den A-Eintrag 172.66.0.70 durch die vier GitHub-Adressen ersetzen (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153), `www` CNAME auf `dm426.github.io` stellen. MX nicht anfassen.
 - Danach bei GitHub Pages „Enforce HTTPS" einschalten, sobald das Zertifikat ausgestellt ist.
+- **08.12.2026, 20:25 erledigt:** Bei Wix der A-Eintrag auf 185.199.108.153 geändert und 109/110/111 ergänzt. `www` zeigt weiter per CNAME auf mayorovmedia.com (reicht aus, nicht geändert). MX, TXT und die übrigen CNAME-Einträge unberührt. GitHub Pages hat die Domain übernommen (Prüfung läuft). Offen: „Enforce HTTPS" einschalten, sobald das Zertifikat da ist; Sitemap bei Google einreichen.
