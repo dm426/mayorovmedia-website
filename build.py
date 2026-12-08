@@ -20,7 +20,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "docs")
 DOMAIN = "mayorovmedia.com"
 SITE = "https://" + DOMAIN
-CAL = "https://calendly.com/eventfilm-frankfurt-team"
 PHONE, PHONE_H = "+4917622662285", "+49 176 22662285"
 TODAY = datetime.date.today().isoformat()
 LANGS = ["de", "en", "es"]
@@ -45,7 +44,7 @@ BIZ = {"@type": "ProfessionalService", "@id": SITE + "/#business", "name": "Mayo
        "image": SITE + "/assets/img/share.jpg", "logo": SITE + "/assets/img/logo.png", "telephone": PHONE, "email": EMAIL, "priceRange": "€€",
        "address": {"@type": "PostalAddress", "streetAddress": "Seehofstr. 35", "postalCode": "60594", "addressLocality": "Frankfurt am Main", "addressRegion": "Hessen", "addressCountry": "DE"},
        "areaServed": [{"@type": "City", "name": "Frankfurt am Main"}, {"@type": "AdministrativeArea", "name": "Rhein-Main-Gebiet"}],
-       "founder": {"@type": "Person", "name": "Daniel Mayorov"}, "knowsLanguage": ["de", "en"],
+       "founder": {"@type": "Person", "name": "Daniel Mayorov"}, "knowsLanguage": ["de", "en", "es"],
        "sameAs": ["https://vimeo.com/mayorovmedia", "https://share.google/VeqyclJT7M4jQGLSe"]}
 
 
@@ -55,7 +54,7 @@ def mail_link():
 
 def fill(s, root=""):
     return (s.replace("{{MAIL}}", mail_link()).replace("{{PHONE}}", f'<a href="tel:{PHONE}">{PHONE_H}</a>')
-            .replace("{{ROOT}}", root).replace("{{CAL}}", CAL))
+            .replace("{{ROOT}}", root))
 
 
 def ld(*graph):
@@ -247,7 +246,7 @@ def faq_items(lang, root, only_top=False, cat=None):
 
 
 def faq_ld(lang, items):
-    strip = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s))
+    strip = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s.replace("{{PHONE}}", PHONE_H)))
     return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f[lang][0], "acceptedAnswer": {"@type": "Answer", "text": strip(f[lang][1])}} for f in items]}
 
 
@@ -454,7 +453,7 @@ def booking(lang):
 <section class="call">
   <h2>{u['call_h']}</h2>
   <p>{u['call_p']}</p>
-  <p><a class="btn ghost" href="{CAL}" target="_blank" rel="noopener">{u['call_btn']}</a></p>
+  <p><a class="btn ghost" href="tel:{PHONE}">{u['call_btn']} {PHONE_H}</a></p>
 </section>"""
     return page(lang, u["book_title"], u["book_desc"], alts[lang], body, root, alts, extra, cls="panel prose wide-panel")
 

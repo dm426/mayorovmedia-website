@@ -178,11 +178,9 @@ LEGAL = {
 <h2>5. Google Analytics</h2>
 <p>Nur mit Ihrer Einwilligung nutzen wir Google Analytics 4, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, um die Nutzung dieser Website auszuwerten. Dabei können Cookies gesetzt und Nutzungsdaten (z. B. gekürzte IP-Adresse, besuchte Seiten, Gerät, ungefährer Standort) an Google übertragen werden, auch in die USA. Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG, die Sie jederzeit widerrufen können. Google ist unter dem EU-US Data Privacy Framework zertifiziert. Werbe-Tracking (z. B. Google Ads) setzen wir nicht ein.</p>
 {{FORMULAR}}
-<h2>7. Terminbuchung über Calendly</h2>
-<p>Für Telefontermine verlinken wir auf Calendly (Calendly LLC, USA). Erst wenn Sie dort einen Termin wählen, gehen Ihre Angaben an Calendly. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b und f DSGVO; die Übermittlung in die USA stützt sich auf Standardvertragsklauseln.</p>
-<h2>8. Vimeo</h2>
+<h2>7. Vimeo</h2>
 <p>Videos auf dieser Website stammen von Vimeo (Vimeo.com, Inc., USA). Ein Video wird erst geladen, wenn Sie es anklicken. Erst dann wird eine Verbindung zu Vimeo hergestellt und Ihre IP-Adresse übertragen; die Einbindung erfolgt mit der Einstellung „Do Not Track“. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
-<h2>9. Ihre Rechte</h2>
+<h2>8. Ihre Rechte</h2>
 <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen die Verarbeitung (Art. 15–21 DSGVO). Eine erteilte Einwilligung können Sie jederzeit widerrufen. Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
 <p>Stand: Dezember 2026</p>""",
 }
