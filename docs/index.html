@@ -24,6 +24,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
+<script>try{var q=location.search.match(/[?&]design=(hell|dunkel)/);if(q)sessionStorage.setItem('mm_design',q[1]);if(sessionStorage.getItem('mm_design')==='hell')document.documentElement.className='hell'}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://mayorovmedia.com/#business", "name": "Mayorov Media", "url": "https://mayorovmedia.com/", "image": "https://mayorovmedia.com/assets/img/share.jpg", "logo": "https://mayorovmedia.com/assets/img/logo.png", "telephone": "+4917622662285", "email": "dm@mayorovmedia.com", "priceRange": "€€", "address": {"@type": "PostalAddress", "streetAddress": "Seehofstr. 35", "postalCode": "60594", "addressLocality": "Frankfurt am Main", "addressRegion": "Hessen", "addressCountry": "DE"}, "areaServed": [{"@type": "City", "name": "Frankfurt am Main"}, {"@type": "AdministrativeArea", "name": "Rhein-Main-Gebiet"}], "founder": {"@type": "Person", "name": "Daniel Mayorov"}, "knowsLanguage": ["de", "en", "es"], "sameAs": ["https://vimeo.com/mayorovmedia", "https://share.google/VeqyclJT7M4jQGLSe"], "makesOffer": [{"@type": "Offer", "name": "Paket Low-Budget", "price": "890", "priceCurrency": "EUR", "url": "https://mayorovmedia.com/buchen/?paket=2h"}, {"@type": "Offer", "name": "Paket Halbtag", "price": "1490", "priceCurrency": "EUR", "url": "https://mayorovmedia.com/buchen/?paket=4h"}, {"@type": "Offer", "name": "Paket Ganztag", "price": "1990", "priceCurrency": "EUR", "url": "https://mayorovmedia.com/buchen/?paket=8h"}], "description": "Eventfilm und Eventfotografie in Frankfurt und Rhein-Main: feste Pakete ab 890 €, Fotos am Folgetag, erster Videoschnitt in 48 Stunden. 10 Jahre, 400+ Events."}, {"@type": "WebSite", "@id": "https://mayorovmedia.com/#website", "url": "https://mayorovmedia.com/", "name": "Mayorov Media", "inLanguage": ["de", "en", "es"], "publisher": {"@id": "https://mayorovmedia.com/#business"}}]}</script>
 </head>
 <body>
@@ -38,7 +39,7 @@
 </header>
 <main id="main">
 <section class="hero">
-  <video class="hero-bg" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true"><source src="assets/video/bg.mp4" type="video/mp4"></video>
+  <video class="hero-bg" muted loop playsinline preload="none" poster="assets/img/hero-poster.jpg" aria-hidden="true" data-src="assets/video/bg.mp4" data-src-s="assets/video/bg-s.mp4"></video>
   <div class="hero-in">
     <h1>Unkompliziert Eventfilme buchen.</h1>
     <p class="kicker">In 48 Stunden zum Eventfilm!</p>
@@ -51,6 +52,8 @@
 </div>
   </div>
 </section>
+
+<section class="stats" aria-label="Kennzahlen"><div><strong>10</strong><span>Jahre Erfahrung</span></div><div><strong>400+</strong><span>Events begleitet</span></div><div><strong>48 h</strong><span>bis zum ersten Schnitt</span></div><div><strong>5,0 ★</strong><span>bei Google</span></div></section>
 
 <section class="panel" id="track">
   <h2>Unser Track Record</h2>
@@ -83,6 +86,13 @@
   <h2>Eventfilme</h2>
   <p class="note">Ein Klick auf ein Video lädt es von Vimeo.</p>
   <div class="vgrid"><button class="vid" type="button" data-vimeo="1053796329" data-h="" aria-label="Video abspielen: Eventfilm Sommerfest Gauditours"><img src="assets/img/video/1053796329.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Eventfilm Sommerfest Gauditours</span></button><button class="vid" type="button" data-vimeo="987127540" data-h="" aria-label="Video abspielen: Eventfilm Brand USA Independence Day Celebration"><img src="assets/img/video/987127540.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Eventfilm Brand USA Independence Day Celebration</span></button><button class="vid" type="button" data-vimeo="1010291924" data-h="" aria-label="Video abspielen: Eventfilm CommerzReal Hoteleröffnung"><img src="assets/img/video/1010291924.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Eventfilm CommerzReal Hoteleröffnung</span></button><button class="vid" type="button" data-vimeo="1019813680" data-h="c2aaeb342a" aria-label="Video abspielen: Eventfilm Geiger Firmenfeier"><img src="assets/img/video/1019813680.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Eventfilm Geiger Firmenfeier</span></button><button class="vid" type="button" data-vimeo="718310627" data-h="" aria-label="Video abspielen: Eventfilm Pokalfinale Fußballbund"><img src="assets/img/video/718310627.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Eventfilm Pokalfinale Fußballbund</span></button><button class="vid" type="button" data-vimeo="751280973" data-h="" aria-label="Video abspielen: Eventfilm Investment Management Exhibition im Steigenberger Frankfurt"><img src="assets/img/video/751280973.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Eventfilm Investment Management Exhibition im Steigenberger Frankfurt</span></button></div>
+</section>
+
+<section class="panel" id="team">
+  <h2>So arbeiten wir</h2>
+  <p>Hinter jedem Film steht ein eingespieltes Team für Kamera, Ton, Licht, Bildregie und Schnitt. Drei kurze Einblicke zeigen, wie es bei uns am Set zugeht.</p>
+  <div class="vgrid"><button class="vid" type="button" data-vimeo="790785844" data-h="" aria-label="Video abspielen: Behind the Scenes: So entsteht eine Show (Kurzfassung) (1:22)"><img src="assets/img/video/790785844.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Behind the Scenes: So entsteht eine Show (Kurzfassung) (1:22)</span></button><button class="vid" type="button" data-vimeo="783682791" data-h="" aria-label="Video abspielen: Behind the Scenes: So entsteht eine Show (3:54)"><img src="assets/img/video/783682791.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Behind the Scenes: So entsteht eine Show (3:54)</span></button><button class="vid" type="button" data-vimeo="846428069" data-h="" aria-label="Video abspielen: Behind the Scenes: Eventfotografie (0:21)"><img src="assets/img/video/846428069.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Behind the Scenes: Eventfotografie (0:21)</span></button></div>
+  <p class="note"><a href="einblicke/eventtag-hinter-den-kulissen/">So läuft ein Eventtag bei uns</a></p>
 </section>
 
 <section class="panel" id="mehrwert">

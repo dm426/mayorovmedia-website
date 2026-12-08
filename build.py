@@ -4,7 +4,8 @@
 Aufruf:   python3 build.py
 Inhalte:  content.py  Startseite DE/EN, Blog, Impressum, Datenschutz
           i18n.py     Startseite ES, Navigation, Buchung, Formular, Referenzen (DE/EN/ES)
-          pages.py    Leistungsseiten, Fallbeispiele, Ratgeber, Filmverzeichnis
+          pages.py    Leistungsseiten, Fallbeispiele, Ratgeber, Filmverzeichnis (deutsch)
+          pages_en.py / pages_es.py   dieselben Seiten auf Englisch und Spanisch (Schlüssel = deutscher Pfad)
           faq.py      Häufige Fragen (DE/EN/ES)
           static/     Bilder, CSS, JavaScript
 Schalter: web3forms_key.txt   Zugangsschlüssel des Formular-Dienstes (ohne Datei öffnet das Formular das Mailprogramm)
@@ -15,6 +16,9 @@ from content import T, VIDEOS, GALLERY, LOGOS, REVIEWS, POSTS, LEGAL
 from pages import PAGES, FILME
 from faq import FAQ, CATS
 from i18n import PATHS, HOME_SEO, ES, U, REFS, HR_FILM
+import pages_en, pages_es
+
+LOC = {"en": pages_en, "es": pages_es}
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "docs")
@@ -74,6 +78,29 @@ def link(lang, root, target):
     return (root + target) or "./"
 
 
+def lpath(lang, de_path):
+    """Pfad einer Seite in der gewünschten Sprache (Schlüssel ist der deutsche Pfad)."""
+    return de_path if lang == "de" else LOC[lang].SLUGS.get(de_path, de_path)
+
+
+def ui(lang, key):
+    return UI_DE[key] if lang == "de" else LOC[lang].UI[key]
+
+
+def film_title(lang, vid):
+    return FILME[vid]["title"] if lang == "de" else LOC[lang].FILMS[vid]
+
+
+def loc_page(p, lang):
+    """Seite aus pages.py, bei EN/ES mit den übersetzten Texten überschrieben."""
+    if lang == "de":
+        return p
+    q = dict(p)
+    q.update(LOC[lang].PAGES[p["path"]])
+    q["de_path"], q["path"] = p["path"], lpath(lang, p["path"])
+    return q
+
+
 def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/img/share.jpg", og_type="website"):
     canon = SITE + path
     alt = ""
@@ -104,6 +131,7 @@ def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/i
 <link rel="apple-touch-icon" href="{root}assets/img/apple-touch-icon.png">
 <link rel="preload" href="{root}assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}assets/css/site.css">
+<script>try{{var q=location.search.match(/[?&]design=(hell|dunkel)/);if(q)sessionStorage.setItem('mm_design',q[1]);if(sessionStorage.getItem('mm_design')==='hell')document.documentElement.className='hell'}}catch(e){{}}</script>
 {extra}</head>
 <body>
 <a class="skip" href="#main">{U[lang]['skip']}</a>
@@ -131,7 +159,7 @@ def nav(lang, root, alts=None):
 
 def footer(lang, root):
     t, u = T[lang], U[lang]
-    services = "".join(f'<li><a href="{root}{p["path"].strip("/")}/">{e(p["h1"])}{"" if lang == "de" else " (DE)"}</a></li>' for p in PAGES if p["kind"] == "leistung")
+    services = "".join(f'<li><a href="{root}{lpath(lang, p["path"]).strip("/")}/">{e(loc_page(p, lang)["h1"])}</a></li>' for p in PAGES if p["kind"] == "leistung")
     more = "".join(f'<li><a href="{link(lang, root, tg)}">{n}</a></li>' for n, tg in u["foot_links"])
     conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
@@ -288,13 +316,21 @@ def home(lang):
   <div class="stars" aria-label="{t['stars']}">★★★★★</div>
   <blockquote>{e(r['text'])}</blockquote>
 </figure>"""
-    leistungen = ""
-    if lang == "de":
-        cards = "".join(f'<a class="card" href="{p["path"].strip("/")}/"><h3>{e(p["h1"])}</h3><p>{e(p["desc"])}</p></a>' for p in PAGES if p["kind"] == "leistung")
-        leistungen = f"""<section class="panel" id="leistungen">
-  <h2>Leistungen</h2>
+    hw = HOME_EXTRA[lang]
+    cards = "".join(f'<a class="card" href="{root}{lpath(lang, p["path"]).strip("/")}/"><h3>{e(loc_page(p, lang)["h1"])}</h3><p>{e(loc_page(p, lang)["desc"])}</p></a>' for p in PAGES if p["kind"] == "leistung")
+    leistungen = f"""<section class="panel" id="leistungen">
+  <h2>{hw["services_h"]}</h2>
   <div class="cards">{cards}</div>
-  <p class="note"><a href="projekte/">Fallbeispiele ansehen</a> · <a href="ratgeber/">Ratgeber lesen</a></p>
+  <p class="note"><a href="{root}{lpath(lang, "/projekte/").strip("/")}/">{hw["see_cases"]}</a> · <a href="{root}{lpath(lang, "/ratgeber/").strip("/")}/">{hw["see_guides"]}</a></p>
+</section>
+
+"""
+    bts = "".join(video_tile(v, f"{film_title(lang, v)} ({FILME[v]['len']})", root, t["play"]) for v in ("790785844", "783682791", "846428069"))
+    team = f"""<section class="panel" id="team">
+  <h2>{hw["team_h"]}</h2>
+  <p>{hw["team_p"]}</p>
+  <div class="vgrid">{bts}</div>
+  <p class="note"><a href="{root}{lpath(lang, "/einblicke/eventtag-hinter-den-kulissen/").strip("/")}/">{hw["team_link"]}</a></p>
 </section>
 
 """
@@ -305,7 +341,7 @@ def home(lang):
     h = head(lang, t["title"], t["desc"], root, alts[lang], alts, extra) + nav(lang, root, alts)
     h += f"""<main id="main">
 <section class="hero">
-  <video class="hero-bg" autoplay muted loop playsinline preload="metadata" poster="{root}assets/img/hero-poster.jpg" aria-hidden="true"><source src="{root}assets/video/bg.mp4" type="video/mp4"></video>
+  <video class="hero-bg" muted loop playsinline preload="none" poster="{root}assets/img/hero-poster.jpg" aria-hidden="true" data-src="{root}assets/video/bg.mp4" data-src-s="{root}assets/video/bg-s.mp4"></video>
   <div class="hero-in">
     <h1>{t['h1']}</h1>
     <p class="kicker">{t['kicker']}</p>
@@ -315,6 +351,8 @@ def home(lang):
     {cta}
   </div>
 </section>
+
+<section class="stats" aria-label="{hw['stats_label']}">{"".join(f"<div><strong>{n}</strong><span>{x}</span></div>" for n, x in hw["stats"])}</section>
 
 <section class="panel" id="track">
   <h2>{t['track_h']}</h2>
@@ -340,7 +378,7 @@ def home(lang):
   <div class="vgrid">{vids}</div>
 </section>
 
-<section class="panel" id="mehrwert">
+{team}<section class="panel" id="mehrwert">
   <h2>{t['value_h']}</h2>
   <ul class="points">{"".join(f"<li>{x}</li>" for x in t["value_points"])}</ul>
 </section>
@@ -473,17 +511,39 @@ def faq_page(lang):
 
 
 # ---------- Leistungsseiten, Fallbeispiele, Ratgeber (pages.py) ----------
-AUTHOR = ('<aside class="author"><strong>Über den Autor:</strong> Daniel Mayorov ist Gründer von Mayorov Media in Frankfurt und dreht '
+UI_DE = {
+    "home": "Startseite", "projects": "Projekte", "guides": "Ratgeber", "more": "Weiterlesen", "faq": "Häufige Fragen",
+    "vimeo_note": "Ein Klick auf ein Video lädt es von Vimeo.", "play": "Video abspielen", "book_btn": "Paket online buchen",
+    "rating": "", "case": "Fallbeispiel", "guide": "Ratgeber",
+    "projects_title": "Projekte: Eventfilm & Imagefilm Frankfurt | Mayorov Media",
+    "projects_intro": "Fallbeispiele aus unserer Arbeit in Frankfurt und Rhein-Main: Konferenzaufzeichnung, Recruitingfilm, Interviewfilm und Eventfilm am selben Tag.",
+    "guides_title": "Ratgeber Eventfilm: Kosten, Ablauf, Checklisten | Mayorov Media",
+    "guides_intro": "Antworten auf die Fragen, die Veranstalter und Unternehmen vor einem Dreh haben: Kosten, Ablauf und Checklisten.",
+    "author": ('<aside class="author"><strong>Über den Autor:</strong> Daniel Mayorov ist Gründer von Mayorov Media in Frankfurt und dreht '
           'Konferenzen, Firmenevents, Imagefilme und TV-Beiträge, unter anderem für den Hessischen Rundfunk (Doku-Reihe „Mittendrin – Flughafen Frankfurt“). '
           'Er ist Dozent für Bewegtbild an der Deutschen Akademie für Change &amp; Kommunikation (DEACK) und arbeitet in Frankfurt mit Partnern wie dem '
-          'Businessfotografen Jens Braune zusammen.</aside>')
-CTA_TEXT = {
+          'Businessfotografen Jens Braune zusammen.</aside>'),
+    "cta": {
     "event": ("Sie planen eine Konferenz oder ein Firmenevent in Frankfurt oder Rhein-Main?",
               "Wählen Sie Ihr Paket online oder schicken Sie uns Datum und Programm. Pakete ab 890 € (2 Std.) · erster Schnitt in 48 Stunden · Fotos auf Wunsch.",
               "Paket buchen", "@book", "Angebot anfragen"),
     "firma": ("Sie möchten Ihr Unternehmen mit echten Menschen zeigen?",
               "Wir planen den Drehtag mit Ihnen so, dass Ihr Betrieb weiterläuft. Schreiben Sie uns kurz, was Sie vorhaben.",
               "Erstgespräch vereinbaren", "#kontakt", ""),
+},
+}
+AUTHOR = UI_DE["author"]
+# Startseite: Abschnitte, die es in allen drei Sprachen gibt
+HOME_EXTRA = {
+    "de": {"stats_label": 'Kennzahlen', "stats": [('10', 'Jahre Erfahrung'), ('400+', 'Events begleitet'), ('48 h', 'bis zum ersten Schnitt'), ('5,0 ★', 'bei Google')], "services_h": "Leistungen", "see_cases": "Fallbeispiele ansehen", "see_guides": "Ratgeber lesen",
+           "team_h": "So arbeiten wir", "team_link": "So läuft ein Eventtag bei uns",
+           "team_p": "Hinter jedem Film steht ein eingespieltes Team für Kamera, Ton, Licht, Bildregie und Schnitt. Drei kurze Einblicke zeigen, wie es bei uns am Set zugeht."},
+    "en": {"stats_label": 'Key figures', "stats": [('10', 'years of experience'), ('400+', 'events covered'), ('48 h', 'to the first cut'), ('5.0 ★', 'on Google')], "services_h": "Services", "see_cases": "See case studies", "see_guides": "Read the guides",
+           "team_h": "How we work", "team_link": "What an event day looks like for us",
+           "team_p": "Behind every film there is a well-rehearsed team for camera, sound, lighting, live vision mixing and editing. Three short clips show what it looks like on set."},
+    "es": {"stats_label": 'Cifras', "stats": [('10', 'años de experiencia'), ('400+', 'eventos grabados'), ('48 h', 'hasta el primer montaje'), ('5,0 ★', 'en Google')], "services_h": "Servicios", "see_cases": "Ver casos prácticos", "see_guides": "Leer las guías",
+           "team_h": "Así trabajamos", "team_link": "Así es un día de evento con nosotros",
+           "team_p": "Detrás de cada vídeo hay un equipo coordinado de cámara, sonido, iluminación, realización y montaje. Tres clips breves muestran cómo trabajamos en el set."},
 }
 SECTION = {"leistung": None, "projekt": ("projekte/", "Projekte"), "ratgeber": ("ratgeber/", "Ratgeber")}
 # Themen-Schlagworte je Seite: sichtbar als Hashtags, verlinkt auf die passende Leistungsseite (interne Verlinkung)
@@ -503,42 +563,88 @@ TAGS = {
 }
 
 
-def film_tile(vid, root):
-    f = FILME[vid]
-    return video_tile(vid, f"{f['title']} ({f['len']})", root, "Video abspielen")
+def film_tile(vid, root, lang="de"):
+    return video_tile(vid, f"{film_title(lang, vid)} ({FILME[vid]['len']})", root, ui(lang, "play"))
 
 
-def content_page(p):
+def _fig_sizes():
+    """Breite/Höhe jedes Inhaltsbilds aus den deutschen Seiten (für die Kurzform {{FIG:datei|Text}})."""
+    out = {}
+    for p in PAGES:
+        for m in re.finditer(r'assets/img/content/([^"]+)"[^>]*?width="(\d+)" height="(\d+)"', p["html"]):
+            out[m.group(1)] = (m.group(2), m.group(3))
+    return out
+
+
+FIG = _fig_sizes()
+
+
+def expand(html_, lang):
+    """Löst die Kurzformen der übersetzten Seiten auf (siehe pages_en.py)."""
+    m = LOC[lang]
+
+    def fig(x):
+        f, cap = x.group(1), x.group(2)
+        w, h = FIG[f]
+        return (f'<figure class="fig"><img src="{{{{ROOT}}}}assets/img/content/{f}" alt="{e(cap)}" loading="lazy" width="{w}" height="{h}">'
+                f'<figcaption>{e(cap)}</figcaption></figure>')
+
+    def quote(x):
+        text, who = m.QUOTES[x.group(1)]
+        return f'<blockquote class="quote"><p>“{e(text)}”</p><footer>{e(who)}</footer></blockquote>'
+
+    html_ = re.sub(r"\{\{FIG:([^|}]+)\|([^}]+)\}\}", fig, html_)
+    html_ = re.sub(r"\{\{Q:(\w+)\}\}", quote, html_)
+    html_ = html_.replace("{{RATING}}", m.UI["rating"])
+    return re.sub(r"\{\{P:([^}]+)\}\}", lambda x: "{{ROOT}}" + m.SLUGS[x.group(1)].lstrip("/"), html_)
+
+
+def content_page(p0, lang="de"):
+    p = loc_page(p0, lang)
+    de_path = p0["path"]
     root = "../" * (p["path"].strip("/").count("/") + 1)
-    body = re.sub(r"\{\{VID:(\d+)\}\}", lambda m: film_tile(m.group(1), root), p["html"])
+    body = p["html"] if lang == "de" else expand(p["html"], lang)
+    body = re.sub(r"\{\{VID:(\d+)\}\}", lambda m: film_tile(m.group(1), root, lang), body)
+    h2s = re.findall(r"<h2>(.*?)</h2>", body)
     if p["videos"]:
-        body = body.replace('<div class="vgrid">', '<p class="note left">Ein Klick auf ein Video lädt es von Vimeo.</p><div class="vgrid">', 1)
-    if p["path"] == "/eventfotograf-frankfurt/":
-        gal = "".join(f'<figure><img src="{root}assets/img/gallery/{f}" alt="{e(a)}" loading="lazy" width="1200" height="800"></figure>' for f, a, _ in GALLERY)
-        body = body.replace("<h2>Was Sie davon haben</h2>", f'<div class="gal">{gal}</div>\n<h2>Was Sie davon haben</h2>', 1)
+        body = body.replace('<div class="vgrid">', f'<p class="note left">{ui(lang, "vimeo_note")}</p><div class="vgrid">', 1)
+    if de_path == "/eventfotograf-frankfurt/":
+        gi = 1 if lang == "de" else 2
+        gal = "".join(f'<figure><img src="{root}assets/img/gallery/{g[0]}" alt="{e(g[gi])}" loading="lazy" width="1200" height="800"></figure>' for g in GALLERY)
+        body = body.replace(f"<h2>{h2s[0]}</h2>", f'<div class="gal">{gal}</div>\n<h2>{h2s[0]}</h2>', 1)
     if p["kind"] == "leistung" and p["cta"] == "event":
-        body = body.replace("<h3>Referenzfilme</h3>", f'<p><a class="btn" href="{root}buchen/">Paket online buchen</a></p>\n<h3>Referenzfilme</h3>', 1)
-    sec = SECTION[p["kind"]]
-    crumb = f'<p class="crumb"><a href="{root}">Startseite</a>' + (f' › <a href="{root}{sec[0]}">{sec[1]}</a>' if sec else "") + "</p>"
+        h3 = re.search(r"<h3>(.*?)</h3>", body).group(0)
+        body = body.replace(h3, f'<p><a class="btn" href="{root}{PATHS[lang]["book"]}">{ui(lang, "book_btn")}</a></p>\n{h3}', 1)
+    home_href = (root + PATHS[lang]["home"]) or "./"
+    sec = {"leistung": None, "projekt": ("/projekte/", ui(lang, "projects")), "ratgeber": ("/ratgeber/", ui(lang, "guides"))}[p["kind"]]
+    crumb = f'<p class="crumb"><a href="{home_href}">{ui(lang, "home")}</a>' + (f' › <a href="{root}{lpath(lang, sec[0]).strip("/")}/">{sec[1]}</a>' if sec else "") + "</p>"
     tags = ""
-    if p["path"] in TAGS:
-        tags = '<p class="tags">' + " ".join(f'<a href="{root}{h}">#{n}</a>' for n, h in TAGS[p["path"]]) + "</p>"
+    if lang == "de" and de_path in TAGS:
+        tags = '<p class="tags">' + " ".join(f'<a href="{root}{h}">#{n}</a>' for n, h in TAGS[de_path]) + "</p>"
     more = ""
-    if p["links"]:
-        more = '<h2>Weiterlesen</h2><ul class="more">' + "".join(f'<li><a href="{root}{h.lstrip("/")}">{e(t)}</a></li>' for h, t in p["links"]) + "</ul>"
-    c = CTA_TEXT[p["cta"] or "event"]
-    second = f'<a class="btn ghost" href="{root}#kontakt">{c[4]}</a>' if c[4] else ""
-    cta_box = (f'<div class="cta-box"><p class="big">{c[0]}</p><p>{c[1]}</p><div class="cta"><a class="btn" href="{link("de", root, c[3])}">{c[2]}</a>{second}'
-               f'<a class="btn ghost" href="tel:{PHONE}">{PHONE_H}</a></div><p class="note">{mail_link()} · <a href="{root}faq/">Häufige Fragen</a></p></div>')
-    author = AUTHOR if p["kind"] in ("projekt", "ratgeber") else ""
+    if p0["links"]:
+        items = ""
+        for h, t in p0["links"]:
+            if lang != "de":
+                tp = loc_page(BY_PATH[h], lang)
+                pre = {"projekt": ui(lang, "case") + ": ", "ratgeber": ui(lang, "guide") + ": ", "leistung": ""}[tp["kind"]]
+                t = pre + tp["h1"]
+            items += f'<li><a href="{root}{lpath(lang, h).lstrip("/")}">{e(t)}</a></li>'
+        more = f'<h2>{ui(lang, "more")}</h2><ul class="more">{items}</ul>'
+    c = ui(lang, "cta")[p["cta"] or "event"]
+    second = f'<a class="btn ghost" href="{home_href}#kontakt">{c[4]}</a>' if c[4] else ""
+    cta_box = (f'<div class="cta-box"><p class="big">{c[0]}</p><p>{c[1]}</p><div class="cta"><a class="btn" href="{link(lang, root, c[3])}">{c[2]}</a>{second}'
+               f'<a class="btn ghost" href="tel:{PHONE}">{PHONE_H}</a></div><p class="note">{mail_link()} · <a href="{root}{PATHS[lang]["faq"]}">{ui(lang, "faq")}</a></p></div>')
+    author = ui(lang, "author") if p["kind"] in ("projekt", "ratgeber") else ""
     html_ = f'{crumb}\n<p class="kick">{e(p["kicker"])}</p>\n<h1>{e(p["h1"])}</h1>\n{body}{tags}{more}\n{cta_box}\n{author}'
     url = SITE + p["path"]
+    alts = {l: lpath(l, de_path) for l in LANGS}
     graph, og = [], "/assets/img/share.jpg"
-    trail = [("Startseite", "/")] + ([(sec[1], "/" + sec[0])] if sec else []) + [(p["h1"], p["path"])]
+    trail = [(ui(lang, "home"), "/" + PATHS[lang]["home"])] + ([(sec[1], lpath(lang, sec[0]))] if sec else []) + [(p["h1"], p["path"])]
     if p["kind"] == "leistung":
         graph.append({"@type": "Service", "name": p["h1"], "description": p["desc"], "url": url, "areaServed": "Frankfurt Rhein-Main", "provider": BIZ})
     else:
-        art = {"@type": "Article", "headline": p["h1"], "description": p["desc"], "mainEntityOfPage": url, "datePublished": "2026-12-07", "dateModified": TODAY, "inLanguage": "de",
+        art = {"@type": "Article", "headline": p["h1"], "description": p["desc"], "mainEntityOfPage": url, "datePublished": "2026-12-07", "dateModified": TODAY, "inLanguage": lang,
                "author": {"@type": "Person", "name": "Daniel Mayorov", "url": SITE + "/"},
                "publisher": {"@type": "Organization", "name": "Mayorov Media", "url": SITE + "/", "logo": SITE + "/assets/img/logo.png"}}
         if p["image"]:
@@ -548,24 +654,35 @@ def content_page(p):
     graph.append(crumbs_ld(trail))
     if p["faq"]:
         graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
-    for vid in p["videos"]:
+    by = {"de": "ein Film von Mayorov Media, Frankfurt.", "en": "a film by Mayorov Media, Frankfurt.", "es": "un vídeo de Mayorov Media, Fráncfort."}[lang]
+    for vid in p0["videos"]:
         f = FILME[vid]
-        graph.append({"@type": "VideoObject", "name": f["title"], "description": f"{f['title']} – ein Film von Mayorov Media, Frankfurt.",
+        graph.append({"@type": "VideoObject", "name": film_title(lang, vid), "description": f"{film_title(lang, vid)} – {by}",
                       "thumbnailUrl": f"{SITE}/assets/img/video/{vid}.jpg", "uploadDate": f["date"], "duration": f["dur"],
                       "embedUrl": f"https://player.vimeo.com/video/{vid}"})
-    return page("de", p["title"], p["desc"], p["path"], html_, root, extra=ld(*graph), og_image=og, og_type="website" if p["kind"] == "leistung" else "article")
+    return page(lang, p["title"], p["desc"], p["path"], html_, root, alts=alts, extra=ld(*graph), og_image=og, og_type="website" if p["kind"] == "leistung" else "article")
 
 
-def overview(kind, title, h1, intro, path, extra_cards=""):
+BY_PATH = {p["path"]: p for p in PAGES}
+
+
+def overview(kind, lang="de", extra_cards=""):
+    key = {"projekt": "projects", "ratgeber": "guides"}[kind]
+    de_path = {"projekt": "/projekte/", "ratgeber": "/ratgeber/"}[kind]
+    path = lpath(lang, de_path)
+    root = "../" * (path.strip("/").count("/") + 1)
+    title, h1, intro = ui(lang, key + "_title"), ui(lang, key), ui(lang, key + "_intro")
     cards = ""
-    for p in PAGES:
-        if p["kind"] != kind:
+    for p0 in PAGES:
+        if p0["kind"] != kind:
             continue
-        href = "../" + p["path"].strip("/") + "/"
-        img = f'<img src="../assets/img/content/{p["image"]}" alt="" loading="lazy" width="600" height="400">' if p["image"] else '<span class="noimg" aria-hidden="true"></span>'
-        cards += f'<a class="post-card" href="{href}">{img}<div><p class="date">{e(p["kicker"])}</p><h2>{e(p["h1"])}</h2><p>{e(p["desc"])}</p></div></a>'
-    body = f'<p class="crumb"><a href="../">Startseite</a></p><h1>{h1}</h1><p class="intro">{intro}</p><div class="posts">{cards}{extra_cards}</div>'
-    return page("de", title, intro, path, body, "../", extra=ld(crumbs_ld([("Startseite", "/"), (h1, path)])))
+        p = loc_page(p0, lang)
+        img = f'<img src="{root}assets/img/content/{p["image"]}" alt="" loading="lazy" width="600" height="400">' if p["image"] else '<span class="noimg" aria-hidden="true"></span>'
+        cards += f'<a class="post-card" href="{root}{p["path"].strip("/")}/">{img}<div><p class="date">{e(p["kicker"])}</p><h2>{e(p["h1"])}</h2><p>{e(p["desc"])}</p></div></a>'
+    home_href = (root + PATHS[lang]["home"]) or "./"
+    body = f'<p class="crumb"><a href="{home_href}">{ui(lang, "home")}</a></p><h1>{h1}</h1><p class="intro">{intro}</p><div class="posts">{cards}{extra_cards}</div>'
+    alts = {l: lpath(l, de_path) for l in LANGS}
+    return page(lang, title, intro, path, body, root, alts=alts, extra=ld(crumbs_ld([(ui(lang, "home"), "/" + PATHS[lang]["home"]), (h1, path)])))
 
 
 def main():
@@ -603,15 +720,15 @@ def main():
     write("blog/index.html", page("de", "Blog: Eventfilm & Eventfotografie in Frankfurt | Mayorov Media", blog_intro, "/blog/",
                                   f'<p class="crumb"><a href="../">Startseite</a></p><h1>Blog</h1><p class="intro">{blog_intro}</p><div class="posts">{blog_cards.replace("HREF", "")}</div>'
                                   '<p class="note left">Mehr zum Lesen: <a href="../ratgeber/">Ratgeber</a> · <a href="../projekte/">Projekte</a> · <a href="../faq/">Häufige Fragen</a></p>', "../"))
-    for p in PAGES:
-        write(p["path"].strip("/") + "/index.html", content_page(p))
-        urls.append(p["path"])
-    write("projekte/index.html", overview("projekt", "Projekte: Eventfilm & Imagefilm Frankfurt | Mayorov Media", "Projekte",
-                                          "Fallbeispiele aus unserer Arbeit in Frankfurt und Rhein-Main: Konferenzaufzeichnung, Recruitingfilm, Interviewfilm und Eventfilm am selben Tag.", "/projekte/"))
-    write("ratgeber/index.html", overview("ratgeber", "Ratgeber Eventfilm: Kosten, Ablauf, Checklisten | Mayorov Media", "Ratgeber",
-                                          "Antworten auf die Fragen, die Veranstalter und Unternehmen vor einem Dreh haben: Kosten, Ablauf und Checklisten.", "/ratgeber/",
-                                          blog_cards.replace("HREF", "../blog/")))
-    urls += ["/projekte/", "/ratgeber/", "/blog/", "/impressum/", "/datenschutz/"]
+    for lang in LANGS:
+        for p in PAGES:
+            path = lpath(lang, p["path"])
+            write(path.strip("/") + "/index.html", content_page(p, lang))
+            urls.append(path)
+        write(lpath(lang, "/projekte/").strip("/") + "/index.html", overview("projekt", lang))
+        write(lpath(lang, "/ratgeber/").strip("/") + "/index.html", overview("ratgeber", lang, blog_cards.replace("HREF", "../blog/") if lang == "de" else ""))
+        urls += [lpath(lang, "/projekte/"), lpath(lang, "/ratgeber/")]
+    urls += ["/blog/", "/impressum/", "/datenschutz/"]
     nf = page("de", "Seite nicht gefunden | Mayorov Media", "Diese Seite gibt es nicht.", "/404.html",
               '<h1>Seite nicht gefunden</h1><p>Diese Seite gibt es nicht (mehr).</p><p><a class="btn" href="/">Zur Startseite</a></p>', "/")
     write("404.html", nf.replace('content="index, follow', 'content="noindex, follow'))

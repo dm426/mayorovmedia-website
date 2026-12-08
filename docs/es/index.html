@@ -24,6 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
+<script>try{var q=location.search.match(/[?&]design=(hell|dunkel)/);if(q)sessionStorage.setItem('mm_design',q[1]);if(sessionStorage.getItem('mm_design')==='hell')document.documentElement.className='hell'}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://mayorovmedia.com/#business", "name": "Mayorov Media", "url": "https://mayorovmedia.com/", "image": "https://mayorovmedia.com/assets/img/share.jpg", "logo": "https://mayorovmedia.com/assets/img/logo.png", "telephone": "+4917622662285", "email": "dm@mayorovmedia.com", "priceRange": "€€", "address": {"@type": "PostalAddress", "streetAddress": "Seehofstr. 35", "postalCode": "60594", "addressLocality": "Frankfurt am Main", "addressRegion": "Hessen", "addressCountry": "DE"}, "areaServed": [{"@type": "City", "name": "Frankfurt am Main"}, {"@type": "AdministrativeArea", "name": "Rhein-Main-Gebiet"}], "founder": {"@type": "Person", "name": "Daniel Mayorov"}, "knowsLanguage": ["de", "en", "es"], "sameAs": ["https://vimeo.com/mayorovmedia", "https://share.google/VeqyclJT7M4jQGLSe"], "makesOffer": [{"@type": "Offer", "name": "Paquete económico", "price": "890", "priceCurrency": "EUR", "url": "https://mayorovmedia.com/es/reservar/?paket=2h"}, {"@type": "Offer", "name": "Paquete medio día", "price": "1490", "priceCurrency": "EUR", "url": "https://mayorovmedia.com/es/reservar/?paket=4h"}, {"@type": "Offer", "name": "Paquete día completo", "price": "1990", "priceCurrency": "EUR", "url": "https://mayorovmedia.com/es/reservar/?paket=8h"}], "description": "Equipo local de vídeo y foto para eventos en Frankfurt (Fráncfort). Paquetes con precio fijo desde 890 €, fotos al día siguiente y primer montaje en 48 horas."}, {"@type": "WebSite", "@id": "https://mayorovmedia.com/#website", "url": "https://mayorovmedia.com/", "name": "Mayorov Media", "inLanguage": ["de", "en", "es"], "publisher": {"@id": "https://mayorovmedia.com/#business"}}]}</script>
 </head>
 <body>
@@ -31,14 +32,14 @@
 <header class="top">
   <div class="top-in">
     <a class="brand" href="../es/" aria-label="Mayorov Media – Inicio"><img src="../assets/img/logo.png" alt="Mayorov Media" width="84" height="53"></a>
-    <nav aria-label="Navegación principal"><a href="../es/#service">Servicio</a><a href="../es/#filme">Vídeos</a><a href="../es/#preise">Precios</a><a href="../es/preguntas-frecuentes/">Preguntas</a><a href="../es/#kontakt">Contacto</a></nav>
+    <nav aria-label="Navegación principal"><a href="../es/#leistungen">Servicios</a><a href="../es/proyectos/">Proyectos</a><a href="../es/#preise">Precios</a><a href="../es/guias/">Guías</a><a href="../es/preguntas-frecuentes/">Preguntas</a><a href="../es/#kontakt">Contacto</a></nav>
     <a class="btn small" href="../es/reservar/">Reservar</a>
     <div class="langs" role="group" aria-label="Sprache / Language / Idioma"><a href="../" hreflang="de" lang="de">DE</a><a href="../en/" hreflang="en" lang="en">EN</a><a href="../es/" hreflang="es" lang="es" aria-current="true">ES</a></div>
   </div>
 </header>
 <main id="main">
 <section class="hero">
-  <video class="hero-bg" autoplay muted loop playsinline preload="metadata" poster="../assets/img/hero-poster.jpg" aria-hidden="true"><source src="../assets/video/bg.mp4" type="video/mp4"></video>
+  <video class="hero-bg" muted loop playsinline preload="none" poster="../assets/img/hero-poster.jpg" aria-hidden="true" data-src="../assets/video/bg.mp4" data-src-s="../assets/video/bg-s.mp4"></video>
   <div class="hero-in">
     <h1>Vídeos de eventos en Frankfurt, sin complicaciones.</h1>
     <p class="kicker">¡Su vídeo del evento en 48 horas!</p>
@@ -51,6 +52,8 @@
 </div>
   </div>
 </section>
+
+<section class="stats" aria-label="Cifras"><div><strong>10</strong><span>años de experiencia</span></div><div><strong>400+</strong><span>eventos grabados</span></div><div><strong>48 h</strong><span>hasta el primer montaje</span></div><div><strong>5,0 ★</strong><span>en Google</span></div></section>
 
 <section class="panel" id="track">
   <h2>Nuestra trayectoria</h2>
@@ -73,10 +76,23 @@
 </div>
 </section>
 
+<section class="panel" id="leistungen">
+  <h2>Servicios</h2>
+  <div class="cards"><a class="card" href="../es/video-de-eventos-frankfurt/"><h3>Vídeo de eventos en Fráncfort</h3><p>Vídeos de conferencias, eventos de empresa y celebraciones en Fráncfort y Rin-Meno. Paquetes fijos desde 890 €, primer montaje en 48 horas.</p></a><a class="card" href="../es/video-de-conferencias-frankfurt/"><h3>Grabación de conferencias</h3><p>Grabamos ponencias, mesas redondas y keynotes con varias cámaras: diapositivas en imagen y sonido de la mesa de sala. Precios fijos, montaje en 48 h.</p></a><a class="card" href="../es/fotografo-de-eventos-frankfurt/"><h3>Fotógrafo de eventos en Fráncfort</h3><p>Fotografía de conferencias y eventos de empresa en Fráncfort: escenario, público, networking y detalles, con entrega ordenada y editada.</p></a><a class="card" href="../es/video-corporativo-frankfurt/"><h3>Vídeo corporativo y de reclutamiento</h3><p>Vídeos corporativos con sus empleados reales: en la oficina, en la nave, en la empresa. Planificamos el rodaje para que su actividad no se detenga.</p></a></div>
+  <p class="note"><a href="../es/proyectos/">Ver casos prácticos</a> · <a href="../es/guias/">Leer las guías</a></p>
+</section>
+
 <section class="panel" id="filme">
   <h2>Vídeos de eventos</h2>
   <p class="note">Al hacer clic en un vídeo, se carga desde Vimeo.</p>
   <div class="vgrid"><button class="vid" type="button" data-vimeo="1053796329" data-h="" aria-label="Reproducir vídeo: Vídeo de evento: fiesta de verano de Gauditours"><img src="../assets/img/video/1053796329.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Vídeo de evento: fiesta de verano de Gauditours</span></button><button class="vid" type="button" data-vimeo="987127540" data-h="" aria-label="Reproducir vídeo: Vídeo de evento: Brand USA, celebración del Día de la Independencia"><img src="../assets/img/video/987127540.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Vídeo de evento: Brand USA, celebración del Día de la Independencia</span></button><button class="vid" type="button" data-vimeo="1010291924" data-h="" aria-label="Reproducir vídeo: Vídeo de evento: inauguración de hotel CommerzReal"><img src="../assets/img/video/1010291924.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Vídeo de evento: inauguración de hotel CommerzReal</span></button><button class="vid" type="button" data-vimeo="1019813680" data-h="c2aaeb342a" aria-label="Reproducir vídeo: Vídeo de evento: fiesta de empresa de Geiger"><img src="../assets/img/video/1019813680.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Vídeo de evento: fiesta de empresa de Geiger</span></button><button class="vid" type="button" data-vimeo="718310627" data-h="" aria-label="Reproducir vídeo: Vídeo de evento: final de copa de fútbol"><img src="../assets/img/video/718310627.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Vídeo de evento: final de copa de fútbol</span></button><button class="vid" type="button" data-vimeo="751280973" data-h="" aria-label="Reproducir vídeo: Vídeo de evento: Investment Management Exhibition, Steigenberger Frankfurt"><img src="../assets/img/video/751280973.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Vídeo de evento: Investment Management Exhibition, Steigenberger Frankfurt</span></button></div>
+</section>
+
+<section class="panel" id="team">
+  <h2>Así trabajamos</h2>
+  <p>Detrás de cada vídeo hay un equipo coordinado de cámara, sonido, iluminación, realización y montaje. Tres clips breves muestran cómo trabajamos en el set.</p>
+  <div class="vgrid"><button class="vid" type="button" data-vimeo="790785844" data-h="" aria-label="Reproducir vídeo: Entre bastidores: así se hace un show (versión corta) (1:22)"><img src="../assets/img/video/790785844.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Entre bastidores: así se hace un show (versión corta) (1:22)</span></button><button class="vid" type="button" data-vimeo="783682791" data-h="" aria-label="Reproducir vídeo: Entre bastidores: así se hace un show (3:54)"><img src="../assets/img/video/783682791.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Entre bastidores: así se hace un show (3:54)</span></button><button class="vid" type="button" data-vimeo="846428069" data-h="" aria-label="Reproducir vídeo: Entre bastidores: fotografía de eventos (0:21)"><img src="../assets/img/video/846428069.jpg" alt="" loading="lazy" width="960" height="540"><span class="play" aria-hidden="true"></span><span class="vt">Entre bastidores: fotografía de eventos (0:21)</span></button></div>
+  <p class="note"><a href="../es/entre-bastidores/dia-de-evento/">Así es un día de evento con nosotros</a></p>
 </section>
 
 <section class="panel" id="mehrwert">
@@ -278,8 +294,8 @@
 <footer class="foot">
   <div class="foot-in">
     <div><img src="../assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p>Vídeo y fotografía de eventos en Frankfurt y la región Rin-Meno.</p></div>
-    <div><h2>Servicios</h2><ul><li><a href="../eventfilm-frankfurt/">Eventfilm Frankfurt (DE)</a></li><li><a href="../konferenz-video-frankfurt/">Konferenz filmen &amp; aufzeichnen (DE)</a></li><li><a href="../eventfotograf-frankfurt/">Eventfotograf Frankfurt (DE)</a></li><li><a href="../imagefilm-frankfurt/">Imagefilm &amp; Recruitingvideo (DE)</a></li></ul></div>
-    <div><h2>Más</h2><ul><li><a href="../es/preguntas-frecuentes/">Preguntas frecuentes</a></li><li><a href="../es/reservar/">Reservar un paquete</a></li><li><a href="../projekte/">Proyectos (en alemán)</a></li><li><a href="../ratgeber/">Guías (en alemán)</a></li></ul></div>
+    <div><h2>Servicios</h2><ul><li><a href="../es/video-de-eventos-frankfurt/">Vídeo de eventos en Fráncfort</a></li><li><a href="../es/video-de-conferencias-frankfurt/">Grabación de conferencias</a></li><li><a href="../es/fotografo-de-eventos-frankfurt/">Fotógrafo de eventos en Fráncfort</a></li><li><a href="../es/video-corporativo-frankfurt/">Vídeo corporativo y de reclutamiento</a></li></ul></div>
+    <div><h2>Más</h2><ul><li><a href="../es/proyectos/">Proyectos y casos prácticos</a></li><li><a href="../es/guias/">Guías</a></li><li><a href="../es/preguntas-frecuentes/">Preguntas frecuentes</a></li><li><a href="../es/reservar/">Reservar un paquete</a></li><li><a href="../blog/">Blog (en alemán)</a></li></ul></div>
     <div><h2>Contacto</h2><p>Mayorov Media<br>Seehofstr. 35<br>60594 Frankfurt am Main</p><p><a href="tel:+4917622662285">+49 176 22662285</a><br><a href="mailto:dm@mayorovmedia.com">dm@mayorovmedia.com</a></p></div>
   </div>
   <p class="legal">© 2026 Mayorov Media · <a href="../impressum/">Aviso legal (DE)</a> · <a href="../datenschutz/">Privacidad (DE)</a> · <a href="#" id="open_preferences_center">Ajustes de cookies</a></p>

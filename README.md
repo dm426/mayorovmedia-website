@@ -50,3 +50,10 @@ Nicht direkt in `docs/` ändern: Der Ordner wird bei jedem Bauen neu erzeugt.
 
 ## Eigene Domain
 Siehe `UMSTELLUNG.md`.
+
+## Stand 08.12.2026 (abends)
+- **Drei Sprachen vollständig:** Leistungsseiten, Fallbeispiele und Ratgeber gibt es jetzt auch auf Englisch (`pages_en.py`, unter `/en/…`) und Spanisch (`pages_es.py`, unter `/es/…`). Schlüssel ist immer der deutsche Pfad aus `pages.py`. Wer einen deutschen Text ändert, ändert denselben Abschnitt in beiden Dateien mit. Der Blog bleibt deutsch.
+- **Regel:** Neue Seite = Eintrag in `pages.py` **und** in `pages_en.py` + `pages_es.py` (Texte, Pfad in `SLUGS`). Neuer Film = Eintrag in `FILME` und in `FILMS` beider Sprachdateien, Vorschaubild nach `static/img/video/<nummer>.jpg`.
+- **Heller Entwurf:** Die Adresse mit `?design=hell` zeigt die ganze Seite im hellen Entwurf, `?design=dunkel` schaltet zurück (gilt nur im eigenen Browserfenster). Die Regeln stehen am Ende von `static/css/site.css` unter `html.hell`. Nach Daniels Freigabe wird der Entwurf zum Standard und der Umschalter in `build.py` (`head()`) entfernt.
+- **Hintergrundvideo:** wird erst nach dem Seitenaufbau geladen; am Handy die kleinere Fassung `bg-s.mp4`, im Datensparmodus nur das Standbild.
+- **Neu auf der Startseite:** Kennzahlen-Leiste und Abschnitt „So arbeiten wir" mit den Behind-the-Scenes-Clips (Vimeo 790785844, 783682791, 846428069). Fußball-Beispiel (Vimeo 718310627) steht bei den Referenzfilmen der Eventfilm-Seite.

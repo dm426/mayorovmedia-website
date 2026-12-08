@@ -661,3 +661,19 @@ PAGES = [
 """,
  },
 ]
+
+# Nachtrag 08.12.2026: Behind-the-Scenes-Clips und Fußball-Beispiel (Daniel)
+FILME.update({'790785844': {'title': 'Behind the Scenes: So entsteht eine Show (Kurzfassung)', 'dur': 'PT1M22S', 'len': '1:22', 'date': '2023-01-19'}, '783682791': {'title': 'Behind the Scenes: So entsteht eine Show', 'dur': 'PT3M54S', 'len': '3:54', 'date': '2022-12-22'}, '718310627': {'title': 'Eventfilm: Pokalfinale im Carl-Benz-Stadion, Mannheim', 'dur': 'PT2M29S', 'len': '2:29', 'date': '2022-06-08'}})
+for _p in PAGES:
+    if _p["path"] == "/einblicke/eventtag-hinter-den-kulissen/":
+        _p["videos"] = ["790785844", "783682791", "846428069"]
+        _p["html"] = _p["html"].replace('<h3>Kurzer Einblick im Film</h3>\n<div class="vgrid">{{VID:846428069}}</div>',
+            '<h3>Unser Team bei der Arbeit</h3>\n<div class="vgrid">{{VID:790785844}}{{VID:783682791}}{{VID:846428069}}</div>\n'
+            '<p>Die beiden Filme „So entsteht eine Show“ zeigen unser Team bei einer Show-Produktion, der dritte Clip beim Fotografieren auf einem Event.</p>')
+        assert "790785844" in _p["html"]
+    if _p["path"] == "/eventfilm-frankfurt/":
+        _p["videos"] = ["885716472", "1053796329", "1010291924", "987127540", "718310627", "850891077"]
+        _p["html"] = _p["html"].replace("{{VID:987127540}}{{VID:850891077}}", "{{VID:987127540}}{{VID:718310627}}{{VID:850891077}}")
+        _p["html"] = _p["html"].replace("<li>Details: Location, Branding, Catering, Sponsoren</li>",
+            "<li>Details: Location, Branding, Catering, Sponsoren</li><li>Sportevents, zum Beispiel ein Pokalfinale im Stadion</li>")
+        assert "718310627" in _p["html"] and "Sportevents" in _p["html"]

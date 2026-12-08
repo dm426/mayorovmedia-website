@@ -42,3 +42,10 @@ entschieden: alles einbauen, gelb markierte Stellen weglassen. So wurde das umge
 - Referenz-Links von Daniel geliefert und eingetragen (Capcora LinkedIn, DEACK Dozentenseite, Jens Braune Partnerseite).
 - Bewertungen: Daniel will auch aktuelle Messekunden zeigen – bleibt wie es ist.
 - FAQ und Buchungstext: Daniel korrigiert selbst (Text am 08.12. im Chat übergeben).
+
+## Stand 08.12.2026 (abends)
+- **Englisch/Spanisch:** Alle Leistungsseiten, Fallbeispiele und Ratgeber sind von Claude übersetzt, nicht muttersprachlich gegengelesen. Kundenstimmen sind übersetzt und als „übersetzt" gekennzeichnet. Drei Schaubilder (Kameraplan, Interview-Aufbau, sechs Verwendungen, Ablauf) haben weiter deutsche Beschriftung.
+- **Fußball-Beispiel:** Titel „Pokalfinale im Carl-Benz-Stadion, Mannheim" stammt aus dem Vimeo-Titel und dem Vorschaubild. Auftraggeber, Datum und Umfang fehlen – für ein eigenes Fallbeispiel braucht es Daniels Angaben.
+- **„So entsteht eine Show":** Beschreibung („Show-Produktion") ist aus Titel und Vorschaubild abgeleitet; Kunde und Anlass bitte von Daniel bestätigen lassen.
+- **Kennzahl „5,0 ★ bei Google"** stützt sich auf das Mayorov-Media-Profil (12 Bewertungen, Stand 07.12.2026).
+- **Heller Entwurf** wartet auf Daniels Freigabe.

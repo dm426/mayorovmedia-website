@@ -211,3 +211,59 @@ p{margin:0 0 1rem}
 html,body{overflow-x:clip}
 .form-msg.info{color:#fff;background:#1f3550}
 .refs a{color:var(--accent)}
+
+/* Kennzahlen unter dem Kopfbild */
+.stats{max-width:1100px;margin:0 auto;padding:26px 16px 6px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center}
+.stats div{padding:6px 4px}
+.stats strong{display:block;font-size:clamp(1.9rem,5vw,3rem);font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.stats span{color:var(--muted);font-size:.95rem;text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:640px){.stats{grid-template-columns:1fr 1fr;gap:18px 10px}}
+
+/* ===== Heller Entwurf (08.12.2026). Vorschau über ?design=hell – wird nach Daniels Freigabe zum Standard. ===== */
+html.hell{color-scheme:light;--bg:#f4f2ed;--panel:#fff;--line:#dedbd2;--text:#17161b;--muted:#5d5b66;--accent:#ab1f00;--card:#f7f6f2}
+html.hell body{background:var(--bg)}
+html.hell .hero{min-height:min(92vh,820px);place-items:end start;text-align:left;color:#fff}
+html.hell .hero-bg{opacity:1}
+html.hell .hero::after{background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.28) 60%,rgba(0,0,0,.1)),linear-gradient(to top,rgba(0,0,0,.55),transparent 45%)}
+html.hell .hero-in{max-width:1100px;width:100%;margin:0 auto;padding:60px clamp(18px,5vw,48px) 64px}
+html.hell .hero h1{font-size:clamp(2.3rem,6.6vw,4.6rem);line-height:1.02;letter-spacing:-.01em;max-width:13em}
+html.hell .hero .kicker,html.hell .hero .sub{text-align:left;color:#ffc2b6}
+html.hell .hero .lead{margin-inline:0;max-width:640px}
+html.hell .hero .cta{justify-content:flex-start}
+html.hell .hero .btn.ghost{border-color:#fff;color:#fff!important}
+html.hell .stats{padding:34px 16px 14px}
+html.hell .stats strong{color:var(--accent)}
+html.hell .panel{box-shadow:0 1px 2px rgba(20,20,30,.05),0 18px 50px rgba(20,20,30,.08);border-radius:16px;margin:34px auto}
+html.hell h2{letter-spacing:.04em}
+html.hell .btn.ghost{border-color:var(--text);color:var(--text)!important}
+html.hell .logos{background:var(--card)}
+html.hell #filme,html.hell #team,html.hell #eindruecke{max-width:1100px}
+html.hell #filme,html.hell #team{background:#17161b;color:#fff;--muted:#c9c8d0;--accent:#ff8a7a;box-shadow:0 18px 50px rgba(20,20,30,.25)}
+html.hell #filme a,html.hell #team a{color:#fff}
+html.hell .vid img{opacity:.95}
+html.hell .vid{border-radius:10px}
+html.hell .gal figure{border-radius:8px}
+html.hell .pkg,html.hell .card,html.hell .qa,html.hell .post-card,html.hell .opt-in,html.hell .book-sum{background:var(--card)}
+html.hell .pkg{border-radius:14px;padding:26px 20px}
+html.hell .card h3{color:var(--text)}
+html.hell .card{color:var(--text)}
+html.hell .card:hover,html.hell .pkg:hover{border-color:var(--accent)}
+html.hell .post-card{color:var(--text)!important;background:#fff}
+html.hell .glance,html.hell .facts,html.hell .quote,html.hell .tbl thead th{background:var(--card)}
+html.hell .rev{box-shadow:0 8px 24px rgba(20,20,30,.08)}
+html.hell .form input,html.hell .form textarea,html.hell .form select{background:#fff;color:var(--text)}
+html.hell .form select{background-image:linear-gradient(45deg,transparent 50%,#5d5b66 50%),linear-gradient(135deg,#5d5b66 50%,transparent 50%)}
+html.hell .form input[type=date],html.hell .form input[type=time]{color-scheme:light}
+html.hell .form input:hover,html.hell .form textarea:hover,html.hell .form select:hover{border-color:#9b9992}
+html.hell .form input:focus,html.hell .form textarea:focus,html.hell .form select:focus{box-shadow:0 0 0 3px rgba(171,31,0,.18)}
+html.hell .form legend,html.hell .form .check,html.hell .form label.opt{color:var(--text)}
+html.hell .opt:hover .opt-in{border-color:#9b9992}
+html.hell .opt input:checked+.opt-in{background:#fdeeea;border-color:var(--red)}
+html.hell .form-msg{color:#8a1a00;background:#fde7e2}
+html.hell .form-ok{background:#e9f6ed}
+html.hell .form-ok a,html.hell .contact-line a{color:var(--text)}
+html.hell .tags a:hover{color:var(--text)!important}
+html.hell .fig img{box-shadow:0 8px 24px rgba(20,20,30,.1)}
+html.hell .foot{background:#17161b;margin-top:60px;--muted:#c9c8d0}
+html.hell .cta-box{background:var(--card)}
+html.hell .prose h1{font-size:clamp(1.9rem,4.6vw,2.7rem);letter-spacing:-.01em}
