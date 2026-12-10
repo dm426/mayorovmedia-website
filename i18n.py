@@ -13,7 +13,7 @@ PATHS = {
 # Überschreibt Titel/Beschreibung der Startseiten (SEO-Feinschliff 07.12.2026)
 HOME_SEO = {
  "de": {"title": "Eventfilm & Eventfotograf Frankfurt | Mayorov Media",
-        "desc": "Eventfilm und Eventfotografie in Frankfurt und Rhein-Main: feste Pakete ab 890 €, Fotos am Folgetag, erster Videoschnitt in 48 Stunden. 10 Jahre, 400+ Events.",
+        "desc": "Eventfilm und Eventfotografie in Frankfurt und Rhein-Main: feste Pakete ab 890 €, Fotos am Folgetag, erster Videoschnitt in 48 Stunden.",
         "sub": "Eventfilm &amp; Eventfotografie in Frankfurt · Messen – Konferenzen – Firmenfeiern"},
  "en": {"title": "Event Videographer & Photographer Frankfurt | Mayorov Media",
         "desc": "Local event video and photo team in Frankfurt, Germany. Fixed-price packages from €890, photos the next day, first video cut within 48 hours.",
@@ -22,7 +22,7 @@ HOME_SEO = {
 
 ES = {
   "title": "Vídeo y fotografía de eventos en Frankfurt | Mayorov Media",
-  "desc": "Equipo local de vídeo y foto para eventos en Frankfurt (Fráncfort). Paquetes con precio fijo desde 890 €, fotos al día siguiente y primer montaje en 48 horas.",
+  "desc": "Vídeo y foto de eventos en Frankfurt (Fráncfort): paquetes con precio fijo desde 890 €, fotos al día siguiente y primer montaje en 48 horas.",
   "nav_label": "Navegación principal", "nav_service": "Servicio", "nav_films": "Vídeos", "nav_prices": "Precios", "nav_reviews": "Opiniones", "nav_contact": "Contacto",
   "imprint": "Aviso legal (DE)", "privacy": "Privacidad (DE)", "cookies": "Ajustes de cookies",
   "btn_contact": "Contacto", "btn_book": "Reservar", "play": "Reproducir vídeo", "stars": "5 de 5 estrellas",

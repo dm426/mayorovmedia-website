@@ -693,7 +693,7 @@ def overview(kind, lang="de", extra_cards=""):
             continue
         p = loc_page(p0, lang)
         img = f'<img src="{root}assets/img/content/{p["image"]}" alt="" loading="lazy" width="600" height="400">' if p["image"] else '<span class="noimg" aria-hidden="true"></span>'
-        cards += f'<a class="post-card" href="{root}{p["path"].strip("/")}/">{img}<div><p class="date">{e(p["kicker"])}</p><h2>{e(p["h1"])}</h2><p>{e(p["desc"])}</p></div></a>'
+        cards += f'<a class="post-card" href="{root}{p["path"].strip("/")}/">{img}<div><p class="date">{e(p["kicker"])}</p><h2>{e(p["h1"])}</h2><p data-nosnippet>{e(p["desc"])}</p></div></a>'
     home_href = (root + PATHS[lang]["home"]) or "./"
     body = f'<p class="crumb"><a href="{home_href}">{ui(lang, "home")}</a></p><h1>{h1}</h1><p class="intro">{intro}</p><div class="posts">{cards}{extra_cards}</div>'
     alts = {l: lpath(l, de_path) for l in LANGS}
@@ -717,7 +717,7 @@ def main():
     for p in POSTS:
         blog_cards += f"""<a class="post-card" href="HREF{p['slug']}/">
   <img src="../assets/img/gallery/{p['image']}" alt="" loading="lazy" width="1200" height="800">
-  <div><p class="date">{p['date_h']}</p><h2>{e(p['title'])}</h2><p>{e(p['teaser'])}</p></div>
+  <div><p class="date">{p['date_h']}</p><h2>{e(p['title'])}</h2><p data-nosnippet>{e(p['teaser'])}</p></div>
 </a>"""
         art = {"@type": "BlogPosting", "headline": p["title"], "description": p["teaser"], "datePublished": p["date"], "dateModified": TODAY, "inLanguage": "de",
                "author": {"@type": "Person", "name": "Daniel Mayorov"}, "publisher": {"@type": "Organization", "name": "Mayorov Media", "url": SITE + "/"},

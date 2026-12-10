@@ -719,7 +719,7 @@ F_LIEFER_FOTO = ['Wann bekommen wir die Fotos?', 'Spätestens am Tag nach dem Ev
 
 EXTRA = {
     '/eventfilm-frankfurt/': {
-        'title': 'Eventfilm Frankfurt ab 890 € – erster Schnitt in 48 h | Mayorov Media',
+        'title': 'Eventfilm Frankfurt ab 890 € – Schnitt in 48 h | Mayorov Media',
         'faq': [F_PREIS, F_SCHNELL, F_ENTFERNEN, F_FOTOS, F_SPRACHE, F_REGION, F_ZAHLUNG],
         'before': '<h2>Pakete</h2>', 'insert': REGELN + REGION,
         'end': KUNDEN,
@@ -730,7 +730,7 @@ EXTRA = {
         'end': KUNDEN,
     },
     '/eventfotograf-frankfurt/': {
-        'title': 'Eventfotograf Frankfurt – Fotos & Eventfilm aus einer Hand | Mayorov Media',
+        'title': 'Eventfotograf Frankfurt: Fotos & Film aus einer Hand | Mayorov Media',
         'faq': [F_MENGE, F_LIEFER_FOTO, F_BLITZ, F_ENTFERNEN, F_REGION],
         'before': '<h2>Preise</h2>', 'insert': REGION,
         'end': KUNDEN,
@@ -772,7 +772,7 @@ PAGES += [
   'de_only': True,
   'kicker': 'Leistung',
   'h1': 'Videograf in Frankfurt',
-  'title': 'Videograf Frankfurt – Eventvideo ab 890 €, Schnitt in 48 h | Mayorov Media',
+  'title': 'Videograf Frankfurt: Eventvideo ab 890 € | Mayorov Media',
   'desc': 'Videograf für Events, Konferenzen und Unternehmen in Frankfurt: feste Pakete ab 890 €, erster Schnitt in 48 Stunden, 40 Fotos auf Wunsch dazu.',
   'teaser': '',
   'image': '',
@@ -802,7 +802,7 @@ PAGES += [
   'de_only': True,
   'kicker': 'Einsatzgebiet',
   'h1': 'Eventfilm im Rhein-Main-Gebiet',
-  'title': 'Eventfilm Rhein-Main: Wiesbaden, Mainz, Darmstadt, Offenbach | Mayorov Media',
+  'title': 'Eventfilm Rhein-Main: Wiesbaden, Mainz, Darmstadt | Mayorov Media',
   'desc': 'Eventfilm und Eventfotos in Wiesbaden, Mainz, Darmstadt, Offenbach, Hanau und Bad Homburg – aus Frankfurt, mit festen Paketen ab 890 €.',
   'teaser': '',
   'image': '',
