@@ -57,3 +57,10 @@ Für Social-Media-Beiträge zu den Seiten:
 - Was die vorderen Seiten gemeinsam haben: 900–2.500 Wörter je Leistungsseite, sichtbare Preise, 4–16 FAQ, Kundennamen/Logos, Städte der Region, Bewertungen (Kartenpaket: 50–260 Google-Bewertungen).
 - Umgesetzt: Preis im Titel (Eventfilm), FAQ-Ausbau auf allen vier Leistungsseiten, Abschnitte „Was in jedem Paket gilt“, „Einsatzgebiet“, „Für wen wir schon gedreht haben“, neue Seiten Videograf Frankfurt und Eventfilm Rhein-Main.
 - Offen (braucht Daniel): mehr Google-Bewertungen für das Profil „Mayorov Media“; Livestream-Seite (Leistung, Technik, Preis bestätigen); 404-Liste in der Search Console (Konto dm@mayorovmedia.com).
+
+## Regeln für die Google-Vorschau (Prüfung 10.12.2026)
+- Titel höchstens ca. 62 Zeichen (inkl. „ | Mayorov Media“), Beschreibung höchstens ca. 150 Zeichen – sonst schneidet Google ab.
+- Jede Seite hat einen eigenen Titel und eine eigene Beschreibung (keine Doppelungen).
+- Übersichtsseiten (Ratgeber, Projekte, Blog): Die Teasertexte der Karten tragen `data-nosnippet`, damit Google als Vorschau die Beschreibung der Übersicht zeigt und nicht den Text eines einzelnen Beitrags.
+- Kontaktblock der Fußzeile trägt `data-nosnippet`; Privatadresse nur auf Impressum/Datenschutz (beide `noindex`).
+- Kontrolle: Google-Suche `site:mayorovmedia.com` durchblättern; nach Änderungen in der Search Console (Konto dm@mayorovmedia.com) „Indexierung beantragen“.
