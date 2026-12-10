@@ -692,7 +692,7 @@ def overview(kind, lang="de", extra_cards=""):
         if p0["kind"] != kind or not avail(p0, lang):
             continue
         p = loc_page(p0, lang)
-        img = f'<img src="{root}assets/img/content/{p["image"]}" alt="" loading="lazy" width="600" height="400">' if p["image"] else '<span class="noimg" aria-hidden="true"></span>'
+        img = f'<img src="{root}assets/img/content/{p["image"]}" alt="" loading="lazy" width="640" height="360">' if p["image"] else '<span class="noimg" aria-hidden="true"></span>'
         cards += f'<a class="post-card" href="{root}{p["path"].strip("/")}/">{img}<div><p class="date">{e(p["kicker"])}</p><h2>{e(p["h1"])}</h2><p data-nosnippet>{e(p["desc"])}</p></div></a>'
     home_href = (root + PATHS[lang]["home"]) or "./"
     body = f'<p class="crumb"><a href="{home_href}">{ui(lang, "home")}</a></p><h1>{h1}</h1><p class="intro">{intro}</p><div class="posts">{cards}{extra_cards}</div>'
