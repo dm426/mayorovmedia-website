@@ -678,6 +678,8 @@ def content_page(p0, lang="de"):
 
 BY_PATH = {p["path"]: p for p in PAGES}
 
+REDIRECTS = {"/blog-1/": "/blog/", "/imprint/": "/impressum/"}
+
 
 def overview(kind, lang="de", extra_cards=""):
     key = {"projekt": "projects", "ratgeber": "guides"}[kind]
@@ -751,6 +753,13 @@ def main():
     sm += "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    # Alte Carrd-Adressen (aus der Search Console, 10.12.2026) auf die neuen Seiten umleiten.
+    # GitHub Pages kann keine Server-Weiterleitung; sofortige Meta-Weiterleitung wertet Google als dauerhafte Umleitung.
+    for old, new in REDIRECTS.items():
+        write(old.strip("/") + "/index.html", f'''<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Weiterleitung</title>
+<link rel="canonical" href="{SITE}{new}"><meta http-equiv="refresh" content="0; url={new}">
+<script>location.replace("{new}")</script></head><body><p><a href="{new}">Weiter zu {SITE}{new}</a></p></body></html>
+''')
     write(".nojekyll", "")
     # Seit der Domain-Umstellung am 08.12.2026 immer: ohne diese Datei verliert GitHub Pages die eigene Domain.
     write("CNAME", DOMAIN + "\n")
