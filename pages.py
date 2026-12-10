@@ -508,7 +508,7 @@ PAGES = [
   'title': 'Same-Day-Edit: Eventfilm am selben Tag | Mayorov Media',
   'desc': 'Projektbericht: Eventfilm zur Investment Management Exhibition 2023 in Frankfurt – gedreht, geschnitten und geliefert am selben Tag.',
   'teaser': 'Ein Eventfilm wirkt am stärksten, solange das Event noch läuft: Er kann am Abend geteilt und am nächsten Morgen gezeigt werden. Dafür muss der Schnitt am selben Tag fertig sein.',
-  'image': '',
+  'image': 'same-day-edit-ime-2023-ausstellerstand.jpg',
   'cta': 'event',
   'videos': ['866799621', '751280973'],
   'links': [['/eventfilm-frankfurt/', 'Eventfilm Frankfurt'], ['/ratgeber/eventfilm-kosten/', 'Ratgeber: Was kostet ein Eventfilm?']],
