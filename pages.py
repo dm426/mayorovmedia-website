@@ -730,7 +730,7 @@ EXTRA = {
         'end': KUNDEN,
     },
     '/eventfotograf-frankfurt/': {
-        'title': 'Eventfotograf Frankfurt: Fotos & Film aus einer Hand | Mayorov Media',
+        'title': 'Eventfotograf Frankfurt für Firmenevents | Mayorov Media',
         'faq': [F_MENGE, F_LIEFER_FOTO, F_BLITZ, F_ENTFERNEN, F_REGION],
         'before': '<h2>Preise</h2>', 'insert': REGION,
         'end': KUNDEN,
