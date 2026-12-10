@@ -23,6 +23,8 @@ Jede Seite hat genau einen Haupt-Suchbegriff. Er steht im Seitentitel, in der Ha
 | `/ratgeber/konferenz-filmen-checkliste/` | Konferenz filmen Checkliste | Veranstalter Checkliste Video |
 | `/ratgeber/eventvideo-verwendungen/` | Eventvideo nutzen | Speaker-Clips, Highlight-Film |
 | `/ratgeber/eventfilm-kosten/` | Eventfilm Kosten | Was kostet ein Eventfilm, Preise Eventvideo |
+| `/videograf-frankfurt/` | Videograf Frankfurt | Videograf buchen, Eventvideo Frankfurt (nur Deutsch, neu 10.12.2026) |
+| `/eventfilm-rhein-main/` | Eventfilm Rhein-Main | Eventfilm Wiesbaden, Mainz, Darmstadt, Offenbach (nur Deutsch, neu 10.12.2026) |
 | `/en/` | event videographer Frankfurt | event photographer Frankfurt, conference video Frankfurt |
 | `/es/` | vídeo de eventos Frankfurt | fotógrafo de eventos Frankfurt, videógrafo Fráncfort |
 
@@ -49,3 +51,9 @@ Für Social-Media-Beiträge zu den Seiten:
 2. Startseite, `/buchen/`, `/faq/` und die vier Leistungsseiten über „URL-Prüfung" zur Indexierung anmelden.
 3. Im Google-Unternehmensprofil die Website-Adresse prüfen und den Buchungslink `https://mayorovmedia.com/buchen/` eintragen.
 4. Nach zwei bis vier Wochen: Suchanfragen auswerten und Titel nachschärfen.
+
+## Konkurrenzvergleich 10.12.2026 (Google, Standort Frankfurt)
+- Stand: Platz 2 bei „eventfilm frankfurt“, Platz 1 und 9 bei „konferenz filmen frankfurt“. Nicht in den Top 10: „eventfotograf frankfurt“, „imagefilm frankfurt“, „videograf frankfurt“, „videoproduktion frankfurt“.
+- Was die vorderen Seiten gemeinsam haben: 900–2.500 Wörter je Leistungsseite, sichtbare Preise, 4–16 FAQ, Kundennamen/Logos, Städte der Region, Bewertungen (Kartenpaket: 50–260 Google-Bewertungen).
+- Umgesetzt: Preis im Titel (Eventfilm), FAQ-Ausbau auf allen vier Leistungsseiten, Abschnitte „Was in jedem Paket gilt“, „Einsatzgebiet“, „Für wen wir schon gedreht haben“, neue Seiten Videograf Frankfurt und Eventfilm Rhein-Main.
+- Offen (braucht Daniel): mehr Google-Bewertungen für das Profil „Mayorov Media“; Livestream-Seite (Leistung, Technik, Preis bestätigen); 404-Liste in der Search Console (Konto dm@mayorovmedia.com).

@@ -684,3 +684,144 @@ HWW = ['793651980', '793651930', '793652229', '793652156']
 
 # 08.12.2026: Ceratizit-Film ersetzt das erste Behind-the-Scenes-Video (Daniel)
 FILME["562393646"] = {"title": "Industriefilm: Ceratizit – Making-of der Show", "len": "4:50", "dur": "PT4M50S", "date": "2021-06-13"}
+
+
+# ---------------------------------------------------------------------------
+# SEO-Ausbau 10.12.2026 (Konkurrenzvergleich Frankfurt/Rhein-Main)
+# Nur bestätigte Fakten: Pakete, 48 h, Sprachen, Abnahme-Regeln, Kunden aus den Referenzfilmen.
+# ---------------------------------------------------------------------------
+
+KUNDEN = ('<h2>Für wen wir schon gedreht haben</h2>\n<p>Eine Auswahl aus unseren Referenzfilmen: Commerzbank, CommerzReal, Cvent, Brand USA, '
+          'ESCRS Congress, SER Summit, GITC, Eigenkapitalforum, Investment Management Exhibition, Museum für Kommunikation Frankfurt, '
+          'Capcora, GEW, Thinkport, Geiger und der Hessische Rundfunk (Doku-Reihe „Mittendrin – Flughafen Frankfurt“).</p>\n')
+
+REGION = ('<h2>Einsatzgebiet: Frankfurt und Rhein-Main</h2>\n<p>Wir sitzen in Frankfurt-Sachsenhausen und drehen in der ganzen Stadt – '
+          'im Kongresssaal, in der Firmenzentrale, in Eventlocations wie dem Spark oder der Gaia Lounge und im Museum für Kommunikation am Museumsufer. '
+          'Genauso kommen wir zu Ihnen nach Offenbach, Wiesbaden, Mainz, Darmstadt, Hanau, Bad Homburg und in den Taunus. '
+          'Mehr dazu: <a href="{{ROOT}}eventfilm-rhein-main/">Eventfilm im Rhein-Main-Gebiet</a>.</p>\n')
+
+REGELN = ('<h2>Was in jedem Paket gilt</h2>\n<ul><li><strong>Sie haben das letzte Wort:</strong> Sie nehmen den Film ab und können in jedem Paket einzelne Aufnahmen entfernen lassen. '
+          'Nichts, was Sie nicht abgenommen haben, wird veröffentlicht.</li>'
+          '<li><strong>Postproduktion inklusive:</strong> Schnitt, Farbe, Ton und lizenzierte Musik sind im Festpreis enthalten.</li>'
+          '<li><strong>Klare Abrechnung:</strong> Mit der Buchungsbestätigung kommt die Rechnung, zahlbar vor dem Event.</li>'
+          '<li><strong>Drei Sprachen:</strong> Interviews und Absprachen auf Deutsch, Englisch oder Spanisch.</li></ul>\n')
+
+F_PREIS = ['Was kostet ein Eventfilm bei Ihnen?', 'Es gibt drei feste Pakete nach Dauer des Events: 2 Stunden 890 €, 4 Stunden 1.490 € und 8 Stunden 1.990 €, jeweils zzgl. MwSt. Postproduktion und lizenzierte Musik sind enthalten.']
+F_SCHNELL = ['Wie schnell bekommen wir den Film?', 'Den ersten Schnitt liefern wir innerhalb von 48 Stunden. Wenn es eilt, ist auch ein Film am selben Tag möglich.']
+F_ENTFERNEN = ['Können wir Aufnahmen entfernen lassen?', 'Ja, in jedem Paket. Sie nehmen den Film ab, und nichts, was Sie nicht freigegeben haben, wird veröffentlicht.']
+F_SPRACHE = ['In welchen Sprachen arbeiten Sie?', 'Auf Deutsch, Englisch und Spanisch – auch Interviews mit internationalen Gästen und Rednern.']
+F_ZAHLUNG = ['Wie wird bezahlt?', 'Mit der Buchungsbestätigung erhalten Sie die Rechnung. Sie ist vor dem Event zu zahlen.']
+F_FOTOS = ['Können wir Fotos dazubuchen?', 'Ja. Zu jedem Videopaket gibt es 40 bearbeitete Fotos für 400 € zzgl. MwSt. Mehr als 40 Fotos bieten wir gesondert an.']
+F_REGION = ['Kommen Sie auch außerhalb von Frankfurt?', 'Ja, im ganzen Rhein-Main-Gebiet, zum Beispiel nach Offenbach, Wiesbaden, Mainz, Darmstadt, Hanau oder Bad Homburg.']
+F_BLITZ = ['Fotografieren Sie mit Blitz?', 'Nur im äußersten Notfall in sehr dunklen Räumen – und wir schalten ihn sofort aus, wenn er stört.']
+F_MENGE = ['Wie viele Fotos bekommen wir?', '40 bearbeitete Fotos sind das Standardpaket. Brauchen Sie mehr, machen wir Ihnen ein gesondertes Angebot.']
+F_LIEFER_FOTO = ['Wann bekommen wir die Fotos?', 'Spätestens am Tag nach dem Event.']
+
+EXTRA = {
+    '/eventfilm-frankfurt/': {
+        'title': 'Eventfilm Frankfurt ab 890 € – erster Schnitt in 48 h | Mayorov Media',
+        'faq': [F_PREIS, F_SCHNELL, F_ENTFERNEN, F_FOTOS, F_SPRACHE, F_REGION, F_ZAHLUNG],
+        'before': '<h2>Pakete</h2>', 'insert': REGELN + REGION,
+        'end': KUNDEN,
+    },
+    '/konferenz-video-frankfurt/': {
+        'faq': [F_PREIS, F_SCHNELL, F_SPRACHE, F_ENTFERNEN, F_REGION],
+        'before': '<h2>Pakete</h2>', 'insert': REGELN + REGION,
+        'end': KUNDEN,
+    },
+    '/eventfotograf-frankfurt/': {
+        'title': 'Eventfotograf Frankfurt – Fotos & Eventfilm aus einer Hand | Mayorov Media',
+        'faq': [F_MENGE, F_LIEFER_FOTO, F_BLITZ, F_ENTFERNEN, F_REGION],
+        'before': '<h2>Preise</h2>', 'insert': REGION,
+        'end': KUNDEN,
+    },
+    '/imagefilm-frankfurt/': {
+        'title': 'Imagefilm Frankfurt mit echten Mitarbeitenden | Mayorov Media',
+        'faq': [['Wer sieht den Film vor der Veröffentlichung?', 'Sie. Sie nehmen den Film ab und können einzelne Aufnahmen entfernen lassen. Nichts, was Sie nicht freigegeben haben, wird veröffentlicht.'], F_SPRACHE, F_REGION],
+        'before': '<h2>Preise</h2>', 'insert': REGION,
+        'end': KUNDEN,
+    },
+}
+
+
+def _faq_html(items):
+    return "".join(f"<h3>{q}</h3>\n<p>{a}</p>\n" for q, a in items)
+
+
+for _p in PAGES:
+    _x = EXTRA.get(_p['path'])
+    if not _x:
+        continue
+    if 'title' in _x:
+        _p['title'] = _x['title']
+    _h = _p['html'].replace(_x['before'], _x['insert'] + _x['before'], 1)
+    _new = [f for f in _x['faq'] if f[0] not in [q for q, _ in _p['faq']]]
+    _p['faq'] = _p['faq'] + _new
+    if '<h2>Häufige Fragen</h2>' in _h:
+        _h = _h.rstrip() + "\n" + _faq_html(_new)
+    else:
+        _h = _h.rstrip() + "\n<h2>Häufige Fragen</h2>\n" + _faq_html(_new)
+    _p['html'] = _h + _x['end']
+
+
+# Neue Seiten nur auf Deutsch (de_only): build.py lässt sie in EN/ES weg und setzt keine Sprachverweise.
+PAGES += [
+ {
+  'path': '/videograf-frankfurt/',
+  'kind': 'leistung',
+  'de_only': True,
+  'kicker': 'Leistung',
+  'h1': 'Videograf in Frankfurt',
+  'title': 'Videograf Frankfurt – Eventvideo ab 890 €, Schnitt in 48 h | Mayorov Media',
+  'desc': 'Videograf für Events, Konferenzen und Unternehmen in Frankfurt: feste Pakete ab 890 €, erster Schnitt in 48 Stunden, 40 Fotos auf Wunsch dazu.',
+  'teaser': '',
+  'image': '',
+  'cta': 'event',
+  'videos': ['850891077', '885716472', '866799621', '937465825'],
+  'links': [['/eventfilm-frankfurt/', 'Eventfilm Frankfurt'], ['/konferenz-video-frankfurt/', 'Konferenz filmen & aufzeichnen'], ['/eventfotograf-frankfurt/', 'Eventfotograf Frankfurt'], ['/imagefilm-frankfurt/', 'Imagefilm & Recruitingvideo'], ['/ratgeber/eventfilm-kosten/', 'Ratgeber: Was kostet ein Eventfilm?']],
+  'faq': [F_PREIS, F_SCHNELL, F_FOTOS, F_ENTFERNEN, F_SPRACHE, F_REGION],
+  'html': """<p class="intro">Sie suchen einen Videografen in Frankfurt, der pünktlich da ist, unauffällig dreht und schnell liefert? Wir filmen Konferenzen, Firmenevents, Interviews und Imagefilme – zu festen Preisen, mit erstem Schnitt nach 48 Stunden und auf Wunsch mit Fotos aus derselben Hand.</p>
+<h2>Videograf oder Filmproduktion?</h2>
+<p>Ein einzelner Videograf ist flexibel und günstig, eine große Filmproduktion bringt Planung und Sicherheit. Mayorov Media verbindet beides: ein eingespieltes Team aus Frankfurt mit festen Paketpreisen statt langer Angebotsschleifen. Sie haben einen Ansprechpartner von der Anfrage bis zur Lieferung.</p>
+<h2>Wofür Sie uns buchen</h2>
+<ul><li><a href="{{ROOT}}eventfilm-frankfurt/">Eventfilm</a> für Firmenfeiern, Jubiläen, Eröffnungen und Abendveranstaltungen</li><li><a href="{{ROOT}}konferenz-video-frankfurt/">Konferenzaufzeichnung</a> mit mehreren Kameras, Folien und Ton vom Saalpult</li><li><a href="{{ROOT}}eventfotograf-frankfurt/">Eventfotos</a> zusätzlich zum Film</li><li><a href="{{ROOT}}imagefilm-frankfurt/">Imagefilm und Recruitingvideo</a> mit Ihren echten Mitarbeitenden</li><li>Interviews und kurze Clips für LinkedIn und Instagram</li></ul>
+<h2>Pakete und Preise</h2>
+<ul><li><strong>2 Stunden – 890 €:</strong> kurzer Event-Clip mit allgemeinen Eindrücken</li><li><strong>4 Stunden – 1.490 €:</strong> typisches Abendevent mit Statements, 4K, zwei Korrekturrunden</li><li><strong>8 Stunden – 1.990 €:</strong> Konferenz oder ganztägiges Event, 4K, drei Korrekturrunden</li><li><strong>+ 400 €:</strong> 40 bearbeitete Fotos zu jedem Paket</li></ul>
+<p>Alle Preise zzgl. MwSt. Mehr zu Kosten und Beispielen im <a href="{{ROOT}}ratgeber/eventfilm-kosten/">Ratgeber „Was kostet ein Eventfilm?“</a>.</p>
+""" + REGELN + """<h3>Referenzfilme</h3>
+<div class="vgrid">{{VID:850891077}}{{VID:885716472}}{{VID:866799621}}{{VID:937465825}}</div>
+<p>Auch fürs Fernsehen: Für den Hessischen Rundfunk haben wir an der Doku-Reihe „Mittendrin – Flughafen Frankfurt“ mitgearbeitet.</p>
+""" + KUNDEN + REGION + """<p><strong>Google: 5,0 von 5 Sternen aus 12 Bewertungen</strong> (Stand 07.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
+<blockquote class="quote"><p>„Mayorov Media ist, nach unserer Erfahrung, sehr professionell und liefert Top-Qualität. Kann herzlich empfehlen.“</p><footer>Vladimir D., Google-Bewertung</footer></blockquote>
+<h2>Häufige Fragen</h2>
+""" + _faq_html([F_PREIS, F_SCHNELL, F_FOTOS, F_ENTFERNEN, F_SPRACHE, F_REGION]),
+ },
+ {
+  'path': '/eventfilm-rhein-main/',
+  'kind': 'leistung',
+  'de_only': True,
+  'kicker': 'Einsatzgebiet',
+  'h1': 'Eventfilm im Rhein-Main-Gebiet',
+  'title': 'Eventfilm Rhein-Main: Wiesbaden, Mainz, Darmstadt, Offenbach | Mayorov Media',
+  'desc': 'Eventfilm und Eventfotos in Wiesbaden, Mainz, Darmstadt, Offenbach, Hanau und Bad Homburg – aus Frankfurt, mit festen Paketen ab 890 €.',
+  'teaser': '',
+  'image': '',
+  'cta': 'event',
+  'videos': ['1019813680', '718310627', '1053796329'],
+  'links': [['/eventfilm-frankfurt/', 'Eventfilm Frankfurt'], ['/konferenz-video-frankfurt/', 'Konferenz filmen & aufzeichnen'], ['/videograf-frankfurt/', 'Videograf in Frankfurt'], ['/buchen/', 'Paket online buchen']],
+  'faq': [F_REGION, F_PREIS, F_SCHNELL, F_SPRACHE],
+  'html': """<p class="intro">Ihr Event findet nicht in Frankfurt statt, sondern in Wiesbaden, Mainz, Darmstadt oder Offenbach? Kein Problem: Von unserem Standort in Frankfurt-Sachsenhausen sind wir schnell im ganzen Rhein-Main-Gebiet – mit denselben festen Paketen und dem ersten Schnitt nach 48 Stunden.</p>
+<h2>Hier sind wir im Einsatz</h2>
+<ul><li><strong>Frankfurt am Main:</strong> Konferenzen, Firmenevents, Eröffnungen – siehe <a href="{{ROOT}}eventfilm-frankfurt/">Eventfilm Frankfurt</a></li><li><strong>Offenbach:</strong> Firmenevents und Veranstaltungen direkt vor den Toren Frankfurts</li><li><strong>Wiesbaden:</strong> Kongresse, Empfänge und Galas in der Landeshauptstadt</li><li><strong>Mainz:</strong> Firmenfeiern, Konferenzen und Jubiläen</li><li><strong>Darmstadt:</strong> Wissenschafts- und Tech-Veranstaltungen, Firmenevents</li><li><strong>Hanau, Bad Homburg und Taunus:</strong> Tagungen, Sommerfeste und Teamevents</li></ul>
+<p>Auch darüber hinaus waren wir schon unterwegs – zum Beispiel beim Pokalfinale im Carl-Benz-Stadion in Mannheim.</p>
+<h2>Was wir drehen</h2>
+<ul><li><a href="{{ROOT}}eventfilm-frankfurt/">Eventfilme</a> von Firmenfeiern, Jubiläen und Abendveranstaltungen</li><li><a href="{{ROOT}}konferenz-video-frankfurt/">Konferenzaufzeichnungen</a> mit mehreren Kameras</li><li><a href="{{ROOT}}eventfotograf-frankfurt/">Eventfotos</a> zusätzlich zum Film</li><li><a href="{{ROOT}}imagefilm-frankfurt/">Imagefilme und Recruitingvideos</a> bei Ihnen im Unternehmen</li></ul>
+<h2>Pakete</h2>
+<p>2 Stunden 890 €, 4 Stunden 1.490 €, 8 Stunden 1.990 €, jeweils zzgl. MwSt.; 40 Fotos für 400 € dazu. Für Events außerhalb Frankfurts erhalten Sie vorab ein Festpreis-Angebot.</p>
+""" + REGELN + """<h3>Referenzfilme</h3>
+<div class="vgrid">{{VID:1019813680}}{{VID:718310627}}{{VID:1053796329}}</div>
+""" + KUNDEN + """<p><strong>Google: 5,0 von 5 Sternen aus 12 Bewertungen</strong> (Stand 07.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
+<h2>Häufige Fragen</h2>
+""" + _faq_html([F_REGION, F_PREIS, F_SCHNELL, F_SPRACHE]),
+ },
+]

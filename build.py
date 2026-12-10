@@ -78,6 +78,11 @@ def link(lang, root, target):
     return (root + target) or "./"
 
 
+def avail(p, lang):
+    """Gibt es die Seite in dieser Sprache? Seiten mit 'de_only' nur auf Deutsch."""
+    return lang == "de" or not p.get("de_only")
+
+
 def lpath(lang, de_path):
     """Pfad einer Seite in der gewünschten Sprache (Schlüssel ist der deutsche Pfad)."""
     return de_path if lang == "de" else LOC[lang].SLUGS.get(de_path, de_path)
@@ -104,7 +109,7 @@ def loc_page(p, lang):
 def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/img/share.jpg", og_type="website"):
     canon = SITE + path
     alt = ""
-    if alts:
+    if alts and len(set(alts.values())) > 1 and not alts.get("_de_only"):
         for l, p in alts.items():
             alt += f'<link rel="alternate" hreflang="{l}" href="{SITE}{p}">\n'
         alt += f'<link rel="alternate" hreflang="x-default" href="{SITE}{alts["de"]}">\n'
@@ -158,7 +163,7 @@ def nav(lang, root, alts=None):
 
 def footer(lang, root):
     t, u = T[lang], U[lang]
-    services = "".join(f'<li><a href="{root}{lpath(lang, p["path"]).strip("/")}/">{e(loc_page(p, lang)["h1"])}</a></li>' for p in PAGES if p["kind"] == "leistung")
+    services = "".join(f'<li><a href="{root}{lpath(lang, p["path"]).strip("/")}/">{e(loc_page(p, lang)["h1"])}</a></li>' for p in PAGES if p["kind"] == "leistung" and avail(p, lang))
     more = "".join(f'<li><a href="{link(lang, root, tg)}">{n}</a></li>' for n, tg in u["foot_links"])
     conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
@@ -320,7 +325,7 @@ def home(lang):
   <blockquote>{e(r['text'])}</blockquote>
 </figure>"""
     hw = HOME_EXTRA[lang]
-    cards = "".join(f'<a class="card" href="{root}{lpath(lang, p["path"]).strip("/")}/"><h3>{e(loc_page(p, lang)["h1"])}</h3><p>{e(loc_page(p, lang)["desc"])}</p></a>' for p in PAGES if p["kind"] == "leistung")
+    cards = "".join(f'<a class="card" href="{root}{lpath(lang, p["path"]).strip("/")}/"><h3>{e(loc_page(p, lang)["h1"])}</h3><p>{e(loc_page(p, lang)["desc"])}</p></a>' for p in PAGES if p["kind"] == "leistung" and avail(p, lang))
     leistungen = f"""<section class="panel" id="leistungen">
   <h2>{hw["services_h"]}</h2>
   <div class="cards">{cards}</div>
@@ -645,6 +650,8 @@ def content_page(p0, lang="de"):
     html_ = f'{crumb}\n<p class="kick">{e(p["kicker"])}</p>\n<h1>{e(p["h1"])}</h1>\n{body}{tags}{more}\n{cta_box}\n{author}'
     url = SITE + p["path"]
     alts = {l: lpath(l, de_path) for l in LANGS}
+    if p0.get("de_only"):
+        alts = {"de": de_path, "en": "/" + PATHS["en"]["home"], "es": "/" + PATHS["es"]["home"], "_de_only": True}
     graph, og = [], "/assets/img/share.jpg"
     trail = [(ui(lang, "home"), "/" + PATHS[lang]["home"])] + ([(sec[1], lpath(lang, sec[0]))] if sec else []) + [(p["h1"], p["path"])]
     if p["kind"] == "leistung":
@@ -680,7 +687,7 @@ def overview(kind, lang="de", extra_cards=""):
     title, h1, intro = ui(lang, key + "_title"), ui(lang, key), ui(lang, key + "_intro")
     cards = ""
     for p0 in PAGES:
-        if p0["kind"] != kind:
+        if p0["kind"] != kind or not avail(p0, lang):
             continue
         p = loc_page(p0, lang)
         img = f'<img src="{root}assets/img/content/{p["image"]}" alt="" loading="lazy" width="600" height="400">' if p["image"] else '<span class="noimg" aria-hidden="true"></span>'
@@ -728,6 +735,8 @@ def main():
                                   '<p class="note left">Mehr zum Lesen: <a href="../ratgeber/">Ratgeber</a> · <a href="../projekte/">Projekte</a> · <a href="../faq/">Häufige Fragen</a></p>', "../"))
     for lang in LANGS:
         for p in PAGES:
+            if not avail(p, lang):
+                continue
             path = lpath(lang, p["path"])
             write(path.strip("/") + "/index.html", content_page(p, lang))
             urls.append(path)
