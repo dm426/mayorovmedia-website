@@ -825,3 +825,84 @@ PAGES += [
 """ + _faq_html([F_REGION, F_PREIS, F_SCHNELL, F_SPRACHE]),
  },
 ]
+
+
+# ---------------------------------------------------------------------------
+# Ausbau 10.12.2026 (abends): Leistungsseiten auf Konkurrenzniveau (900+ Wörter).
+# Ratschläge und Einordnung – keine neuen Zusagen. Livestream: laut Daniel auf Anfrage, ohne Festpreis.
+# ---------------------------------------------------------------------------
+
+F_LIVE = ['Können Sie die Veranstaltung auch live streamen?', 'Ja, auf Anfrage. Einen Festpreis gibt es dafür nicht – wir erstellen Ihnen ein individuelles Angebot.']
+
+MORE = {
+'/eventfilm-frankfurt/': """<h2>Typische Anlässe</h2>
+<ul><li><strong>Konferenzen und Kongresse:</strong> Highlight-Film mit Rednern, Publikum und Atmosphäre</li><li><strong>Firmenjubiläen:</strong> Reden, Gäste und Momente, die man später wieder zeigen möchte</li><li><strong>Sommerfeste und Weihnachtsfeiern:</strong> Stimmung für Intranet, Karriereseite und Social Media</li><li><strong>Eröffnungen und Produktlaunches:</strong> der Moment der Enthüllung und die ersten Reaktionen</li><li><strong>Townhall-Meetings und Teamevents:</strong> Botschaften der Geschäftsführung für alle, die nicht dabei waren</li><li><strong>Empfänge und Abendveranstaltungen:</strong> Location, Gäste, Networking</li></ul>
+<h2>Welches Paket passt zu Ihrem Event?</h2>
+<p>Entscheidend ist nur, wie lange wir vor Ort sein sollen. Als Faustregel:</p>
+<ul><li><strong>2 Stunden (890 €):</strong> wenn Sie allgemeine Eindrücke brauchen und sich das Programm wiederholt – etwa bei einem Stand oder einer Ausstellung. Ergebnis ist ein kurzer Clip in Full HD.</li><li><strong>4 Stunden (1.490 €):</strong> das typische Abendevent mit Begrüßung, ein paar Statements, Buffet und Networking. In 4K, mit zwei Korrekturrunden.</li><li><strong>8 Stunden (1.990 €):</strong> Konferenz, Townhall oder ein ganzer Eventtag mit wechselndem Programm. In 4K, mit drei Korrekturrunden.</li></ul>
+<p>Unsicher? Schicken Sie uns kurz Datum und Ablauf – wir sagen Ihnen, welches Paket reicht.</p>
+<h2>Tipps für einen guten Eventfilm</h2>
+<ul><li><strong>Wichtige Personen vorher nennen:</strong> Wer muss unbedingt im Film vorkommen – Geschäftsführung, Ehrengäste, Sponsoren?</li><li><strong>Zeit für Statements einplanen:</strong> Zehn ruhige Minuten mit zwei oder drei Gästen machen den Film persönlicher als jede Totale.</li><li><strong>Gäste informieren:</strong> Ein Hinweis in der Einladung oder am Eingang, dass gefilmt wird, erspart Diskussionen.</li><li><strong>Formate früh festlegen:</strong> Brauchen Sie zusätzlich Hochformat für Instagram oder LinkedIn? Dann planen wir das beim Dreh mit ein.</li><li><strong>Programm schicken:</strong> Mit dem Ablaufplan wissen wir, wann wir wo stehen müssen.</li></ul>
+<p>Was Sie aus einem Drehtag noch alles machen können, steht im <a href="{{ROOT}}ratgeber/eventvideo-verwendungen/">Ratgeber „Sechs Verwendungen für Ihr Eventmaterial“</a>.</p>
+""",
+'/konferenz-video-frankfurt/': """<h2>Wofür sich eine Konferenzaufzeichnung lohnt</h2>
+<ul><li><strong>Mediathek:</strong> Vorträge für Teilnehmende zum Nachschauen und für alle, die kein Ticket hatten</li><li><strong>Sponsoren und Partner:</strong> Belegmaterial, wie präsent ihre Marke auf der Bühne war</li><li><strong>Speaker-Clips:</strong> kurze Ausschnitte, die Redner selbst auf LinkedIn teilen – kostenlose Reichweite für Ihre Konferenz</li><li><strong>Werbung fürs nächste Jahr:</strong> ein Highlight-Film, der zeigt, warum man dabei sein sollte</li><li><strong>Interne Weiterbildung:</strong> Fachvorträge für Kolleginnen und Kollegen, die nicht anreisen konnten</li></ul>
+<h2>Highlight-Film oder komplette Aufzeichnung?</h2>
+<p>Ein <strong>Highlight-Film</strong> fasst die Konferenz in zwei bis drei Minuten zusammen: Stimmung, Kernaussagen, Gäste. Dafür reicht oft eine Kamera. Eine <strong>komplette Aufzeichnung</strong> zeigt jeden Vortrag in voller Länge – dann lohnen sich zwei bis drei Kameras, eine Bildregie und die Folien direkt aus dem Präsentationsrechner. Viele Veranstalter kombinieren beides: Aus demselben Drehtag entstehen der Highlight-Film, die Vortragsvideos und kurze Clips.</p>
+<h2>Livestream auf Anfrage</h2>
+<p>Sie möchten die Konferenz zusätzlich live übertragen – für Teilnehmende im Homeoffice oder an anderen Standorten? Das ist auf Anfrage möglich. Weil Technik und Aufwand stark vom Saal und vom Programm abhängen, gibt es dafür keinen Festpreis: Sie bekommen ein individuelles Angebot.</p>
+<h2>Internationale Konferenzen</h2>
+<p>Frankfurt ist eine internationale Konferenzstadt – viele Programme laufen auf Englisch. Wir arbeiten auf Deutsch, Englisch und Spanisch und führen Interviews mit Rednern direkt in ihrer Sprache. Beispiele sind der ESCRS Congress, die GITC und die Investment Management Exhibition.</p>
+""",
+'/eventfotograf-frankfurt/': """<h2>Typische Einsätze</h2>
+<ul><li><strong>Konferenzen und Kongresse:</strong> Redner, Panels, Publikum, Sponsorenflächen</li><li><strong>Preisverleihungen und Galas:</strong> Bühne, Übergaben, Gruppenbilder</li><li><strong>Firmenevents:</strong> Jubiläen, Sommerfeste, Weihnachtsfeiern</li><li><strong>Eröffnungen und Empfänge:</strong> Gäste, Location, Details</li><li><strong>Ausstellungen:</strong> Exponate, Besucher, Eröffnungsrede</li></ul>
+<h2>Foto und Video aus einer Hand</h2>
+<p>Wenn Sie ohnehin einen Eventfilm planen, lohnt es sich, die Fotos gleich mitzubuchen: Sie haben einen Ansprechpartner, eine abgestimmte Bildsprache und ein Team, das sich vor Ort nicht gegenseitig im Weg steht. Die Fotos bekommen Sie spätestens am Tag nach dem Event, den ersten Videoschnitt innerhalb von 48 Stunden – so haben Sie für Pressemitteilung, LinkedIn-Beitrag und Newsletter alles beisammen, solange das Event noch Thema ist.</p>
+<h2>Tipps für Ihre Eventfotos</h2>
+<ul><li><strong>Shotlist schicken:</strong> Wer muss unbedingt aufs Bild – Vorstand, Sponsoren, Ehrengäste?</li><li><strong>Gruppenfoto einplanen:</strong> Fünf Minuten im Programm reichen, wenn alle wissen, wann und wo.</li><li><strong>Licht bedenken:</strong> Wir fotografieren mit dem vorhandenen Licht und setzen Blitz nur im Notfall ein. Gut beleuchtete Bühnen und Räume bringen die schönsten Bilder.</li><li><strong>Kennzeichnung anbieten:</strong> Ein Hinweis oder ein Sticker für Gäste, die nicht fotografiert werden möchten, macht es für alle einfacher.</li><li><strong>Verwendung klären:</strong> Presse, Website, Social Media, Sponsoren – dann wählen wir die passenden Motive und Formate.</li></ul>
+""",
+'/imagefilm-frankfurt/': """<h2>Imagefilm, Recruitingvideo oder Interview – was passt?</h2>
+<ul><li><strong>Imagefilm:</strong> zeigt, wer Sie sind und was Sie ausmacht – für Website, Messe und Vertrieb.</li><li><strong>Recruitingvideo:</strong> zeigt den Arbeitsalltag aus Sicht der Mitarbeitenden – für Stellenanzeigen, Karriereseite und Social Media, gern auch im Hochformat.</li><li><strong>Interviewfilm:</strong> lässt Geschäftsführung, Fachleute oder Kunden zu Wort kommen – glaubwürdig und schnell produziert.</li><li><strong>Jubiläumsfilm:</strong> erzählt die Geschichte des Unternehmens mit Menschen von heute.</li></ul>
+<h2>So bereiten Sie den Drehtag vor</h2>
+<ul><li><strong>Eine Ansprechperson festlegen,</strong> die am Drehtag Türen öffnet und Fragen klärt.</li><li><strong>Freiwillige fragen:</strong> Wer gern vor der Kamera steht, wirkt am natürlichsten.</li><li><strong>Einwilligungen einholen</strong> von allen, die erkennbar im Film zu sehen sind.</li><li><strong>Drehorte aufräumen:</strong> Arbeitsplätze, Hallen, Besprechungsräume – Ordnung sieht man im Bild sofort.</li><li><strong>Zeitfenster blocken,</strong> damit der Betrieb in den anderen Bereichen weiterläuft.</li></ul>
+<h2>Wo der Film eingesetzt wird</h2>
+<p>Ein guter Unternehmensfilm arbeitet lange für Sie: auf der Startseite und der Karriereseite, auf Messen, in Präsentationen, im Onboarding neuer Mitarbeitender und als kurze Clips auf LinkedIn und Instagram. Deshalb planen wir von Anfang an mit, welche Formate Sie brauchen – Querformat für Website und Messe, Hochformat für Social Media, Untertitel für Videos ohne Ton.</p>
+""",
+'/videograf-frankfurt/': """<h2>Livestream auf Anfrage</h2>
+<p>Neben Film und Foto ist auch ein Livestream möglich – zum Beispiel für Konferenzen mit Teilnehmenden an mehreren Standorten. Dafür gibt es keinen Festpreis; Sie bekommen ein individuelles Angebot.</p>
+""",
+}
+
+for _p in PAGES:
+    _m = MORE.get(_p['path'])
+    if not _m:
+        continue
+    for _mark in ('<h2>Was in jedem Paket gilt</h2>', '<h2>Einsatzgebiet', '<h3>Referenzfilme</h3>'):
+        if _mark in _p['html']:
+            _p['html'] = _p['html'].replace(_mark, _m + _mark, 1)
+            break
+    if _p['path'] in ('/konferenz-video-frankfurt/', '/videograf-frankfurt/'):
+        _p['faq'] = _p['faq'] + [F_LIVE]
+        if _p['html'].rstrip().endswith(KUNDEN.rstrip()):
+            _p['html'] = _p['html'].rstrip()[:-len(KUNDEN.rstrip())] + _faq_html([F_LIVE]) + KUNDEN
+        else:
+            _p['html'] = _p['html'].rstrip() + "\n" + _faq_html([F_LIVE])
+
+
+MORE2 = {
+'/eventfilm-rhein-main/': ("<h2>Was wir drehen</h2>", """<h2>So läuft es ab</h2>
+<ul><li><strong>1. Anfrage:</strong> Datum, Ort und grober Ablauf genügen – per Formular, Mail oder Telefon.</li><li><strong>2. Angebot und Bestätigung:</strong> Sie erhalten das passende Paket zum Festpreis; mit der Buchungsbestätigung kommt die Rechnung.</li><li><strong>3. Vorgespräch:</strong> wichtige Personen, Programmpunkte, gewünschte Formate.</li><li><strong>4. Eventtag:</strong> Wir sind vor den Gästen da und drehen unauffällig.</li><li><strong>5. Lieferung:</strong> erster Schnitt nach 48 Stunden, Fotos spätestens am Tag danach.</li></ul>
+<h2>Warum ein Team aus Frankfurt?</h2>
+<p>Viele Eventlocations im Rhein-Main-Gebiet sind von Frankfurt aus meist in weniger als einer Stunde erreichbar. Sie bekommen dieselbe Arbeitsweise wie bei einem Event in der Stadt: feste Pakete, kurze Abstimmung, schnelle Lieferung – und auf Wunsch Interviews auf Englisch oder Spanisch für internationale Gäste.</p>
+"""),
+'/eventfotograf-frankfurt/': ("<h2>Einsatzgebiet", """<h2>Wofür Sie die Fotos nutzen</h2>
+<ul><li>Pressemitteilung und Nachbericht am Tag nach dem Event</li><li>LinkedIn- und Instagram-Beiträge, auch als Bildserie</li><li>Website, Newsletter und Jahresbericht</li><li>Belegbilder für Sponsoren und Partner</li><li>Bildmaterial für die Einladung zur nächsten Ausgabe</li></ul>
+"""),
+'/imagefilm-frankfurt/': ("<h2>Einsatzgebiet", """<h2>Warum echte Mitarbeitende statt Schauspieler?</h2>
+<p>Bewerberinnen und Kunden merken schnell, ob ein Film gestellt ist. Wenn Ihre eigenen Leute zeigen, was sie täglich tun, wird der Film glaubwürdig – und Ihr Team erkennt sich wieder. Niemand muss dafür Texte auswendig lernen: Wir drehen echte Arbeitsabläufe und führen Gespräche statt Interviews vom Blatt. Wie das in der Praxis aussieht, zeigt das <a href="{{ROOT}}projekte/recruitingfilm-geiger/">Fallbeispiel Recruitingfilm mit eigenen Mitarbeitenden</a>.</p>
+"""),
+}
+for _p in PAGES:
+    if _p['path'] in MORE2:
+        _mk, _tx = MORE2[_p['path']]
+        _p['html'] = _p['html'].replace(_mk, _tx + _mk, 1)
