@@ -157,7 +157,7 @@ LEGAL = {
 <p>Zum Schutz vor Spam enthalten die Formulare außerdem unsichtbare Prüffelder, und Ihr Browser merkt sich für eine Stunde die Zahl der gesendeten Anfragen (lokaler Speicher, keine Weitergabe an Dritte).</p>""",
  "impressum": """<h1>Impressum</h1>
 <p>Angaben gemäß § 5 DDG</p>
-<p>Daniel Mayorov<br>Mayorov Media<br>Seehofstr. 35<br>60594 Frankfurt am Main<br>Deutschland</p>
+<p data-nosnippet>Daniel Mayorov<br>Mayorov Media<br>Seehofstr. 35<br>60594 Frankfurt am Main<br>Deutschland</p>
 <h2>Kontakt</h2>
 <p>Telefon: {{PHONE}}<br>E-Mail: {{MAIL}}</p>
 <h2>Umsatzsteuer-ID</h2>
@@ -168,7 +168,7 @@ LEGAL = {
 <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>""",
  "datenschutz": """<h1>Datenschutzerklärung</h1>
 <h2>1. Verantwortlicher</h2>
-<p>Daniel Mayorov, Mayorov Media, Seehofstr. 35, 60594 Frankfurt am Main, Deutschland. Telefon {{PHONE}}, E-Mail {{MAIL}}.</p>
+<p data-nosnippet>Daniel Mayorov, Mayorov Media, Seehofstr. 35, 60594 Frankfurt am Main, Deutschland. Telefon {{PHONE}}, E-Mail {{MAIL}}.</p>
 <h2>2. Allgemeines</h2>
 <p>Wir verarbeiten personenbezogene Daten nur, soweit das für den Betrieb dieser Website, die Beantwortung von Anfragen und die Durchführung von Aufträgen nötig ist. Die Daten werden gelöscht, sobald der Zweck entfällt und keine gesetzlichen Aufbewahrungspflichten bestehen. Die Übertragung dieser Website ist per SSL/TLS verschlüsselt.</p>
 <h2>3. Hosting</h2>

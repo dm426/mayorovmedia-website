@@ -46,7 +46,7 @@ for _l in ("de", "en"):
         _p["key"] = _k
 BIZ = {"@type": "ProfessionalService", "@id": SITE + "/#business", "name": "Mayorov Media", "url": SITE + "/",
        "image": SITE + "/assets/img/share.jpg", "logo": SITE + "/assets/img/logo.png", "telephone": PHONE, "email": EMAIL, "priceRange": "€€",
-       "address": {"@type": "PostalAddress", "streetAddress": "Seehofstr. 35", "postalCode": "60594", "addressLocality": "Frankfurt am Main", "addressRegion": "Hessen", "addressCountry": "DE"},
+       "address": {"@type": "PostalAddress", "streetAddress": "Platz der Einheit 2", "postalCode": "60327", "addressLocality": "Frankfurt am Main", "addressRegion": "Hessen", "addressCountry": "DE"},
        "areaServed": [{"@type": "City", "name": "Frankfurt am Main"}, {"@type": "AdministrativeArea", "name": "Rhein-Main-Gebiet"}],
        "founder": {"@type": "Person", "name": "Daniel Mayorov"}, "knowsLanguage": ["de", "en", "es"],
        "sameAs": ["https://vimeo.com/mayorovmedia", "https://share.google/VeqyclJT7M4jQGLSe"]}
@@ -171,7 +171,7 @@ def footer(lang, root):
     <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p>{u['foot_claim']}</p></div>
     <div><h2>{u['foot_services']}</h2><ul>{services}</ul></div>
     <div><h2>{u['foot_more']}</h2><ul>{more}</ul></div>
-    <div><h2>{u['foot_contact']}</h2><p>Mayorov Media<br>Seehofstr. 35<br>60594 Frankfurt am Main</p><p><a href="tel:{PHONE}">{PHONE_H}</a><br>{mail_link()}</p></div>
+    <div data-nosnippet><h2>{u['foot_contact']}</h2><p>Mayorov Media<br>Platz der Einheit 2<br>60327 Frankfurt am Main</p><p><a href="tel:{PHONE}">{PHONE_H}</a><br>{mail_link()}</p></div>
   </div>
   <p class="legal">© {datetime.date.today().year} Mayorov Media · <a href="{root}impressum/">{t['imprint']}</a> · <a href="{root}datenschutz/">{t['privacy']}</a> · <a href="#" id="open_preferences_center">{t['cookies']}</a></p>
 </footer>
@@ -709,9 +709,10 @@ def main():
         for kind, fn in (("home", home), ("book", booking), ("faq", faq_page)):
             write(PATHS[lang][kind] + "index.html", fn(lang))
             urls.append("/" + PATHS[lang][kind])
-    write("impressum/index.html", page("de", "Impressum | Mayorov Media", "Impressum von Mayorov Media, Frankfurt am Main.", "/impressum/", LEGAL["impressum"], "../"))
+    noidx = lambda h: h.replace('content="index, follow', 'content="noindex, follow')  # Rechtsseiten nicht in Google (Privatadresse)
+    write("impressum/index.html", noidx(page("de", "Impressum | Mayorov Media", "Impressum von Mayorov Media, Frankfurt am Main.", "/impressum/", LEGAL["impressum"], "../")))
     ds = LEGAL["datenschutz"].replace("{{FORMULAR}}", LEGAL["formular_dienst" if W3F_KEY else "formular_mail"])
-    write("datenschutz/index.html", page("de", "Datenschutzerklärung | Mayorov Media", "Datenschutzerklärung von Mayorov Media.", "/datenschutz/", ds, "../"))
+    write("datenschutz/index.html", noidx(page("de", "Datenschutzerklärung | Mayorov Media", "Datenschutzerklärung von Mayorov Media.", "/datenschutz/", ds, "../")))
     blog_cards = ""
     for p in POSTS:
         blog_cards += f"""<a class="post-card" href="HREF{p['slug']}/">
@@ -745,7 +746,7 @@ def main():
         write(lpath(lang, "/projekte/").strip("/") + "/index.html", overview("projekt", lang))
         write(lpath(lang, "/ratgeber/").strip("/") + "/index.html", overview("ratgeber", lang, blog_cards.replace("HREF", "../blog/") if lang == "de" else ""))
         urls += [lpath(lang, "/projekte/"), lpath(lang, "/ratgeber/")]
-    urls += ["/blog/", "/impressum/", "/datenschutz/"]
+    urls += ["/blog/"]
     nf = page("de", "Seite nicht gefunden | Mayorov Media", "Diese Seite gibt es nicht.", "/404.html",
               '<h1>Seite nicht gefunden</h1><p>Diese Seite gibt es nicht (mehr).</p><p><a class="btn" href="/">Zur Startseite</a></p>', "/")
     write("404.html", nf.replace('content="index, follow', 'content="noindex, follow'))

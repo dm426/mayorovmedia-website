@@ -41,7 +41,7 @@ Nicht direkt in `docs/` ändern: Der Ordner wird bei jedem Bauen neu erzeugt.
 ## Feste Regeln
 
 - Kein SEA/Ads-Tracking auf der Seite.
-- Impressum/Datenschutz: Daniel Mayorov, Seehofstr. 35, 60594 Frankfurt am Main.
+- Adressen: Die Privatadresse (Seehofstr. 35, 60594 Frankfurt am Main) steht **nur** im Impressum und in der Datenschutzerklärung (Pflichtangabe) – nirgends sonst, auch nicht in Fußzeile, Texten oder strukturierten Daten. Beide Rechtsseiten sind für Google gesperrt (`noindex`, nicht in der Sitemap, Adresse mit `data-nosnippet`). Überall sonst gilt die Büroadresse Platz der Einheit 2, 60327 Frankfurt am Main (kein Postempfang); der Kontaktblock der Fußzeile trägt `data-nosnippet`, damit Google ihn nicht als Vorschautext nimmt.
 - Pakete: 2 Std. 890 €, 4 Std. 1.490 €, 8 Std. 1.990 €; Fotos 400 € extra.
 - Mayorov Media bleibt getrennt von ExpoMedia.
 - FAQ und Formulartexte nennen nur bestätigte Preise und Zusagen. Texte immer in allen drei Sprachen pflegen.
