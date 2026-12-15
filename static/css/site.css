@@ -251,7 +251,7 @@ html.hell .card:hover,html.hell .pkg:hover{border-color:var(--accent)}
 html.hell .post-card{color:var(--text)!important;background:#fff}
 html.hell .glance,html.hell .facts,html.hell .quote,html.hell .tbl thead th{background:var(--card)}
 html.hell .rev{box-shadow:0 8px 24px rgba(20,20,30,.08)}
-html.hell .form input,html.hell .form textarea,html.hell .form select{background:#fff;color:var(--text)}
+html.hell .form input,html.hell .form textarea,html.hell .form select{background-color:#fff;color:var(--text)}
 html.hell .form select{background-image:linear-gradient(45deg,transparent 50%,#5d5b66 50%),linear-gradient(135deg,#5d5b66 50%,transparent 50%)}
 html.hell .form input[type=date],html.hell .form input[type=time]{color-scheme:light}
 html.hell .form input:hover,html.hell .form textarea:hover,html.hell .form select:hover{border-color:#9b9992}
