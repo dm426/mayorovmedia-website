@@ -186,6 +186,26 @@ LEGAL = {
 }
 
 POSTS = [
+ {"slug": "gimbal-stativ-handkamera", "date": "2026-12-15", "date_h": "15.12.2026",
+  "title": "Gimbal, Stativ, Handkamera: Welches Werkzeug wofür?",
+  "teaser": "Stativ für Reden, Handkamera fürs Gedränge, Gimbal für Bewegung: Wann wir bei Events in Frankfurt welches Werkzeug einsetzen und warum.",
+  "image": "kamera-handkamera-eroeffnung.jpg", "image_alt": "Kamera aus der Hand mit ausgeklapptem Monitor bei einer Ausstellungseröffnung",
+  "html": """<p>Wie ruhig oder lebendig ein Eventfilm wirkt, entscheidet sich nicht erst im Schnitt. Es entscheidet sich schon bei der Frage, worauf die Kamera steht – oder ob sie überhaupt steht. Stativ, Handkamera und Gimbal sind keine Geschmacksfrage, sondern Werkzeuge für unterschiedliche Situationen. Hier erklären wir, wann wir welches einsetzen.</p>
+<h2>Das Stativ: wenn jedes Wort zählt</h2>
+<p>Sobald jemand spricht – eine Keynote, ein Grußwort, ein Interview –, steht die Kamera bei uns auf dem Stativ. Der Grund ist einfach: Ein ruhiges Bild sehen Zuschauer auch über viele Minuten gern an, ein wackelndes nicht. Auf dem Stativ können wir mit langer Brennweite nah an den Redner heran, ohne ihm auf der Bühne im Weg zu stehen, und Schwenks bleiben weich.</p>
+<figure><img src="{{ROOT}}assets/img/gallery/kamera-stativ-konferenz-saalrand.jpg" alt="Kameramann mit Kamera auf Stativ am Rand eines Konferenzsaals, im Vordergrund ein Regiemonitor" loading="lazy" width="1200" height="800"><figcaption>Medizin-Gipfel: Kamera auf dem Stativ am Saalrand, im Vordergrund der Regiemonitor.</figcaption></figure>
+<p>Bei Konferenzen planen wir die Stativpositionen deshalb vorab mit der Saaltechnik: eine Totale von hinten, eine Position mit Blick aufs Rednerpult. Wie ein solcher Aufbau mit mehreren Kameras aussieht, zeigt unser <a href="{{ROOT}}projekte/konferenz-aufzeichnung-medizin-gipfel/">Fallbeispiel „Medizin-Gipfel mit drei Kameras“</a>.</p>
+<p>Auch bei ruhigen Motiven arbeiten wir gern vom Stativ: Exponate, Räume, Details. Ein langsamer Schwenk über eine Ausstellungswand wirkt nur dann hochwertig, wenn er gleichmäßig ist.</p>
+<figure><img src="{{ROOT}}assets/img/gallery/kamera-stativ-ausstellung.jpg" alt="Kamera auf Stativ vor Ausstellungswänden in einem Museum" loading="lazy" width="1200" height="800"><figcaption>Vor der Eröffnung: Raumaufnahmen in der Ausstellung, solange noch keine Gäste da sind.</figcaption></figure>
+<h2>Die Handkamera: mitten im Geschehen</h2>
+<p>Wenn sich die Gäste bewegen, bewegen wir uns mit. Beim Empfang, im Foyer, beim Rundgang ist ein Stativ eher Hindernis als Hilfe: Es braucht Platz, und bis es steht, ist der Moment vorbei. Mit einer kompakten Kamera in der Hand kommen wir durch Menschengruppen, wechseln schnell die Perspektive und fangen Begegnungen ein, die nicht wiederkommen.</p>
+<p>Eine Handkamera darf leicht atmen – das gibt dem Bild Nähe und Lebendigkeit. Wichtig ist, dass es Absicht ist und nicht Zufall: ruhige Hände, kurze Einstellungen, eher kurze Brennweite. Bei Ausstellungseröffnungen, Empfängen und Firmenfeiern kommt sie deshalb oft zum Einsatz. Ein Beispiel ist die <a href="{{ROOT}}projekte/ausstellungseroeffnung-museum-frankfurt/">Ausstellungseröffnung im Museum</a>.</p>
+<h2>Der Gimbal: Bewegung ohne Wackeln</h2>
+<p>Ein Gimbal stabilisiert die Kamera elektronisch. Damit sind fließende Fahrten möglich: durch eine Halle gehen, eine Person begleiten, um ein Objekt herum. Für Image- und Recruitingfilme ist das ideal, etwa wenn wir Arbeitsplätze zeigen. Beim <a href="{{ROOT}}projekte/recruitingfilm-geiger/">Recruitingfilm für Geiger</a> haben wir den Gimbal zum Beispiel am Fuhrpark eingesetzt.</p>
+<p>Auf Events setzen wir ihn gezielt ein, nicht dauerhaft. Er braucht etwas Vorbereitung, und in vollen Räumen ist eine lange Fahrt selten möglich. Schon eine einzelne Gimbal-Fahrt, etwa beim Gang in den Saal oder über die Gäste hinweg, kann dem Film Tempo geben.</p>
+<h2>Die Mischung macht den Film</h2>
+<p>Ein guter Eventfilm lebt vom Wechsel: ruhige Stativbilder für Inhalte, Handkamera für Atmosphäre, einzelne Fahrten für Übergänge. Welches Werkzeug wann zum Einsatz kommt, entscheiden wir nach Ablauf und Situation vor Ort. Für Sie als Veranstalter heißt das: Sie müssen sich darum nicht kümmern. Hilfreich ist nur ein Ablaufplan, damit wir wissen, wann gesprochen und wann gefeiert wird.</p>
+<p>Mehr dazu, wie wir Events in Frankfurt und Rhein-Main filmen, lesen Sie auf der Seite <a href="{{ROOT}}eventfilm-frankfurt/">Eventfilm Frankfurt</a>. Die Pakete mit festen Preisen finden Sie <a href="{{ROOT}}#preise">auf der Startseite</a>, buchen können Sie direkt <a href="{{ROOT}}buchen/">online</a>.</p>"""},
  {"slug": "how-we-work-postproduktion", "date": "2026-12-08", "date_h": "08.12.2026",
   "title": "How we work: Vier Handgriffe aus unserer Postproduktion",
   "teaser": "Lichtakzente, Schärfe, Übergänge, Logos: Vier kurze Clips zeigen, was nach dem Dreh am Schnittplatz mit Ihrem Eventfilm passiert.",
