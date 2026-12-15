@@ -62,3 +62,7 @@ Siehe `UMSTELLUNG.md`.
 - **Helles Design ist Standard** (Daniel: „hell übernehmen"). Der Umschalter `?design=` ist entfernt; `<html class="hell">` steht fest in `head()`. Die dunklen Grundregeln bleiben in `site.css` als Basis, die hellen Regeln stehen darunter.
 - **Feste Regeln aus Daniels Korrektur:** Knöpfe mindestens 0,92rem groß und mit klarem Kontrast (auf Hell: weiß mit dunklem Rand oder Rot mit Weiß); das Google-Logo bei den Bewertungen ist 18 px hoch (`.g img`).
 - **Domain:** `docs/CNAME` wird bei jedem Bau geschrieben. Nie entfernen.
+
+## Bildquelle für später (15.12.2026)
+- Daniel hat einen Ordner mit Behind-the-Scenes-Fotos freigegeben: `G:\Andere Computer\Mein Laptop PCZ\3_ich - Bilder von mir - Marketing\BTS from all shoots - Sewa\BTS from all shoots` (rund 320 Dateien, überwiegend iPhone-HEIC, dazu JPG und einige DNG, Aufnahmen 2024–2025). Noch nichts davon eingebaut und noch nicht gesichtet.
+- Vor dem Einbau klären: Welche Fotos stammen von Mayorov-Media-Drehs (nicht ExpoMedia-Messen)? Erkennbare Personen und Kundenlogos nur mit Daniels Freigabe. HEIC vor dem Einbau in JPG umwandeln und verkleinern.
