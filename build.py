@@ -629,9 +629,9 @@ BTS_STILLS = [  # (Datei, Bildtext de, en, es)
     ("bts-schnitt-vor-ort-kongress-frankfurt.jpg", "Schnitt direkt vor Ort: Ton und Bild werden noch am Kongresstag geprüft.", "Editing on site: sound and picture are checked on the congress day itself.", "Montaje en el lugar: sonido e imagen se revisan el mismo día del congreso."),
     ("bts-videoschnitt-kongressfilm-frankfurt.jpg", "Der Kongressfilm entsteht am Schnittplatz in der Halle.", "The congress video takes shape at the editing desk in the hall.", "El vídeo del congreso toma forma en el puesto de montaje del pabellón."),
 ]
-BTS_H = {"de": ("Hinter den Kulissen eines Kongressfilms", "Clip direkt auf dieser Seite, ohne Ton."),
-         "en": ("Behind the scenes of a congress video", "Clip hosted on this page, no sound."),
-         "es": ("Entre bastidores de un vídeo de congreso", "Clip alojado en esta página, sin sonido.")}
+BTS_H = {"de": ("Hinter den Kulissen eines Kongressfilms", "Clip direkt auf dieser Seite, mit Ton."),
+         "en": ("Behind the scenes of a congress video", "Clip hosted on this page, with sound."),
+         "es": ("Entre bastidores de un vídeo de congreso", "Clip alojado en esta página, con sonido.")}
 
 
 def bts_block(lang, root, with_video=True, n=6):
@@ -639,7 +639,7 @@ def bts_block(lang, root, with_video=True, n=6):
     t, d = BTS_CLIP[lang]
     vid = ""
     if with_video:
-        vid = (f'<figure class="selfvid"><video controls muted playsinline preload="none" poster="{root}assets/img/video/{BTS_CLIP["poster"]}" '
+        vid = (f'<figure class="selfvid"><video controls playsinline preload="none" poster="{root}assets/img/video/{BTS_CLIP["poster"]}" '
                f'width="1280" height="720" aria-label="{e(t)}"><source src="{root}assets/video/{BTS_CLIP["file"]}" type="video/mp4"></video>'
                f'<figcaption>{e(t)}. {BTS_H[lang][1]}</figcaption></figure>')
     pics = "".join(f'<figure><img src="{root}assets/img/content/{s[0]}" alt="{e(s[li])}" loading="lazy" width="1600" height="900"></figure>' for s in BTS_STILLS[:n])
