@@ -288,3 +288,9 @@ html.hell .langs a[aria-current]{background:#fff;color:#000}
 .vid.sq{aspect-ratio:1/1}
 .vgrid.four,.prose .vgrid.four{grid-template-columns:repeat(4,1fr)}
 @media(max-width:700px){.vgrid.four,.prose .vgrid.four{grid-template-columns:1fr 1fr}}
+
+/* Eigener Clip und Behind-the-Scenes-Bilder (15.12.2026) */
+.selfvid{margin:18px 0}.selfvid video{display:block;width:100%;height:auto;border-radius:10px;background:#000}
+.selfvid figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
+.gal.bts{grid-template-columns:repeat(3,1fr);margin:18px 0}.gal.bts img{aspect-ratio:16/9;object-fit:cover}
+@media(max-width:640px){.gal.bts{grid-template-columns:1fr 1fr}}

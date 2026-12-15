@@ -66,3 +66,10 @@ Siehe `UMSTELLUNG.md`.
 ## Bildquelle für später (15.12.2026)
 - Daniel hat einen Ordner mit Behind-the-Scenes-Fotos freigegeben: `G:\Andere Computer\Mein Laptop PCZ\3_ich - Bilder von mir - Marketing\BTS from all shoots - Sewa\BTS from all shoots` (rund 320 Dateien, überwiegend iPhone-HEIC, dazu JPG und einige DNG, Aufnahmen 2024–2025). Noch nichts davon eingebaut und noch nicht gesichtet.
 - Vor dem Einbau klären: Welche Fotos stammen von Mayorov-Media-Drehs (nicht ExpoMedia-Messen)? Erkennbare Personen und Kundenlogos nur mit Daniels Freigabe. HEIC vor dem Einbau in JPG umwandeln und verkleinern.
+
+## Stand 15.12.2026: neues Kopfvideo, eigener Team-Clip, Standbilder
+- **Quellen von Daniel:** `eventfilm_showreel_1080p.mp4` (Showreel, 37 s, 1920×1080) und `Danya_Showreel-neu_ESCRS_Katya.mp4` (Behind the Scenes, 18 s, 4K). Die Originale liegen nicht im Projekt (zu groß); bei Bedarf neu von Daniel holen.
+- **Kopfvideo** (`static/video/bg.mp4` 1280×720, `bg-s.mp4` 640×360, je 23 s, ohne Ton): zuerst 10,6 s Team bei der Arbeit (BTS-Clip 5,13–13,97 s, auf 83 % verlangsamt), dann 12,4 s Eventszenen aus dem Showreel, Schluss mit „You never work alone". Bewusst weggelassen: Logo-Abspann (Endlosschleife), Aufnahmen mit Kindern, der Politiker am Anfang des Showreels, das Commerzbank-Logo. `hero-poster.jpg` ist das erste Bild des Videos.
+- **Eigener Clip** `static/video/behind-the-scenes-kongressfilm-frankfurt.mp4` (14 s, 1280×720, ohne Ton, weil die Musiklizenz für die Website nicht geklärt ist): steht auf der Eventtag-Seite als echtes Video mit VideoObject-Angaben (`contentUrl`), damit Google es als Video dieser Seite erkennen kann. Texte in `BTS_CLIP` in `build.py`.
+- **Sechs Standbilder** `static/img/content/bts-*.jpg` (1600×900) mit beschreibenden Dateinamen und Bildtexten in drei Sprachen (`BTS_STILLS`): Eventtag-Seite (alle sechs), Startseite „So arbeiten wir" und Konferenz-Seite (je drei). Nur Bilder, auf denen das eigene Team zu sehen ist.
+- **Regel:** Für Bilder und Videos auf der Seite keine Aufnahmen mit Kindern, keine erkennbaren Dritten als Standbild und keine Kundenlogos ohne Daniels Freigabe.

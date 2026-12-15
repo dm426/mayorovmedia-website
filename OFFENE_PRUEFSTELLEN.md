@@ -57,3 +57,8 @@ entschieden: alles einbauen, gelb markierte Stellen weglassen. So wurde das umge
 - Auf dem Vimeo-Kanal gibt es vier kurze Clips „[HOW WE WORK]" (Light 'em up!, Focus Fix, Transitions, Logo clean up; quadratisches Format). Noch nicht eingebaut – Daniel fragen.
 - **How-we-work-Clips (08.12.2026 eingebaut):** Startseite „So arbeiten wir" und Blogbeitrag `/blog/how-we-work-postproduktion/`. Die deutschen Zusatztitel und die vier Kurzbeschreibungen im Blog sind aus Titel und Vorschaubild abgeleitet (Claude kann die Clips nicht ansehen) – Daniel bitte gegenlesen. Blogbeitrag nur deutsch.
 - **Ceratizit-Film:** erledigt am 08.12.2026 – Einbetten bei Vimeo auf „Überall" gestellt, Film ersetzt das erste Behind-the-Scenes-Video (Startseite und Eventtag-Seite).
+
+## Stand 15.12.2026
+- Erledigt: To-do „neues Kopfvideo" (Material von Daniel am 15.12.2026).
+- **Bitte bestätigen:** Der Behind-the-Scenes-Clip ist als „ESCRS-Kongress in Frankfurt" betitelt – abgeleitet aus dem Dateinamen und dem Bildinhalt. Im Kopfvideo und im Clip sind kurz zwei Außenstehende zu sehen (Interviewpartner auf dem Sofa, Besucher neben dem Kameramann).
+- Das Kopfvideo ist am Rechner jetzt 4,4 MB groß (vorher 1,9 MB), dafür 1280×720 statt 854×480. Es lädt erst nach dem Seitenaufbau.

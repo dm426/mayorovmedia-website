@@ -337,6 +337,7 @@ def home(lang):
     team = f"""<section class="panel" id="team">
   <h2>{hw["team_h"]}</h2>
   <p>{hw["team_p"]}</p>
+  {bts_block(lang, root, with_video=False, n=3)}
   <div class="vgrid">{bts}</div>
   <h3 class="sub-h">{hw["post_h"]}</h3>
   <p>{hw["post_p"]}</p>
@@ -610,6 +611,47 @@ def expand(html_, lang):
     return re.sub(r"\{\{P:([^}]+)\}\}", lambda x: "{{ROOT}}" + m.SLUGS[x.group(1)].lstrip("/"), html_)
 
 
+# ---- 15.12.2026: eigener Behind-the-Scenes-Clip (liegt auf der Seite selbst, nicht bei Vimeo) und Standbilder daraus
+BTS_CLIP = {
+    "file": "behind-the-scenes-kongressfilm-frankfurt.mp4", "poster": "bts-kongressfilm-frankfurt.jpg", "dur": "PT14S", "date": "2026-12-15",
+    "de": ("Behind the Scenes: Kongressfilm beim ESCRS-Kongress in Frankfurt",
+           "14 Sekunden hinter den Kulissen: Kamera, Interview-Set, Drehplan und Schnitt direkt vor Ort bei einem Kongressfilm in Frankfurt."),
+    "en": ("Behind the scenes: congress video at the ESCRS Congress in Frankfurt",
+           "14 seconds behind the scenes: camera, interview set, shooting schedule and on-site editing for a congress video in Frankfurt."),
+    "es": ("Entre bastidores: vídeo de congreso en el ESCRS de Fráncfort",
+           "14 segundos entre bastidores: cámara, set de entrevista, plan de rodaje y montaje en el propio congreso en Fráncfort."),
+}
+BTS_STILLS = [  # (Datei, Bildtext de, en, es)
+    ("bts-kamera-vorbereitung-kongress-frankfurt.jpg", "Vor dem Dreh: Objektive und Kamera werden vorbereitet.", "Before the shoot: lenses and camera are prepared.", "Antes del rodaje: se preparan los objetivos y la cámara."),
+    ("bts-kameramann-dreh-kongress-frankfurt.jpg", "Kameramann von Mayorov Media beim Dreh auf einem Kongress in Frankfurt.", "Mayorov Media camera operator filming at a congress in Frankfurt.", "Operador de cámara de Mayorov Media rodando en un congreso en Fráncfort."),
+    ("bts-kameramann-gimbal-messehalle-frankfurt.jpg", "Kamera auf dem Gimbal in der Ausstellungshalle.", "Camera on a gimbal in the exhibition hall.", "Cámara sobre gimbal en el pabellón de exposición."),
+    ("bts-team-besprechung-drehplan-kongress.jpg", "Team-Besprechung mit Drehplan während des Kongresses.", "Team briefing with the shooting schedule during the congress.", "Reunión de equipo con el plan de rodaje durante el congreso."),
+    ("bts-schnitt-vor-ort-kongress-frankfurt.jpg", "Schnitt direkt vor Ort: Ton und Bild werden noch am Kongresstag geprüft.", "Editing on site: sound and picture are checked on the congress day itself.", "Montaje en el lugar: sonido e imagen se revisan el mismo día del congreso."),
+    ("bts-videoschnitt-kongressfilm-frankfurt.jpg", "Der Kongressfilm entsteht am Schnittplatz in der Halle.", "The congress video takes shape at the editing desk in the hall.", "El vídeo del congreso toma forma en el puesto de montaje del pabellón."),
+]
+BTS_H = {"de": ("Hinter den Kulissen eines Kongressfilms", "Clip direkt auf dieser Seite, ohne Ton."),
+         "en": ("Behind the scenes of a congress video", "Clip hosted on this page, no sound."),
+         "es": ("Entre bastidores de un vídeo de congreso", "Clip alojado en esta página, sin sonido.")}
+
+
+def bts_block(lang, root, with_video=True, n=6):
+    li = {"de": 1, "en": 2, "es": 3}[lang]
+    t, d = BTS_CLIP[lang]
+    vid = ""
+    if with_video:
+        vid = (f'<figure class="selfvid"><video controls muted playsinline preload="none" poster="{root}assets/img/video/{BTS_CLIP["poster"]}" '
+               f'width="1280" height="720" aria-label="{e(t)}"><source src="{root}assets/video/{BTS_CLIP["file"]}" type="video/mp4"></video>'
+               f'<figcaption>{e(t)}. {BTS_H[lang][1]}</figcaption></figure>')
+    pics = "".join(f'<figure><img src="{root}assets/img/content/{s[0]}" alt="{e(s[li])}" loading="lazy" width="1600" height="900"></figure>' for s in BTS_STILLS[:n])
+    return f'{vid}<div class="gal bts">{pics}</div>'
+
+
+def bts_ld(lang):
+    t, d = BTS_CLIP[lang]
+    return {"@type": "VideoObject", "name": t, "description": d, "thumbnailUrl": f"{SITE}/assets/img/video/{BTS_CLIP['poster']}",
+            "uploadDate": BTS_CLIP["date"], "duration": BTS_CLIP["dur"], "contentUrl": f"{SITE}/assets/video/{BTS_CLIP['file']}", "inLanguage": lang}
+
+
 def content_page(p0, lang="de"):
     p = loc_page(p0, lang)
     de_path = p0["path"]
@@ -623,6 +665,10 @@ def content_page(p0, lang="de"):
         gi = 1 if lang == "de" else 2
         gal = "".join(f'<figure><img src="{root}assets/img/gallery/{g[0]}" alt="{e(g[gi])}" loading="lazy" width="1200" height="800"></figure>' for g in GALLERY)
         body = body.replace(f"<h2>{h2s[0]}</h2>", f'<div class="gal">{gal}</div>\n<h2>{h2s[0]}</h2>', 1)
+    if de_path == "/einblicke/eventtag-hinter-den-kulissen/":
+        body = body.replace(f"<h2>{h2s[0]}</h2>", f'<h2>{BTS_H[lang][0]}</h2>\n{bts_block(lang, root)}\n<h2>{h2s[0]}</h2>', 1)
+    if de_path == "/konferenz-video-frankfurt/":
+        body = body.replace(f"<h2>{h2s[1]}</h2>", f'{bts_block(lang, root, with_video=False, n=3)}\n<h2>{h2s[1]}</h2>', 1)
     if p["kind"] == "leistung" and p["cta"] == "event":
         h3 = re.search(r"<h3>(.*?)</h3>", body).group(0)
         body = body.replace(h3, f'<p><a class="btn" href="{root}{PATHS[lang]["book"]}">{ui(lang, "book_btn")}</a></p>\n{h3}', 1)
@@ -667,6 +713,8 @@ def content_page(p0, lang="de"):
     graph.append(crumbs_ld(trail))
     if p["faq"]:
         graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
+    if de_path == "/einblicke/eventtag-hinter-den-kulissen/":
+        graph.append(bts_ld(lang))
     by = {"de": "ein Film von Mayorov Media, Frankfurt.", "en": "a film by Mayorov Media, Frankfurt.", "es": "un vídeo de Mayorov Media, Fráncfort."}[lang]
     for vid in p0["videos"]:
         f = FILME[vid]
