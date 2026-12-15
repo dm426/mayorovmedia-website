@@ -572,7 +572,7 @@ PAGES = [
   'title': 'Konferenz filmen: Checkliste | Mayorov Media',
   'desc': 'Was Veranstalter vor dem Dreh klären sollten: Programm, Kamerapositionen, Folien, Ton, Einwilligungen, Lieferformate – mit Zeitplan und Kosten.',
   'teaser': 'Die meisten Probleme bei Konferenzvideos entstehen nicht am Eventtag, sondern weil vorher eine Frage nicht gestellt wurde. Diese Checkliste gehen wir mit jedem Kunden im Vorgespräch durch – Sie können sie auch nutzen, wenn Sie mit einem anderen Team arbeiten.',
-  'image': '',
+  'image': 'konferenz-hauptkamera-kontrollmonitor.jpg',
   'cta': 'event',
   'videos': [],
   'links': [['/konferenz-video-frankfurt/', 'Konferenz filmen & aufzeichnen'], ['/projekte/konferenz-aufzeichnung-medizin-gipfel/', 'Fallbeispiel: Medizin-Gipfel mit drei Kameras']],
@@ -608,7 +608,7 @@ PAGES = [
   'links': [['/eventfilm-frankfurt/', 'Eventfilm Frankfurt'], ['/projekte/ausstellungseroeffnung-museum-frankfurt/', 'Fallbeispiel: Ausstellungseröffnung im Museum']],
   'faq': [['Bekommen wir auch Hochformat?', 'Ja, wenn wir es vorher wissen. Dann achten wir schon beim Dreh darauf, dass das Wichtige in die Bildmitte passt.']],
   "html": """<p class="intro">Viele Veranstalter buchen einen Eventfilm und nutzen am Ende genau einen Film. Dabei steckt in einem Drehtag Material für Monate – wenn man vorher daran denkt.</p>
-<figure class="fig"><img src="{{ROOT}}assets/img/content/drehtag-sechs-verwendungen.png" alt="Ein Drehtag, sechs Verwendungen." loading="lazy" width="1590" height="910"><figcaption>Ein Drehtag, sechs Verwendungen.</figcaption></figure>
+<figure class="fig"><img src="{{ROOT}}assets/img/content/drehtag-sechs-verwendungen.png" alt="Ein Drehtag, sechs Verwendungen." loading="lazy" width="1590" height="980"><figcaption>Ein Drehtag, sechs Verwendungen.</figcaption></figure>
 <h2>1. Highlight-Film</h2>
 <p>60 Sekunden bis gut 2 Minuten für Website, Newsletter und die Einladung zum nächsten Jahr. Er zeigt Atmosphäre, Menschen und die wichtigsten Momente. Beispiel: Sommerfest Gauditours (2:08, <a href="https://vimeo.com/1053796329" target="_blank" rel="noopener">Film bei Vimeo</a>).</p>
 <h2>2. Speaker-Clips</h2>
@@ -636,7 +636,7 @@ PAGES = [
   'title': 'Was kostet ein Eventfilm? Preise erklärt | Mayorov Media',
   'desc': 'Eventfilm ab 890 €: Was in unseren Paketen steckt, welche Faktoren den Preis bestimmen und wie Sie das passende Paket für Ihr Event finden.',
   'teaser': '„Was kostet das?“ ist die erste Frage fast jedes Veranstalters – und die Antwort „kommt drauf an“ hilft niemandem. Deshalb arbeiten wir mit festen Paketen und sagen offen, was drinsteckt.',
-  'image': '',
+  'image': 'bts-kameramann-dreh-kongress-frankfurt.jpg',
   'cta': 'event',
   'videos': [],
   'links': [['/eventfilm-frankfurt/', 'Eventfilm Frankfurt'], ['/projekte/eventfilm-same-day-edit-frankfurt/', 'Fallbeispiel: Eventfilm am selben Tag']],
