@@ -55,7 +55,7 @@ T = {
   "service_intro": "Sie organisieren eine Messe? Sie halten eine Konferenz oder ein Teamevent? Es gibt etwas zu feiern?",
   "service_points": [
    "Bei Events jagt heutzutage das eine das nächste und niemand schaut sich Bilder von vor zwei Wochen an. Selbstverständlich bekommen Sie die Ergebnisse schnell geliefert – Fotos spätestens am Folgetag, einen Videorohschnitt maximal 48 Stunden später.",
-   "Wir sind in kleinem Team, oft sogar allein, für Sie unterwegs. Das Equipment ist kompakt – dadurch versperren wir keine Wege, sind unauffällig und schnell bei jedem Highlight.",
+   "Wie groß das Team ist, richtet sich nach Ihrem Projekt. Das Equipment ist kompakt – dadurch versperren wir keine Wege, sind unauffällig und schnell bei jedem Highlight.",
    "Wir kennen fast jede Eventlocation der Region, haben dort bereits produziert. Das bedeutet für Sie: Sie müssen uns keine Fotos der Location schicken und keine Vorab-Besichtigung organisieren.",
    "Wir sind extrem einfach in der Preisgestaltung – uns interessiert lediglich die Eventdauer, daraus können wir gut ableiten, wie viel wir produzieren werden und nachbearbeiten müssen.",
    "Auch hinsichtlich der Nutzungsrechte gibt es nichts zu bereden – nutzen Sie es, wie Sie wollen. Gern geschehen!"],
@@ -110,7 +110,7 @@ T = {
   "service_intro": "Organising a trade fair? Hosting a conference or a team event? Something to celebrate?",
   "service_points": [
    "Events move fast, and nobody looks at pictures from two weeks ago. So you get your results quickly – photos by the next day at the latest, and a first video cut no more than 48 hours later.",
-   "We work as a compact team, often just one person. Our equipment is compact too – we don't block any aisles, stay unobtrusive and are quick to reach every highlight.",
+   "The size of the team depends on your project. Our equipment is compact – we don't block any aisles, stay unobtrusive and are quick to reach every highlight.",
    "We know almost every event venue in the region and have produced there before. For you that means: no need to send venue photos or arrange a site visit in advance.",
    "Our pricing is extremely simple – all we need to know is how long your event runs. From that we know how much we will produce and edit.",
    "Usage rights are just as simple – use the material however you like. You're welcome!"],
@@ -233,7 +233,7 @@ POSTS = [
 <h2>2. Vor dem Event: keine Besichtigung nötig</h2>
 <p>Wir kennen fast jede Eventlocation im Rhein-Main-Gebiet und haben dort schon produziert. Sie müssen uns deshalb keine Fotos der Location schicken und keine Vorab-Besichtigung organisieren. Hilfreich sind nur der Ablaufplan und ein Hinweis, welche Programmpunkte oder Personen auf keinen Fall fehlen dürfen.</p>
 <h2>3. Am Eventtag: kleines Team, kompaktes Equipment</h2>
-<p>Wir sind in kleinem Team unterwegs, oft sogar allein. Das Equipment ist kompakt. Dadurch versperren wir keine Wege, bleiben unauffällig und sind schnell bei jedem Highlight.</p>
+<p>Wie groß das Team ist, richtet sich nach Ihrem Projekt. Das Equipment ist kompakt. Dadurch versperren wir keine Wege, bleiben unauffällig und sind schnell bei jedem Highlight.</p>
 <h2>4. Nach dem Event: Fotos am Folgetag, Film nach 48 Stunden</h2>
 <p>Die Fotos bekommen Sie spätestens am Tag nach dem Event. Den ersten Videoschnitt liefern wir innerhalb von 48 Stunden. Je nach Paket sind zwei oder drei Korrekturrunden enthalten, die Musik ist lizenziert.</p>
 <h2>5. Nutzung: ohne Einschränkungen</h2>
