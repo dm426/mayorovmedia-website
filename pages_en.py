@@ -401,7 +401,7 @@ PAGES["/projekte/eventfilm-same-day-edit-frankfurt/"] = {
 }
 
 PAGES["/ratgeber/interview-video-unternehmen/"] = {
-    "kicker": "Guide", "h1": "Corporate interview video: how the shoot works and how to prepare your people",
+    "kicker": "Interview & preparation", "h1": "Corporate interview video: how the shoot works and how to prepare your people",
     "title": "Corporate Interview Video: How It Works | Mayorov Media",
     "desc": "How an interview shoot works, how long it takes and how interviewees prepare – with a sketch of our interview set-up.",
     "faq": [["Do the interviewees get the questions in advance?", "Yes, as bullet points. Answers prepared word for word almost always sound read out on camera."],
@@ -425,7 +425,7 @@ PAGES["/ratgeber/interview-video-unternehmen/"] = {
 }
 
 PAGES["/ratgeber/konferenz-filmen-checkliste/"] = {
-    "kicker": "Guide", "h1": "Filming a conference: the checklist for organisers",
+    "kicker": "Conference & checklist", "h1": "Filming a conference: the checklist for organisers",
     "title": "Filming a Conference: Checklist | Mayorov Media",
     "desc": "What organisers should clarify before the shoot: programme, camera positions, slides, sound, consent, delivery formats – with timeline and cost.",
     "faq": [["Do we need several cameras for a conference?", "One camera is often enough for a highlight film. If complete talks are to be published, two to three cameras and slides directly in the picture are much better."],
@@ -449,7 +449,7 @@ PAGES["/ratgeber/konferenz-filmen-checkliste/"] = {
 }
 
 PAGES["/ratgeber/eventvideo-verwendungen/"] = {
-    "kicker": "Guide", "h1": "What do you get from one shooting day? Six uses for your event footage",
+    "kicker": "Event footage & reuse", "h1": "What do you get from one shooting day? Six uses for your event footage",
     "title": "Event Video: 6 Uses for One Shooting Day | Mayorov Media",
     "desc": "Highlight film, speaker clips, press photos, sponsor report, teaser, documentation: how organisers get months of material from one shooting day.",
     "faq": [["Do we also get vertical format?", "Yes, if we know beforehand. Then we make sure during filming that the important things fit into the centre of the frame."]],
@@ -476,7 +476,7 @@ PAGES["/ratgeber/eventvideo-verwendungen/"] = {
 }
 
 PAGES["/ratgeber/eventfilm-kosten/"] = {
-    "kicker": "Guide", "h1": "How much does an event video cost? Packages, prices and what affects the price",
+    "kicker": "Costs & packages", "h1": "How much does an event video cost? Packages, prices and what affects the price",
     "title": "How Much Does an Event Video Cost? | Mayorov Media",
     "desc": "Event video from €890: what our packages include, which factors determine the price and how to find the right package for your event.",
     "faq": [["Are there hidden costs?", "No. What the package includes is in the table above. Extras such as additional filming hours, photos or a second camera are stated in the quote beforehand – you pay nothing that has not been agreed."],
