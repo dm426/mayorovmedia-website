@@ -55,7 +55,7 @@ ES = {
   "prices_h": "Nuestros precios",
   "prices_intro": "Paquetes fijos de vídeo para eventos. Solo cuenta la duración de su evento.",
   "packages": [
-   {"name": "Paquete económico", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "Reservar 2 horas", "key": "2h",
+   {"name": "Paquete compacto", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "Reservar 2 horas", "key": "2h",
     "desc": "Un clip corto del evento, para cuando solo quiere unas impresiones generales y el programa se repite.",
     "features": ["2 horas de rodaje", "Calidad Full HD", "Posproducción", "Sin rondas de correcciones", "Música con licencia"]},
    {"name": "Paquete medio día", "price": "1.490", "price_raw": "1490", "cal": "eventbegleitung-4h", "btn": "Reservar 4 horas", "key": "4h",

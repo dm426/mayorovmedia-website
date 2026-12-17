@@ -18,18 +18,91 @@
     });
   }
 
-  // ---- Videos: erst beim Klick von Vimeo laden (Datenschutz + Ladezeit)
-  document.querySelectorAll('.vid').forEach(function (b) {
-    b.addEventListener('click', function () {
-      if (b.querySelector('iframe')) return;
-      var f = document.createElement('iframe');
-      f.src = 'https://player.vimeo.com/video/' + b.dataset.vimeo + '?dnt=1&autoplay=1' + (b.dataset.h ? '&h=' + b.dataset.h : '');
-      f.allow = 'autoplay; fullscreen; picture-in-picture';
-      f.allowFullscreen = true;
-      f.title = b.getAttribute('aria-label') || 'Video';
-      b.appendChild(f);
-    });
+  // ---- Videos: erst beim Klick von Vimeo laden (Datenschutz + Ladezeit) – groß in einem Fenster über der Seite
+  var lb = null, lbFrame, lbTitle, lbIn, lastTrigger;
+  var openFilm = function (b) {
+    if (!lb) {
+      lb = document.createElement('dialog');
+      lb.className = 'lightbox';
+      lb.innerHTML = '<div class="lb-in"><div class="lb-frame"></div><div class="lb-bar"><span class="lb-title"></span><button class="lb-close" type="button"></button></div></div>';
+      document.body.appendChild(lb);
+      lbIn = lb.querySelector('.lb-in'); lbFrame = lb.querySelector('.lb-frame'); lbTitle = lb.querySelector('.lb-title');
+      lb.querySelector('.lb-close').textContent = cfg.close || 'Close';
+      lb.querySelector('.lb-close').addEventListener('click', function () { lb.close(); });
+      lb.addEventListener('click', function (ev) { if (ev.target === lb) lb.close(); });
+      lb.addEventListener('close', function () { lbFrame.innerHTML = ''; if (lastTrigger) lastTrigger.focus(); });
+    }
+    lastTrigger = b;
+    var label = b.getAttribute('aria-label') || 'Video';
+    var f = document.createElement('iframe');
+    f.src = 'https://player.vimeo.com/video/' + b.dataset.vimeo + '?dnt=1&autoplay=1' + (b.dataset.h ? '&h=' + b.dataset.h : '');
+    f.allow = 'autoplay; fullscreen; picture-in-picture';
+    f.allowFullscreen = true;
+    f.title = label;
+    lbIn.classList.toggle('sq', b.classList.contains('sq'));
+    lbTitle.textContent = label.replace(/^[^:]+:\s*/, '');
+    lbFrame.innerHTML = ''; lbFrame.appendChild(f);
+    if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+  };
+  document.querySelectorAll('[data-vimeo]').forEach(function (b) {
+    b.addEventListener('click', function () { openFilm(b); });
   });
+
+  // ---- Handy-Menü
+  var top = document.querySelector('.top'), mb = document.querySelector('.menu-btn');
+  if (top && mb) {
+    var setMenu = function (on) { top.classList.toggle('open', on); mb.setAttribute('aria-expanded', on ? 'true' : 'false'); };
+    mb.addEventListener('click', function () { setMenu(!top.classList.contains('open')); });
+    top.querySelectorAll('nav a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') setMenu(false); });
+  }
+
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---- Einblenden beim Scrollen: einmalig, nur was beim Laden noch nicht zu sehen ist
+  if (!calm && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.band-head, .vgrid > *, .pkg, .gal figure, .cards > .card, .proj-card, .post-card, .split > *, .revs, .cta-box').forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.setProperty('--i', Math.min(i, 5));
+      el.classList.add('rv');
+      io.observe(el);
+    });
+  }
+
+  // ---- Kennzahlen zählen einmal hoch
+  if (!calm) {
+    document.querySelectorAll('.stats strong').forEach(function (el) {
+      var m = /^(\d+)(\D.*)?$/.exec(el.textContent.trim());
+      if (!m || +m[1] < 10) return;
+      var end = +m[1], rest = m[2] || '', t0 = null;
+      var step = function (t) {
+        if (!t0) t0 = t;
+        var p = Math.min((t - t0) / 1300, 1);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + rest;
+        if (p < 1) requestAnimationFrame(step);
+      };
+      el.textContent = '0' + rest;
+      setTimeout(function () { requestAnimationFrame(step); }, 600);
+    });
+  }
+
+  // ---- Buchen-Balken am Handy: nach dem Kopfbereich zeigen, bei Formular und Fußzeile ausblenden
+  var bar = document.querySelector('.bookbar');
+  if (bar && !document.querySelector('form.book')) {
+    bar.hidden = false;
+    var hideNear = [document.querySelector('#kontakt'), document.querySelector('.foot')].filter(Boolean);
+    var upd = function () {
+      var on = window.scrollY > window.innerHeight * 0.7;
+      hideNear.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < window.innerHeight && r.bottom > 0) on = false; });
+      bar.classList.toggle('on', on);
+    };
+    window.addEventListener('scroll', upd, { passive: true });
+    upd();
+  }
 
   // ---- FAQ: Frage aus der Adresse (#frage-...) aufklappen
   if (location.hash.indexOf('#frage-') === 0) {
