@@ -773,3 +773,23 @@ html.hell .band .team-top .intro{font-size:1.2rem;color:var(--muted);font-weight
 html.hell article.prose>.lead-fig{max-width:1200px;margin:0 0 clamp(26px,4vw,48px)}
 .lead-fig img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 38%;border-radius:16px}
 @media(max-width:700px){.lead-fig img{aspect-ratio:3/2}}
+
+/* --- Korrekturen nach der dritten Bewertung (17.12.2026) */
+/* Kopfbereich: Motiv weiter nach links, Text beginnt später; unter 1200 px Foto oben, Text darunter */
+html.hell .hero{grid-template-columns:minmax(0,1fr) minmax(0,500px)}
+.hero-pic{left:-20vh;width:calc(70% + 20vh);-webkit-mask-image:linear-gradient(to right,#000 48%,transparent 90%);mask-image:linear-gradient(to right,#000 48%,transparent 90%)}
+.hero-pic img{object-position:0 42%}
+html.hell .hero h1{font-size:clamp(2.2rem,3.6vw,3.4rem)}
+@media(min-width:1700px){html.hell .hero{grid-template-columns:minmax(0,1fr) minmax(0,640px)}html.hell .hero h1{font-size:4.4rem}html.hell .hero .lead{font-size:1.35rem}}
+@media(max-width:1200px){
+  html.hell .hero{grid-template-columns:1fr;grid-template-rows:auto auto auto;min-height:0;padding-top:0;row-gap:0}
+  .hero-pic{position:relative;inset:auto;left:auto;width:auto;margin:0 calc(-1*clamp(18px,5vw,48px));aspect-ratio:16/9;max-height:62vh;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent);mask-image:linear-gradient(to bottom,#000 62%,transparent);order:-1}
+  .hero-pic img{object-position:30% 38%}
+  html.hell .hero-in{grid-column:1;margin-top:-40px;max-width:640px}
+  html.hell .hero::after{display:none}
+  html.hell .hero h1{font-size:clamp(2.1rem,7.4vw,3.6rem)}
+  html.hell .hero .stats{margin-top:34px}
+}
+@media(max-width:700px){.hero-pic{aspect-ratio:4/3}.hero-pic img{object-position:40% 40%}}
+html.hell .team-top h2{margin-bottom:1.2rem}
+@media(max-width:900px){html.hell .langs a{min-width:38px;min-height:44px;display:grid;place-items:center;padding:0 6px}}

@@ -102,7 +102,8 @@
     bar.hidden = false;
     var hideNear = [document.querySelector('#kontakt'), document.querySelector('.foot')].filter(Boolean);
     var upd = function () {
-      var on = window.scrollY > window.innerHeight * 0.95;
+      var heroEl = document.querySelector('.hero');
+      var on = heroEl ? heroEl.getBoundingClientRect().bottom < 60 : window.scrollY > 700;
       hideNear.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < window.innerHeight && r.bottom > 0) on = false; });
       bar.classList.toggle('on', on);
     };

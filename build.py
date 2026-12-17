@@ -326,7 +326,7 @@ TEAM_PICS = [  # (Datei, Breite, Höhe, Bildtext de, en, es)
     ("team-delorean-museum-fuer-kommunikation.jpg", 1800, 1200, "Beim Dreh zur Ausstellung „Back to Future“ im Museum für Kommunikation Frankfurt.", "On the shoot for the exhibition “Back to Future” at the Museum für Kommunikation Frankfurt.", "En el rodaje de la exposición «Back to Future» en el Museum für Kommunikation de Fráncfort."),
 ]
 LEAD_IMG = {  # Kopfbild je Leistungsseite: (Ordner, Datei)
-    "/eventfilm-frankfurt/": ("content", "kameramann-eventfilm-gegenlicht.jpg"),
+    "/eventfilm-frankfurt/": ("gallery", "brand-usa-sommerfest-rooftop.jpg"),
     "/konferenz-video-frankfurt/": ("content", "konferenz-hauptkamera-kontrollmonitor.jpg"),
     "/eventfotograf-frankfurt/": ("gallery", "investmentkonferenz-steigenberger.jpg"),
     "/imagefilm-frankfurt/": ("content", "interview-set-lager-kontrollmonitor.jpg"),
@@ -334,6 +334,7 @@ LEAD_IMG = {  # Kopfbild je Leistungsseite: (Ordner, Datei)
     "/eventfilm-rhein-main/": ("content", "bts-kameramann-gimbal-messehalle-frankfurt.jpg"),
 }
 
+REV_PICK_EN = (7, 21, 13)  # englische Bewertungen für die englische und spanische Startseite
 REV_PICK = (9, 17, 7)  # drei aussagekräftige Bewertungen für die Startseite (Rest über den Google-Link)
 
 # ---------- Startseite ----------
@@ -363,7 +364,7 @@ def home(lang):
     gi = 1 if lang == "de" else 2
     gal = "".join(f'<figure><img src="{root}assets/img/gallery/{g[0]}" alt="{e(g[gi])}" loading="lazy" width="1200" height="800"></figure>' for g in GALLERY)
     revs = ""
-    for r in [REVIEWS[i] for i in REV_PICK]:
+    for r in [REVIEWS[i] for i in (REV_PICK if lang == "de" else REV_PICK_EN)]:
         revs += f"""<figure class="rev">
   <figcaption><span class="av" style="background:{r['col']}">{e(r['ini'])}</span>{e(r['name'])}</figcaption>
   <div class="stars" aria-label="{t['stars']}">★★★★★</div>
