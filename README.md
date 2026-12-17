@@ -118,3 +118,11 @@ Daniel hat sechs Bilder geschickt (Chat, 17.12.2026). Eingebaut sind fünf, alle
 - **Kopfvideo** (`bg.mp4`) läuft jetzt im Sucherfenster im Band „So arbeiten wir" und lädt erst, wenn es in Sicht kommt (spart beim Seitenaufruf rund 3 MB).
 - **Leistungsseiten** haben ein Kopfbild direkt unter dem Titel (`LEAD_IMG` in `build.py`; neue Leistungsseite = dort ein Bild eintragen).
 - **Knopftexte vereinheitlicht:** überall „Paket buchen" (EN „Book a package", ES „Reservar un paquete"); in der Kopfzeile kurz „Buchen"; an den Paketen bleibt „2/4/8 Std. buchen", im Formular „Buchung anfragen".
+
+## Stand 17.12.2026 (nachts): dritte Bewertung und Korrekturen
+Dritte Bewertung des Webdesign-Agenten: Schnitt 4,9 → 6,9 → 7,7 (Startseite „zu etwa 80 % Agentur", Unterseiten „etwa 60 %"). Sofort behoben:
+- **Kopfbereich:** Titel lag bei 1024–1440 px auf Hand und Kamera. Das Motiv sitzt jetzt weiter links, die Textspalte beginnt später; unter 1200 px steht das Foto oben und der Text darunter. **Regel:** Nach jeder Änderung am Kopfbereich bei 1024, 1280, 1366, 1440 und 1920 px prüfen, dass der Titel das Motiv nicht berührt.
+- **Englische und spanische Startseite** zeigen englische Bewertungen (`REV_PICK_EN`), die deutsche zeigt deutsche (`REV_PICK`).
+- **Buchen-Balken am Handy** erscheint erst, wenn der Kopfbereich aus dem Bild ist (verdeckte vorher die Kennzahlen).
+- Leistungsseite Eventfilm hat ein anderes Kopfbild als die Startseite; Sprachumschalter am Handy größer; Abstand unter „So arbeiten wir".
+- **Offen laut Agent (nach Wirkung):** Unterseiten gliedern (Kopfbild randlos, Randspalte mit Preis und Knopf, eine rechte Kante, Faktenzeile statt zwei grauer Kästen auf Projektseiten); Vorschau-Clips auf den Filmkacheln (braucht die Filme als Datei); bessere Titelbilder für Medizin-Gipfel und Klinik (braucht Material); weitere scharfe Fotos für Kopfbilder; Zahl der Google-Bewertungen in der Bewertungszeile.
