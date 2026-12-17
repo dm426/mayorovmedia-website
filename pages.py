@@ -542,11 +542,11 @@ PAGES = [
   'title': 'Interview-Video fürs Unternehmen: Ablauf | Mayorov Media',
   'desc': 'Wie ein Interview-Dreh abläuft, wie lange er dauert und wie sich Gesprächspartner vorbereiten – mit Skizze unseres Interview-Aufbaus.',
   'teaser': 'Interviews sind das Herz fast jedes Unternehmensfilms: Geschäftsführung, Fachleute, Mitarbeitende erzählen in eigenen Worten. Damit das vor der Kamera gelingt, braucht es zwei Dinge: einen ruhigen, professionellen Aufbau und Gesprächspartner, die wissen, was auf sie zukommt.',
-  'image': 'interview-aufbau-draufsicht.png',
+  'image': 'klinik-interview-set-flur.jpg',
   'cta': 'firma',
   'videos': [],
   'links': [['/imagefilm-frankfurt/', 'Imagefilm & Recruitingvideo'], ['/projekte/recruitingfilm-geiger/', 'Fallbeispiel: Recruitingfilm mit echten Mitarbeitenden'], ['/projekte/interviewfilm-frankfurt-mainufer/', 'Fallbeispiel: Interviewfilm am Mainufer']],
-  'faq': [['Bekommen die Gesprächspartner die Fragen vorher?', 'Ja, als Stichpunkte. Wörtlich vorbereitete Antworten klingen vor der Kamera fast immer abgelesen.'], ['Können wir das Interview vor der Veröffentlichung sehen?', 'Ja. Sie erhalten einen ersten Schnitt und können Änderungen wünschen. Beim Halbtags- und Ganztagspaket sind zwei bzw. drei Korrekturrunden enthalten, beim Low-Budget-Paket keine.']],
+  'faq': [['Bekommen die Gesprächspartner die Fragen vorher?', 'Ja, als Stichpunkte. Wörtlich vorbereitete Antworten klingen vor der Kamera fast immer abgelesen.'], ['Können wir das Interview vor der Veröffentlichung sehen?', 'Ja. Sie erhalten einen ersten Schnitt und können Änderungen wünschen. Beim Halbtags- und Ganztagspaket sind zwei bzw. drei Korrekturrunden enthalten, beim Kompakt-Paket keine.']],
   "html": """<p class="intro">Interviews sind das Herz fast jedes Unternehmensfilms: Geschäftsführung, Fachleute, Mitarbeitende erzählen in eigenen Worten. Damit das vor der Kamera gelingt, braucht es zwei Dinge: einen ruhigen, professionellen Aufbau und Gesprächspartner, die wissen, was auf sie zukommt.</p>
 <h2>So läuft ein Interview-Dreh ab</h2>
 <ul><li><strong>Vorgespräch (15–30 Minuten, telefonisch):</strong> Wir klären Ziel des Films, Gesprächspartner und Themen. Die Fragen schicken wir als Stichpunkte vorab, nicht als fertigen Text.</li><li><strong>Aufbau:</strong> Wir bauen Kamera, Licht und Ton auf, bevor die Gesprächspartner kommen.</li><li><strong>Interview (15–30 Minuten pro Person):</strong> Ein lockeres Gespräch, kein Verhör. Versprecher sind kein Problem, wir schneiden sie heraus.</li><li><strong>Schnittbilder (30–60 Minuten):</strong> Die Person bei der Arbeit, am Arbeitsplatz, im Gespräch mit Kollegen – damit der Film nicht nur aus „Köpfen“ besteht.</li></ul>
@@ -561,7 +561,7 @@ PAGES = [
 <h3>Bekommen die Gesprächspartner die Fragen vorher?</h3>
 <p>Ja, als Stichpunkte. Wörtlich vorbereitete Antworten klingen vor der Kamera fast immer abgelesen.</p>
 <h3>Können wir das Interview vor der Veröffentlichung sehen?</h3>
-<p>Ja. Sie erhalten einen ersten Schnitt und können Änderungen wünschen. Beim Halbtags- und Ganztagspaket sind zwei bzw. drei Korrekturrunden enthalten, beim Low-Budget-Paket keine.</p>
+<p>Ja. Sie erhalten einen ersten Schnitt und können Änderungen wünschen. Beim Halbtags- und Ganztagspaket sind zwei bzw. drei Korrekturrunden enthalten, beim Kompakt-Paket keine.</p>
 """,
  },
  {
@@ -602,7 +602,7 @@ PAGES = [
   'title': 'Eventvideo: 6 Verwendungen für einen Drehtag | Mayorov Media',
   'desc': 'Highlight-Film, Speaker-Clips, Pressefotos, Sponsoren-Report, Teaser, Dokumentation: Wie Veranstalter aus einem Drehtag Material für Monate gewinnen.',
   'teaser': 'Viele Veranstalter buchen einen Eventfilm und nutzen am Ende genau einen Film. Dabei steckt in einem Drehtag Material für Monate – wenn man vorher daran denkt.',
-  'image': 'drehtag-sechs-verwendungen.png',
+  'image': 'bts-kameramann-gimbal-messehalle-frankfurt.jpg',
   'cta': 'event',
   'videos': [],
   'links': [['/eventfilm-frankfurt/', 'Eventfilm Frankfurt'], ['/projekte/ausstellungseroeffnung-museum-frankfurt/', 'Fallbeispiel: Ausstellungseröffnung im Museum']],
@@ -643,14 +643,14 @@ PAGES = [
   'faq': [['Gibt es versteckte Kosten?', 'Nein. Was im Paket steckt, steht in der Tabelle oben. Zusatzleistungen wie weitere Drehstunden, Fotos oder eine zweite Kamera nennen wir vorab im Angebot – Sie zahlen nichts, was nicht vereinbart ist.'], ['Können wir mehrere Tage buchen?', 'Ja. Für mehrtägige Konferenzen erstellen wir ein individuelles Angebot.']],
   "html": """<p class="intro">„Was kostet das?“ ist die erste Frage fast jedes Veranstalters – und die Antwort „kommt drauf an“ hilft niemandem. Deshalb arbeiten wir mit festen Paketen und sagen offen, was drinsteckt.</p>
 <h2>Unsere drei Pakete</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th></th><th><strong>Low-Budget</strong></th><th><strong>Halbtag</strong></th><th><strong>Ganztag</strong></th></tr></thead><tbody><tr><th scope="row">Preis</th><td>890 €</td><td>1.490 €</td><td>1.990 €</td></tr><tr><th scope="row">Drehzeit</th><td>2 Stunden</td><td>4 Stunden</td><td>8 Stunden</td></tr><tr><th scope="row">Qualität</th><td>Full HD</td><td>4K</td><td>4K</td></tr><tr><th scope="row">Postproduktion</th><td>inklusive</td><td>inklusive</td><td>inklusive</td></tr><tr><th scope="row">Korrekturrunden</th><td>keine</td><td>2</td><td>3</td></tr><tr><th scope="row">Musik</th><td>lizenziert</td><td>lizenziert</td><td>lizenziert</td></tr><tr><th scope="row">Typischer Einsatz</th><td>Kurzer Clip, wenige Eindrücke</td><td>Abendevent mit Statements und Networking</td><td>Konferenz, Townhall, Teamevent</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="tbl"><thead><tr><th></th><th><strong>Kompakt</strong></th><th><strong>Halbtag</strong></th><th><strong>Ganztag</strong></th></tr></thead><tbody><tr><th scope="row">Preis</th><td>890 €</td><td>1.490 €</td><td>1.990 €</td></tr><tr><th scope="row">Drehzeit</th><td>2 Stunden</td><td>4 Stunden</td><td>8 Stunden</td></tr><tr><th scope="row">Qualität</th><td>Full HD</td><td>4K</td><td>4K</td></tr><tr><th scope="row">Postproduktion</th><td>inklusive</td><td>inklusive</td><td>inklusive</td></tr><tr><th scope="row">Korrekturrunden</th><td>keine</td><td>2</td><td>3</td></tr><tr><th scope="row">Musik</th><td>lizenziert</td><td>lizenziert</td><td>lizenziert</td></tr><tr><th scope="row">Typischer Einsatz</th><td>Kurzer Clip, wenige Eindrücke</td><td>Abendevent mit Statements und Networking</td><td>Konferenz, Townhall, Teamevent</td></tr></tbody></table></div>
 <p>Alle Preise zzgl. MwSt. 40 bearbeitete Fotos können Sie zu jedem Paket für 400 € hinzubuchen. Der erste Videoschnitt kommt innerhalb von 48 Stunden.</p>
 <h2>Was den Preis eines Eventfilms bestimmt</h2>
 <ul><li><strong>Drehzeit:</strong> Der größte Faktor. Ein Abendempfang braucht weniger Zeit als eine ganztägige Konferenz.</li><li><strong>Anzahl der Kameras:</strong> Für komplette Vortragsaufzeichnungen oder Livestreams braucht es mehr Technik und Personal als für einen Highlight-Film.</li><li><strong>Umfang der Postproduktion:</strong> Ein Highlight-Film ist schneller geschnitten als zwölf einzelne Vorträge mit Folien und Bauchbinden.</li><li><strong>Zusatzleistungen:</strong> Fotos, Interviews, Drohnenaufnahmen, Untertitel, Hochformat-Versionen für Social Media.</li></ul>
 <h2>Drei Beispielrechnungen</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Event</strong></th><th><strong>Paket</strong></th><th><strong>Preis zzgl. MwSt.</strong></th></tr></thead><tbody><tr><th scope="row">Ganztägige Konferenz mit Fotos</th><td>Ganztag + 40 Fotos</td><td>1.990 € + 400 € = 2.390 €</td></tr><tr><th scope="row">Abendempfang mit Reden und Networking</th><td>Halbtag</td><td>1.490 €</td></tr><tr><th scope="row">Kurzer Social-Media-Clip vom Firmenevent</th><td>Low-Budget</td><td>890 €</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Event</strong></th><th><strong>Paket</strong></th><th><strong>Preis zzgl. MwSt.</strong></th></tr></thead><tbody><tr><th scope="row">Ganztägige Konferenz mit Fotos</th><td>Ganztag + 40 Fotos</td><td>1.990 € + 400 € = 2.390 €</td></tr><tr><th scope="row">Abendempfang mit Reden und Networking</th><td>Halbtag</td><td>1.490 €</td></tr><tr><th scope="row">Kurzer Social-Media-Clip vom Firmenevent</th><td>Kompakt</td><td>890 €</td></tr></tbody></table></div>
 <h2>Welches Paket passt zu Ihrem Event?</h2>
-<ul><li><strong>Sie brauchen nur ein paar Eindrücke für Social Media?</strong> Low-Budget.</li><li><strong>Abendevent mit Reden, Buffet und Networking?</strong> Halbtag.</li><li><strong>Konferenz oder Tagesveranstaltung mit Programm?</strong> Ganztag – bei Bedarf mit Fotos.</li></ul>
+<ul><li><strong>Sie brauchen nur ein paar Eindrücke für Social Media?</strong> Kompakt.</li><li><strong>Abendevent mit Reden, Buffet und Networking?</strong> Halbtag.</li><li><strong>Konferenz oder Tagesveranstaltung mit Programm?</strong> Ganztag – bei Bedarf mit Fotos.</li></ul>
 <h2>Beispiele aus unserer Arbeit</h2>
 <p>So sehen die Ergebnisse aus: ein Firmen-Sommerfest (<a href="https://vimeo.com/1053796329" target="_blank" rel="noopener">Film bei Vimeo</a>), eine Fachausstellung mit Schnitt am selben Tag (<a href="https://vimeo.com/866799621" target="_blank" rel="noopener">Film bei Vimeo</a>) und eine Hoteleröffnung (<a href="https://vimeo.com/1010291924" target="_blank" rel="noopener">Film bei Vimeo</a>).</p>
 <h2>Häufige Fragen</h2>

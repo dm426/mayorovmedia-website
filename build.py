@@ -106,6 +106,17 @@ def loc_page(p, lang):
     return q
 
 
+# Agentur-Look 17.12.2026: kurze Texte für Kopfbereich, Film-Fenster, Empfehlung, Handy-Menü und Buchen-Balken
+LOOK = {
+    "de": {"hero_p": "Foto- und Videopakete zum Festpreis für Messen, Konferenzen und Firmenfeiern im Rhein-Main-Gebiet. Den ersten Schnitt bekommen Sie in 48 Stunden.",
+           "watch": "Eventfilm ansehen", "rec": "Empfohlen", "menu": "Menü", "close": "Schließen", "from": "Eventfilm ab 890 €", "all_films": "Alle Projekte"},
+    "en": {"hero_p": "Photo and video packages at fixed prices for trade fairs, conferences and corporate events in the Rhine-Main area. You get the first cut within 48 hours.",
+           "watch": "Watch an event film", "rec": "Recommended", "menu": "Menu", "close": "Close", "from": "Event film from €890", "all_films": "All projects"},
+    "es": {"hero_p": "Paquetes de foto y vídeo a precio fijo para ferias, conferencias y eventos de empresa en la región Rin-Meno. Recibe el primer montaje en 48 horas.",
+           "watch": "Ver un vídeo de evento", "rec": "Recomendado", "menu": "Menú", "close": "Cerrar", "from": "Vídeo de evento desde 890 €", "all_films": "Todos los proyectos"},
+}
+
+
 def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/img/share.jpg", og_type="website"):
     canon = SITE + path
     alt = ""
@@ -131,10 +142,11 @@ def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/i
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{SITE}{og_image}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#0f0f13">
 <link rel="icon" type="image/png" href="{root}assets/img/favicon.png">
 <link rel="apple-touch-icon" href="{root}assets/img/apple-touch-icon.png">
 <link rel="preload" href="{root}assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{root}assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}assets/css/site.css">
 {extra}</head>
 <body>
@@ -153,9 +165,10 @@ def nav(lang, root, alts=None):
     return f"""<header class="top">
   <div class="top-in">
     <a class="brand" href="{(root + PATHS[lang]['home']) or './'}" aria-label="Mayorov Media – {u['home']}"><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53"></a>
-    <nav aria-label="{T[lang]['nav_label']}">{items}</nav>
-    <a class="btn small" href="{link(lang, root, '@book')}">{u['book_btn']}</a>
+    <nav id="nav" aria-label="{T[lang]['nav_label']}">{items}</nav>
     <div class="langs" role="group" aria-label="Sprache / Language / Idioma">{sw}</div>
+    <a class="btn small" href="{link(lang, root, '@book')}">{u['book_btn']}</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-ico" aria-hidden="true"></span><span class="sr">{LOOK[lang]['menu']}</span></button>
   </div>
 </header>
 """
@@ -165,7 +178,7 @@ def footer(lang, root):
     t, u = T[lang], U[lang]
     services = "".join(f'<li><a href="{root}{lpath(lang, p["path"]).strip("/")}/">{e(loc_page(p, lang)["h1"])}</a></li>' for p in PAGES if p["kind"] == "leistung" and avail(p, lang))
     more = "".join(f'<li><a href="{link(lang, root, tg)}">{n}</a></li>' for n, tg in u["foot_links"])
-    conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
+    conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "close": LOOK[lang]["close"], "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
   <div class="foot-in">
     <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p>{u['foot_claim']}</p></div>
@@ -175,6 +188,7 @@ def footer(lang, root):
   </div>
   <p class="legal">© {datetime.date.today().year} Mayorov Media · <a href="{root}impressum/">{t['imprint']}</a> · <a href="{root}datenschutz/">{t['privacy']}</a> · <a href="#" id="open_preferences_center">{t['cookies']}</a></p>
 </footer>
+<div class="bookbar" hidden><span>{LOOK[lang]['from']}</span><a class="btn small" href="{link(lang, root, '@book')}">{u['book_btn']}</a></div>
 <script type="application/json" id="mm-cfg">{json.dumps(conf, ensure_ascii=False)}</script>
 <script src="{root}assets/js/site.js" defer></script>
 {CONSENT.replace('LANG', lang)}
@@ -308,12 +322,13 @@ def home(lang):
     pk = ""
     for p in t["packages"]:
         feats = "".join(f"<li>{e(f)}</li>" for f in p["features"])
-        pk += f"""<article class="pkg">
-  <h3>{e(p['name'])}</h3>
+        rec = p["key"] == "4h"
+        pk += f"""<article class="pkg{' rec' if rec else ''}">
+  <h3>{e(p['name'])}{f' <span class="badge">{LOOK[lang]["rec"]}</span>' if rec else ''}</h3>
   <p class="price"><span>€</span>{p['price']}</p>
   <p class="pkg-d">{e(p['desc'])}</p>
   <ul>{feats}</ul>
-  <a class="btn" href="{root}{PATHS[lang]['book']}?paket={p['key']}">{e(p['btn'])}</a>
+  <a class="btn{'' if rec else ' ghost'}" href="{root}{PATHS[lang]['book']}?paket={p['key']}">{e(p['btn'])}</a>
 </article>"""
     gi = 1 if lang == "de" else 2
     gal = "".join(f'<figure><img src="{root}assets/img/gallery/{g[0]}" alt="{e(g[gi])}" loading="lazy" width="1200" height="800"></figure>' for g in GALLERY)
@@ -326,24 +341,21 @@ def home(lang):
 </figure>"""
     hw = HOME_EXTRA[lang]
     cards = "".join(f'<a class="card" href="{root}{lpath(lang, p["path"]).strip("/")}/"><h3>{e(loc_page(p, lang)["h1"])}</h3><p>{e(loc_page(p, lang)["desc"])}</p></a>' for p in PAGES if p["kind"] == "leistung" and avail(p, lang))
-    leistungen = f"""<section class="panel" id="leistungen">
-  <h2>{hw["services_h"]}</h2>
+    leistungen = f"""<section class="band" id="leistungen"><div class="band-in">
+  <div class="band-head"><h2>{hw["services_h"]}</h2><p class="head-links"><a href="{root}{lpath(lang, "/projekte/").strip("/")}/">{hw["see_cases"]}</a><a href="{root}{lpath(lang, "/ratgeber/").strip("/")}/">{hw["see_guides"]}</a></p></div>
   <div class="cards">{cards}</div>
-  <p class="note"><a href="{root}{lpath(lang, "/projekte/").strip("/")}/">{hw["see_cases"]}</a> · <a href="{root}{lpath(lang, "/ratgeber/").strip("/")}/">{hw["see_guides"]}</a></p>
-</section>
+</div></section>
 
 """
     bts = "".join(video_tile(v, f"{film_title(lang, v)} ({FILME[v]['len']})", root, t["play"]) for v in ("562393646", "783682791", "846428069"))
-    team = f"""<section class="panel" id="team">
-  <h2>{hw["team_h"]}</h2>
-  <p>{hw["team_p"]}</p>
+    team = f"""<section class="band dark" id="team"><div class="band-in">
+  <div class="band-head"><h2>{hw["team_h"]}</h2><p class="head-p">{hw["team_p"]}</p></div>
   {bts_block(lang, root, with_video=False, n=3)}
   <div class="vgrid">{bts}</div>
-  <h3 class="sub-h">{hw["post_h"]}</h3>
-  <p>{hw["post_p"]}</p>
+  <div class="band-head minor"><h3>{hw["post_h"]}</h3><p class="head-p">{hw["post_p"]}</p></div>
   <div class="vgrid four">{"".join(video_tile(v, f"{film_title(lang, v)} ({FILME[v]['len']})", root, t["play"], sq=True) for v in HWW)}</div>
-  <p class="note"><a href="{root}{lpath(lang, "/einblicke/eventtag-hinter-den-kulissen/").strip("/")}/">{hw["team_link"]}</a></p>
-</section>
+  <p class="more-link"><a href="{root}{lpath(lang, "/einblicke/eventtag-hinter-den-kulissen/").strip("/")}/">{hw["team_link"]}</a></p>
+</div></section>
 
 """
     cta = f"""<div class="cta">
@@ -351,90 +363,95 @@ def home(lang):
   <a class="btn ghost" href="#kontakt">{t['btn_contact']}</a>
 </div>"""
     h = head(lang, t["title"], t["desc"], root, alts[lang], alts, extra) + nav(lang, root, alts)
-    h += f"""<main id="main">
+    lk = LOOK[lang]
+    first = VIDEOS[0]
+    h += f"""<main id="main" class="home">
 <section class="hero">
   <video class="hero-bg" muted loop playsinline preload="none" poster="{root}assets/img/hero-poster.jpg" aria-hidden="true" data-src="{root}assets/video/bg.mp4" data-src-s="{root}assets/video/bg-s.mp4"></video>
   <div class="hero-in">
+    <p class="rec-line">{t['kicker']}</p>
     <h1>{t['h1']}</h1>
-    <p class="kicker">{t['kicker']}</p>
-    <p class="sub">{t['sub']}</p>
-    <p class="lead">{t['lead']}</p>
-    <p class="lead"><strong>{t['lead2']}</strong></p>
+    <p class="lead">{lk['hero_p']}</p>
+    <div class="cta">
+      <a class="btn" href="{root}{PATHS[lang]['book']}">{t['btn_book']}</a>
+      <button class="btn ghost play-btn" type="button" data-vimeo="{first['id']}" data-h="{first.get('h', '')}" aria-label="{e(lk['watch'])}: {e(vt(first))}">{lk['watch']}</button>
+    </div>
+  </div>
+  <div class="stats" role="group" aria-label="{hw['stats_label']}">{"".join(f"<div><strong>{n}</strong><span>{x}</span></div>" for n, x in hw["stats"])}</div>
+</section>
+
+<section class="logo-strip"><ul class="logos" aria-label="{t['logos_label']}">{logos}</ul></section>
+
+<section class="band dark" id="filme"><div class="band-in">
+  <div class="band-head"><h2>{t['films_h']}</h2><p class="head-links"><a href="{root}{lpath(lang, "/projekte/").strip("/")}/">{lk['all_films']}</a></p></div>
+  <div class="vgrid lead-first">{vids}</div>
+  <p class="fine">{t['films_note']}</p>
+</div></section>
+
+{leistungen}<section class="band fog" id="preise"><div class="band-in">
+  <div class="band-head"><h2>{t['prices_h']}</h2><p class="head-p">{t['prices_intro']}</p></div>
+  <div class="pkgs">{pk}</div>
+  <p class="fine"><strong>{t['prices_note']}</strong></p>
+</div></section>
+
+<section class="band" id="stimmen"><div class="band-in">
+  <div class="band-head"><h2>{t['reviews_h']}</h2><p class="g"><img src="{root}assets/img/logos/google.svg" alt="Google" height="18"> <span class="stars">★★★★★</span> {t['reviews_sub']}</p></div>
+  <div class="revs" tabindex="0">{revs}</div>
+  <p class="more-link"><a href="https://share.google/VeqyclJT7M4jQGLSe" target="_blank" rel="noopener">{t['reviews_all']}</a></p>
+</div></section>
+
+{team}<section class="band" id="eindruecke"><div class="band-in">
+  <div class="band-head"><h2>{t['gallery_h']}</h2></div>
+  <div class="gal mosaic">{gal}</div>
+</div></section>
+
+<section class="band fog" id="track"><div class="band-in split">
+  <div class="split-h"><h2>{t['track_h']}</h2><p class="big">{t['track_big']}</p></div>
+  <div>
+    <p>{t['track_p']}</p>
+    <h3 class="sub-h">{u['refs_h']}</h3>
+    <ul class="points refs">{refs}</ul>
+    <div class="vgrid one">{video_tile(HR_FILM['id'], HR_FILM[lang], root, t['play'])}</div>
+  </div>
+</div></section>
+
+<section class="band" id="service"><div class="band-in split">
+  <div class="split-h"><h2>{t['service_h']}</h2><p class="big">{t['lead2']}</p></div>
+  <div>
+    <p class="intro">{t['service_intro']}</p>
+    <p>{t['lead']}</p>
+    <ul class="points">{"".join(f"<li>{x}</li>" for x in t["service_points"])}</ul>
     {cta}
   </div>
-</section>
+</div></section>
 
-<section class="stats" aria-label="{hw['stats_label']}">{"".join(f"<div><strong>{n}</strong><span>{x}</span></div>" for n, x in hw["stats"])}</section>
+<section class="band fog" id="mehrwert"><div class="band-in">
+  <div class="band-head"><h2>{t['value_h']}</h2></div>
+  <ul class="points two">{"".join(f"<li>{x}</li>" for x in t["value_points"])}</ul>
+</div></section>
 
-<section class="panel" id="track">
-  <h2>{t['track_h']}</h2>
-  <p class="big">{t['track_big']}</p>
-  <p>{t['track_p']}</p>
-  <ul class="logos" aria-label="{t['logos_label']}">{logos}</ul>
-  <h3 class="sub-h">{u['refs_h']}</h3>
-  <ul class="points refs">{refs}</ul>
-  <div class="vgrid one">{video_tile(HR_FILM['id'], HR_FILM[lang], root, t['play'])}</div>
-</section>
+<section class="band" id="faq"><div class="band-in split">
+  <div class="split-h"><h2>{u['faq_h']}</h2><p class="more-link"><a href="{root}{PATHS[lang]['faq']}">{u['faq_all']}</a></p></div>
+  <div>{faq_items(lang, root, only_top=True)}</div>
+</div></section>
 
-<section class="panel" id="service">
-  <h2>{t['service_h']}</h2>
-  <p class="kicker">{t['kicker']}</p>
-  <p>{t['service_intro']}</p>
-  <ul class="points">{"".join(f"<li>{x}</li>" for x in t["service_points"])}</ul>
-  {cta}
-</section>
+<section class="band dark" id="warum"><div class="band-in split">
+  <div class="split-h"><h2>{t['closing_1']}</h2>
+    <div class="vgrid one">{video_tile(last['id'], vt(last), root, t['play'])}</div></div>
+  <div>
+    <p class="intro">{t['closing_q']}</p>
+    <ul class="points">{''.join(f'<li>{x}</li>' for x in t['closing_points'])}</ul>
+    <p>{t['closing_2']}</p>
+    {cta}
+  </div>
+</div></section>
 
-{leistungen}<section class="panel" id="filme">
-  <h2>{t['films_h']}</h2>
-  <p class="note">{t['films_note']}</p>
-  <div class="vgrid">{vids}</div>
-</section>
-
-{team}<section class="panel" id="mehrwert">
-  <h2>{t['value_h']}</h2>
-  <ul class="points">{"".join(f"<li>{x}</li>" for x in t["value_points"])}</ul>
-</section>
-
-<section class="panel" id="eindruecke">
-  <h2>{t['gallery_h']}</h2>
-  <div class="gal">{gal}</div>
-</section>
-
-<section class="panel" id="preise">
-  <h2>{t['prices_h']}</h2>
-  <p>{t['prices_intro']}</p>
-  <div class="pkgs">{pk}</div>
-  <p class="note"><strong>{t['prices_note']}</strong></p>
-</section>
-
-<section class="wide" id="stimmen">
-  <h2>{t['reviews_h']}</h2>
-  <p class="g"><img src="{root}assets/img/logos/google.svg" alt="Google" height="18"> <span class="stars">★★★★★</span> {t['reviews_sub']}</p>
-  <div class="revs" tabindex="0">{revs}</div>
-  <p><a href="https://share.google/VeqyclJT7M4jQGLSe" target="_blank" rel="noopener">{t['reviews_all']}</a></p>
-</section>
-
-<section class="panel" id="faq">
-  <h2>{u['faq_h']}</h2>
-  {faq_items(lang, root, only_top=True)}
-  <p class="note"><a href="{root}{PATHS[lang]['faq']}">{u['faq_all']}</a></p>
-</section>
-
-<section class="panel" id="warum">
-  <p class="big">{t['closing_1']}</p>
-  <p>{t['closing_q']}</p>
-  <ul class="points">{''.join(f'<li>{x}</li>' for x in t['closing_points'])}</ul>
-  <p>{t['closing_2']}</p>
-  <div class="vgrid one">{video_tile(last['id'], vt(last), root, t['play'])}</div>
-  {cta}
-</section>
-
-<section class="panel" id="kontakt">
-  <h2>{t['contact_h']}</h2>
-  <p class="contact-line">{mail_link()} · <a href="tel:{PHONE}">{PHONE_H}</a></p>
-  <p class="note">{u['contact_intro']}</p>
-  {contact_form(lang, root)}
-</section>
+<section class="band" id="kontakt"><div class="band-in split">
+  <div class="split-h"><h2>{t['contact_h']}</h2>
+    <p class="contact-line"><a href="tel:{PHONE}">{PHONE_H}</a><br>{mail_link()}</p>
+    <p class="fine">{u['contact_intro']}</p></div>
+  <div>{contact_form(lang, root)}</div>
+</div></section>
 </main>
 """
     return h + footer(lang, root)

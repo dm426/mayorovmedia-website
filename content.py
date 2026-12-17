@@ -71,7 +71,7 @@ T = {
   "prices_h": "Unsere Preise",
   "prices_intro": "Feste Pakete für Event-Videografie. Entscheidend ist nur die Dauer Ihres Events.",
   "packages": [
-   {"name": "Paket Low-Budget", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "2 Std. buchen",
+   {"name": "Paket Kompakt", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "2 Std. buchen",
     "desc": "Kurzer Event-Clip, wenn Sie nur ein paar allgemeine Eindrücke sammeln wollen und das Event-Programm sich wiederholt.",
     "features": ["2 Std. Dreh", "Full-HD-Qualität", "Postproduktion", "Keine Korrekturen", "Lizenzierte Musik"]},
    {"name": "Paket Halbtag", "price": "1.490", "price_raw": "1490", "cal": "eventbegleitung-4h", "btn": "4 Std. buchen",
@@ -126,7 +126,7 @@ T = {
   "prices_h": "Our prices",
   "prices_intro": "Fixed packages for event videography. All that matters is how long your event runs.",
   "packages": [
-   {"name": "Low-budget package", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "Book 2 hours",
+   {"name": "Compact package", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "Book 2 hours",
     "desc": "A short event clip – for when you just want a few general impressions and the programme repeats.",
     "features": ["2 hours of filming", "Full HD quality", "Post-production", "No revision rounds", "Licensed music"]},
    {"name": "Half-day package", "price": "1,490", "price_raw": "1490", "cal": "eventbegleitung-4h", "btn": "Book 4 hours",
