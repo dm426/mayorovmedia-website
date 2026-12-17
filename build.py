@@ -318,6 +318,22 @@ ES_TITLES = {"1053796329": "Vídeo de evento: fiesta de verano de Gauditours", "
              "885716472": "CVENT en Spark – evento para clientes"}
 
 
+# Agentur-Look Stufe 3 (17.12.2026): Bilder von Daniel (Kameramann im Gegenlicht, Interview-Dreh im Lager, Team)
+HERO_ALT = {"de": "Kameramann von Mayorov Media filmt bei einem Event im Bühnenlicht", "en": "Mayorov Media camera operator filming at an event in stage light", "es": "Operador de cámara de Mayorov Media rodando en un evento con luz de escenario"}
+TEAM_PICS = [  # (Datei, Breite, Höhe, Bildtext de, en, es)
+    ("interview-set-lager-kontrollmonitor.jpg", 1800, 1350, "Interview-Dreh im Lager: Kontrollmonitor, Licht und Team am Set.", "Interview shoot in a warehouse: control monitor, lighting and crew on set.", "Rodaje de entrevista en un almacén: monitor de control, luz y equipo en el set."),
+    ("team-mayorov-media.jpg", 1600, 1066, "Ein Teil des Teams von Mayorov Media.", "Part of the Mayorov Media team.", "Parte del equipo de Mayorov Media."),
+    ("team-delorean-museum-fuer-kommunikation.jpg", 1800, 1200, "Beim Dreh zur Ausstellung „Back to Future“ im Museum für Kommunikation Frankfurt.", "On the shoot for the exhibition “Back to Future” at the Museum für Kommunikation Frankfurt.", "En el rodaje de la exposición «Back to Future» en el Museum für Kommunikation de Fráncfort."),
+]
+LEAD_IMG = {  # Kopfbild je Leistungsseite: (Ordner, Datei)
+    "/eventfilm-frankfurt/": ("content", "kameramann-eventfilm-gegenlicht.jpg"),
+    "/konferenz-video-frankfurt/": ("content", "konferenz-hauptkamera-kontrollmonitor.jpg"),
+    "/eventfotograf-frankfurt/": ("gallery", "investmentkonferenz-steigenberger.jpg"),
+    "/imagefilm-frankfurt/": ("content", "interview-set-lager-kontrollmonitor.jpg"),
+    "/videograf-frankfurt/": ("content", "bts-kameramann-dreh-kongress-frankfurt.jpg"),
+    "/eventfilm-rhein-main/": ("content", "bts-kameramann-gimbal-messehalle-frankfurt.jpg"),
+}
+
 REV_PICK = (9, 17, 7)  # drei aussagekräftige Bewertungen für die Startseite (Rest über den Google-Link)
 
 # ---------- Startseite ----------
@@ -363,12 +379,14 @@ def home(lang):
 """
     bts = "".join(video_tile(v, f"{film_title(lang, v)} ({FILME[v]['len']})", root, t["play"]) for v in ("562393646", "783682791", "846428069"))
     team = f"""<section class="band dark" id="team"><div class="band-in">
-  <div class="band-head"><h2>{hw["team_h"]}</h2><p class="head-p">{hw["team_p"]}</p></div>
-  {bts_block(lang, root, with_video=False, n=3)}
+  <div class="team-top">
+    <div class="finder" aria-hidden="true"><video class="hero-bg" muted loop playsinline preload="none" poster="{root}assets/img/hero-poster.jpg" data-src="{root}assets/video/bg.mp4" data-src-s="{root}assets/video/bg-s.mp4" width="1280" height="720"></video><span class="rec-dot"></span></div>
+    <div><h2>{hw["team_h"]}</h2><p class="intro">{hw["team_p"]}</p><p class="more-link"><a href="{root}{lpath(lang, "/einblicke/eventtag-hinter-den-kulissen/").strip("/")}/">{hw["team_link"]}</a></p></div>
+  </div>
+  <div class="team-pics">{"".join(f'<figure><img src="{root}assets/img/content/{f}" alt="{e((de_, en_, es_)[LANGS.index(lang)])}" loading="lazy" width="{w}" height="{h}"><figcaption>{e((de_, en_, es_)[LANGS.index(lang)])}</figcaption></figure>' for f, w, h, de_, en_, es_ in TEAM_PICS)}</div>
   <div class="vgrid">{bts}</div>
   <div class="band-head minor"><h3>{hw["post_h"]}</h3><p class="head-p">{hw["post_p"]}</p></div>
   <div class="vgrid four">{"".join(video_tile(v, f"{film_title(lang, v)} ({FILME[v]['len']})", root, t["play"], sq=True) for v in HWW)}</div>
-  <p class="more-link"><a href="{root}{lpath(lang, "/einblicke/eventtag-hinter-den-kulissen/").strip("/")}/">{hw["team_link"]}</a></p>
 </div></section>
 
 """
@@ -390,10 +408,7 @@ def home(lang):
       <button class="btn ghost play-btn" type="button" data-vimeo="{first['id']}" data-h="{first.get('h', '')}" aria-label="{e(lk['watch'])}: {e(vt(first))}">{lk['watch']}</button>
     </div>
   </div>
-  <div class="finder" aria-hidden="true">
-    <video class="hero-bg" muted loop playsinline preload="none" poster="{root}assets/img/hero-poster.jpg" data-src="{root}assets/video/bg.mp4" data-src-s="{root}assets/video/bg-s.mp4" width="1280" height="720"></video>
-    <span class="rec-dot"></span>
-  </div>
+  <picture class="hero-pic"><source media="(max-width:700px)" srcset="{root}assets/img/content/kameramann-eventfilm-gegenlicht-s.jpg"><img src="{root}assets/img/content/kameramann-eventfilm-gegenlicht.jpg" alt="{e(HERO_ALT[lang])}" width="2400" height="1600" fetchpriority="high"></picture>
   <div class="stats" role="group" aria-label="{hw['stats_label']}">{"".join(f"<div><strong>{n}</strong><span>{x}</span></div>" for n, x in hw["stats"])}</div>
 </section>
 
@@ -539,7 +554,7 @@ def faq_page(lang):
 # ---------- Leistungsseiten, Fallbeispiele, Ratgeber (pages.py) ----------
 UI_DE = {
     "home": "Startseite", "projects": "Projekte", "guides": "Ratgeber", "more": "Weiterlesen", "faq": "Häufige Fragen",
-    "vimeo_note": "Ein Klick auf ein Video lädt es von Vimeo.", "play": "Video abspielen", "book_btn": "Paket online buchen",
+    "vimeo_note": "Ein Klick auf ein Video lädt es von Vimeo.", "play": "Video abspielen", "book_btn": "Paket buchen",
     "rating": "", "case": "Fallbeispiel", "guide": "Ratgeber",
     "projects_title": "Projekte: Eventfilm & Imagefilm Frankfurt | Mayorov Media",
     "projects_intro": "Fallbeispiele aus unserer Arbeit in Frankfurt und Rhein-Main: Konferenzaufzeichnung, Recruitingfilm, Interviewfilm und Eventfilm am selben Tag.",
@@ -716,7 +731,11 @@ def content_page(p0, lang="de"):
     cta_box = (f'<div class="cta-box"><p class="big">{c[0]}</p><p>{c[1]}</p><div class="cta"><a class="btn" href="{link(lang, root, c[3])}">{c[2]}</a>{second}'
                f'<a class="btn ghost" href="tel:{PHONE}">{PHONE_H}</a></div><p class="note">{mail_link()} · <a href="{root}{PATHS[lang]["faq"]}">{ui(lang, "faq")}</a></p></div>')
     author = ui(lang, "author") if p["kind"] in ("projekt", "ratgeber") else ""
-    html_ = f'{crumb}\n<p class="kick">{e(p["kicker"])}</p>\n<h1>{e(p["h1"])}</h1>\n{body}{tags}{more}\n{cta_box}\n{author}'
+    lead_fig = ""
+    if de_path in LEAD_IMG:
+        d, fn = LEAD_IMG[de_path]
+        lead_fig = f'\n<figure class="lead-fig"><img src="{root}assets/img/{d}/{fn}" alt="{e(p["h1"])}" width="2400" height="1600" fetchpriority="high"></figure>'
+    html_ = f'{crumb}\n<p class="kick">{e(p["kicker"])}</p>\n<h1>{e(p["h1"])}</h1>{lead_fig}\n{body}{tags}{more}\n{cta_box}\n{author}'
     url = SITE + p["path"]
     alts = {l: lpath(l, de_path) for l in LANGS}
     if p0.get("de_only"):

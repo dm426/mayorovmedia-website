@@ -108,3 +108,13 @@ Nach Stufe 1 hat der Webdesign-Agent neu bewertet (Schnitt 4,9 → 6,9; Urteil: 
 - **Buchung:** am Handy bleibt die Summe als Leiste unten sichtbar („Zur Anfrage" springt zum Absende-Knopf); der Knopf „Buchen" in der Kopfzeile ist auf der Buchungsseite ausgeblendet.
 - **Cookie-Hinweis:** am Rechner schmale Leiste am unteren Rand.
 - **Weiter offen:** Teamfoto (Daniel sucht eines), Standbilder aus den fertigen Filmen als Projekt-Titelbilder, kurze stumme Vorschau-Clips für die Filmkacheln, Leistungsseiten mit Bild im Kopf, Diagramme im Markenstil, einheitliche Knopftexte.
+
+## Stand 17.12.2026 (nachts): Agentur-Look, Stufe 3 – Bilder von Daniel
+Daniel hat sechs Bilder geschickt (Chat, 17.12.2026). Eingebaut sind fünf, alle unter `static/img/content/`:
+- `kameramann-eventfilm-gegenlicht.jpg` (+ `-s` fürs Handy): **Kopfbild der Startseite** – scharfes Foto links, Titel rechts (`.hero-pic`), leichtes Heranfahren beim Laden. Löst das Problem des unscharfen Kopfvideos endgültig. Auch Kopfbild der Leistungsseite Eventfilm.
+- `interview-set-lager-kontrollmonitor.jpg`, `team-mayorov-media.jpg`, `team-delorean-museum-fuer-kommunikation.jpg`: drei Bilder im Band „So arbeiten wir" (`TEAM_PICS` in `build.py`, Bildtexte in drei Sprachen).
+- `interview-dreh-lager-team.jpg`: Titelbild des Projekts „Recruitingfilm Geiger" in der Projekte-Übersicht.
+- **Nicht eingebaut:** das Dachterrassen-Foto mit den „USA"-Buchstaben – es trägt den Vermerk „© Jens Braune del Angel"; erst nach Daniels Bestätigung verwenden, dass das Foto mit diesem Vermerk auf die Seite darf.
+- **Kopfvideo** (`bg.mp4`) läuft jetzt im Sucherfenster im Band „So arbeiten wir" und lädt erst, wenn es in Sicht kommt (spart beim Seitenaufruf rund 3 MB).
+- **Leistungsseiten** haben ein Kopfbild direkt unter dem Titel (`LEAD_IMG` in `build.py`; neue Leistungsseite = dort ein Bild eintragen).
+- **Knopftexte vereinheitlicht:** überall „Paket buchen" (EN „Book a package", ES „Reservar un paquete"); in der Kopfzeile kurz „Buchen"; an den Paketen bleibt „2/4/8 Std. buchen", im Formular „Buchung anfragen".

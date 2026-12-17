@@ -27,7 +27,7 @@ SLUGS = {
 
 UI = {
     "home": "Inicio", "projects": "Proyectos", "guides": "Guías", "more": "Seguir leyendo", "faq": "Preguntas frecuentes",
-    "vimeo_note": "Al hacer clic, el vídeo se carga desde Vimeo.", "play": "Reproducir vídeo", "book_btn": "Reservar un paquete en línea",
+    "vimeo_note": "Al hacer clic, el vídeo se carga desde Vimeo.", "play": "Reproducir vídeo", "book_btn": "Reservar un paquete",
     "rating": "<strong>Google: 5,0 de 5 estrellas en 12 reseñas</strong> (a 07.12.2026) · Facebook: 5,0 en 7 reseñas",
     "case": "Caso práctico", "guide": "Guía",
     "projects_title": "Proyectos de vídeo en Fráncfort | Mayorov Media",

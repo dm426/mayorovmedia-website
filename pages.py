@@ -371,7 +371,7 @@ PAGES = [
   'title': 'Recruitingvideo mit eigenen Mitarbeitern | Mayorov Media',
   'desc': 'Projektbericht: Recruitingfilm für Geiger mit echten Mitarbeitenden – im Lager, in der Werkstatt und im Büro, quer und hochkant.',
   'teaser': 'Ein guter Imagefilm zeigt nicht Stockfotos in Firmenfarben, sondern die Menschen, die dort wirklich arbeiten. Dafür muss sich das Team vor der Kamera wohlfühlen – und das Set trotzdem professionell aussehen.',
-  'image': 'imagefilm-dreh-buero.jpg',
+  'image': 'interview-dreh-lager-team.jpg',
   'cta': 'firma',
   'videos': ['954359975', '954360110', '1019813680'],
   'links': [['/imagefilm-frankfurt/', 'Imagefilm & Recruitingvideo'], ['/ratgeber/interview-video-unternehmen/', 'Ratgeber: Interview-Video fürs Unternehmen']],
