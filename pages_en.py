@@ -31,7 +31,7 @@ SLUGS = {
 
 UI = {
     "home": "Home", "projects": "Projects", "guides": "Guides", "more": "Read more", "faq": "FAQ",
-    "vimeo_note": "Clicking a video loads it from Vimeo.", "play": "Play video", "book_btn": "Book a package online",
+    "vimeo_note": "Clicking a video loads it from Vimeo.", "play": "Play video", "book_btn": "Book a package",
     "rating": "<strong>Google: 5.0 out of 5 stars from 12 reviews</strong> (as of 7 December 2026) · Facebook: 5.0 from 7 reviews",
     "case": "Case study", "guide": "Guide",
     "projects_title": "Projects: Event & Corporate Video Frankfurt | Mayorov Media",

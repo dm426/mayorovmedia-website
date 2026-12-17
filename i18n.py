@@ -25,7 +25,7 @@ ES = {
   "desc": "Vídeo y foto de eventos en Frankfurt (Fráncfort): paquetes con precio fijo desde 890 €, fotos al día siguiente y primer montaje en 48 horas.",
   "nav_label": "Navegación principal", "nav_service": "Servicio", "nav_films": "Vídeos", "nav_prices": "Precios", "nav_reviews": "Opiniones", "nav_contact": "Contacto",
   "imprint": "Aviso legal (DE)", "privacy": "Privacidad (DE)", "cookies": "Ajustes de cookies",
-  "btn_contact": "Contacto", "btn_book": "Reservar", "play": "Reproducir vídeo", "stars": "5 de 5 estrellas",
+  "btn_contact": "Contacto", "btn_book": "Reservar un paquete", "play": "Reproducir vídeo", "stars": "5 de 5 estrellas",
   "h1": "Vídeos de eventos en Frankfurt, sin complicaciones.",
   "kicker": "¡Su vídeo del evento en 48 horas!",
   "sub": "Vídeo y fotografía de eventos en Frankfurt · Ferias – Congresos – Eventos de empresa",

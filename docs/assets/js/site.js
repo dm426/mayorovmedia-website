@@ -8,14 +8,20 @@
 
   // ---- Hintergrundvideo: erst nach dem Seitenaufbau laden; am Handy die kleine Fassung, im Datensparmodus gar nicht
   var bg = document.querySelector('.hero-bg');
-  if (bg && bg.dataset.src) {
-    window.addEventListener('load', function () {
-      var c = navigator.connection || {};
-      if (c.saveData || /(^|-)2g$/.test(c.effectiveType || '')) return;
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      bg.src = (c.effectiveType === '3g') ? bg.dataset.srcS : bg.dataset.src;
-      var p = bg.play(); if (p && p.catch) p.catch(function () {});
-    });
+  if (bg && bg.dataset.src && 'IntersectionObserver' in window) {
+    var c = navigator.connection || {};
+    var still = c.saveData || /(^|-)2g$/.test(c.effectiveType || '') || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (!still) {
+      // erst laden, wenn das Sucherfenster in Sicht kommt; außerhalb pausieren
+      new IntersectionObserver(function (es) {
+        es.forEach(function (en) {
+          if (en.isIntersecting) {
+            if (!bg.src) bg.src = (c.effectiveType === '3g') ? bg.dataset.srcS : bg.dataset.src;
+            var p = bg.play(); if (p && p.catch) p.catch(function () {});
+          } else if (bg.src) { bg.pause(); }
+        });
+      }, { rootMargin: '200px 0px' }).observe(bg);
+    }
   }
 
   // ---- Videos: erst beim Klick von Vimeo laden (Datenschutz + Ladezeit) – groß in einem Fenster über der Seite
