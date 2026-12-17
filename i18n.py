@@ -39,7 +39,7 @@ ES = {
   "service_intro": "¿Organiza una feria? ¿Celebra un congreso o un evento de equipo? ¿Hay algo que celebrar?",
   "service_points": [
    "Los eventos se suceden a toda velocidad y nadie mira imágenes de hace dos semanas. Por eso recibe los resultados rápido: las fotos, como muy tarde, al día siguiente, y un primer montaje del vídeo en un máximo de 48 horas.",
-   "Trabajamos en equipo pequeño, a menudo una sola persona. El equipo técnico es compacto: no bloqueamos pasillos, pasamos desapercibidos y llegamos rápido a cada momento importante.",
+   "El tamaño del equipo depende de su proyecto. El equipo técnico es compacto: no bloqueamos pasillos, pasamos desapercibidos y llegamos rápido a cada momento importante.",
    "Conocemos casi todos los espacios para eventos de la región y ya hemos producido en ellos. Para usted significa que no tiene que enviarnos fotos del lugar ni organizar una visita previa.",
    "Nuestros precios son muy sencillos: solo nos interesa la duración del evento. Con eso sabemos cuánto vamos a grabar y editar.",
    "Con los derechos de uso tampoco hay nada que discutir: utilice el material como quiera. ¡No hay de qué!"],

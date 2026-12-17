@@ -13,7 +13,7 @@
       var c = navigator.connection || {};
       if (c.saveData || /(^|-)2g$/.test(c.effectiveType || '')) return;
       if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      bg.src = window.innerWidth < 760 ? bg.dataset.srcS : bg.dataset.src;
+      bg.src = (c.effectiveType === '3g') ? bg.dataset.srcS : bg.dataset.src;
       var p = bg.play(); if (p && p.catch) p.catch(function () {});
     });
   }
@@ -96,7 +96,7 @@
     bar.hidden = false;
     var hideNear = [document.querySelector('#kontakt'), document.querySelector('.foot')].filter(Boolean);
     var upd = function () {
-      var on = window.scrollY > window.innerHeight * 0.7;
+      var on = window.scrollY > window.innerHeight * 0.95;
       hideNear.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < window.innerHeight && r.bottom > 0) on = false; });
       bar.classList.toggle('on', on);
     };
@@ -129,6 +129,22 @@
       book.querySelector('[data-sum="total"]').textContent = p ? cur(total) : '–';
       book.querySelector('input[name="Summe netto"]').value = p ? fmt(total) + ' EUR' : '';
     };
+    var sbar = document.querySelector('.bookbar');
+    if (sbar) {
+      sbar.hidden = false;
+      var sTxt = sbar.querySelector('span'), sBtn = sbar.querySelector('a'), submit = book.querySelector('button[type="submit"]');
+      sBtn.textContent = cfg.to_submit || sBtn.textContent;
+      sBtn.setAttribute('href', '#');
+      sBtn.addEventListener('click', function (ev) { ev.preventDefault(); submit.scrollIntoView({ block: 'center', behavior: 'smooth' }); });
+      var sync = function () {
+        sTxt.textContent = book.querySelector('[data-sum="total"]').textContent;
+        var r = submit.getBoundingClientRect();
+        sbar.classList.toggle('on', !(r.top < window.innerHeight && r.bottom > 0));
+      };
+      book.addEventListener('change', function () { setTimeout(sync, 0); });
+      window.addEventListener('scroll', sync, { passive: true });
+      setTimeout(sync, 0);
+    }
     book.addEventListener('change', sum);
     sum();
   }

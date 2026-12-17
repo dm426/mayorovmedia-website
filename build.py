@@ -109,11 +109,23 @@ def loc_page(p, lang):
 # Agentur-Look 17.12.2026: kurze Texte für Kopfbereich, Film-Fenster, Empfehlung, Handy-Menü und Buchen-Balken
 LOOK = {
     "de": {"hero_p": "Foto- und Videopakete zum Festpreis für Messen, Konferenzen und Firmenfeiern im Rhein-Main-Gebiet. Den ersten Schnitt bekommen Sie in 48 Stunden.",
-           "watch": "Eventfilm ansehen", "rec": "Empfohlen", "menu": "Menü", "close": "Schließen", "from": "Eventfilm ab 890 €", "all_films": "Alle Projekte"},
+           "watch": "Eventfilm ansehen", "rec": "Empfohlen", "menu": "Menü", "close": "Schließen", "from": "Eventfilm ab 890 €", "all_films": "Alle Projekte",
+           "more_service": "Mehr über unsere Arbeitsweise", "to_submit": "Zur Anfrage",
+           "why": [("Geliefert in 48 Stunden", "Fotos bekommen Sie spätestens am Folgetag, den ersten Videoschnitt maximal 48 Stunden später."),
+                   ("Festpreis nach Eventdauer", "Uns interessiert nur, wie lange Ihr Event dauert. Die Nutzungsrechte sind inklusive: Nutzen Sie das Material, wie Sie wollen."),
+                   ("Wir kennen Ihre Location", "In fast jeder Eventlocation der Region haben wir bereits produziert. Sie müssen keine Fotos schicken und keine Besichtigung organisieren.")]},
     "en": {"hero_p": "Photo and video packages at fixed prices for trade fairs, conferences and corporate events in the Rhine-Main area. You get the first cut within 48 hours.",
-           "watch": "Watch an event film", "rec": "Recommended", "menu": "Menu", "close": "Close", "from": "Event film from €890", "all_films": "All projects"},
+           "watch": "Watch an event film", "rec": "Recommended", "menu": "Menu", "close": "Close", "from": "Event film from €890", "all_films": "All projects",
+           "more_service": "More about how we work", "to_submit": "Go to request",
+           "why": [("Delivered within 48 hours", "You get photos by the next day at the latest and the first video cut no more than 48 hours later."),
+                   ("Fixed price by event length", "All we need to know is how long your event runs. Usage rights are included: use the material however you like."),
+                   ("We know your venue", "We have already produced at almost every event venue in the region. No need to send photos or arrange a site visit.")]},
     "es": {"hero_p": "Paquetes de foto y vídeo a precio fijo para ferias, conferencias y eventos de empresa en la región Rin-Meno. Recibe el primer montaje en 48 horas.",
-           "watch": "Ver un vídeo de evento", "rec": "Recomendado", "menu": "Menú", "close": "Cerrar", "from": "Vídeo de evento desde 890 €", "all_films": "Todos los proyectos"},
+           "watch": "Ver un vídeo de evento", "rec": "Recomendado", "menu": "Menú", "close": "Cerrar", "from": "Vídeo de evento desde 890 €", "all_films": "Todos los proyectos",
+           "more_service": "Más sobre cómo trabajamos", "to_submit": "Ir a la solicitud",
+           "why": [("Entrega en 48 horas", "Recibe las fotos como muy tarde al día siguiente y el primer montaje del vídeo en un máximo de 48 horas."),
+                   ("Precio fijo según la duración", "Solo necesitamos saber cuánto dura su evento. Los derechos de uso están incluidos: utilice el material como quiera."),
+                   ("Conocemos su sede", "Ya hemos producido en casi todos los espacios para eventos de la región. No hace falta enviar fotos ni organizar una visita previa.")]},
 }
 
 
@@ -178,7 +190,7 @@ def footer(lang, root):
     t, u = T[lang], U[lang]
     services = "".join(f'<li><a href="{root}{lpath(lang, p["path"]).strip("/")}/">{e(loc_page(p, lang)["h1"])}</a></li>' for p in PAGES if p["kind"] == "leistung" and avail(p, lang))
     more = "".join(f'<li><a href="{link(lang, root, tg)}">{n}</a></li>' for n, tg in u["foot_links"])
-    conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "close": LOOK[lang]["close"], "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
+    conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "close": LOOK[lang]["close"], "to_submit": LOOK[lang]["to_submit"], "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
   <div class="foot-in">
     <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p>{u['foot_claim']}</p></div>
@@ -306,6 +318,8 @@ ES_TITLES = {"1053796329": "Vídeo de evento: fiesta de verano de Gauditours", "
              "885716472": "CVENT en Spark – evento para clientes"}
 
 
+REV_PICK = (9, 17, 7)  # drei aussagekräftige Bewertungen für die Startseite (Rest über den Google-Link)
+
 # ---------- Startseite ----------
 def home(lang):
     t, u = T[lang], U[lang]
@@ -333,7 +347,7 @@ def home(lang):
     gi = 1 if lang == "de" else 2
     gal = "".join(f'<figure><img src="{root}assets/img/gallery/{g[0]}" alt="{e(g[gi])}" loading="lazy" width="1200" height="800"></figure>' for g in GALLERY)
     revs = ""
-    for r in REVIEWS:
+    for r in [REVIEWS[i] for i in REV_PICK]:
         revs += f"""<figure class="rev">
   <figcaption><span class="av" style="background:{r['col']}">{e(r['ini'])}</span>{e(r['name'])}</figcaption>
   <div class="stars" aria-label="{t['stars']}">★★★★★</div>
@@ -367,7 +381,6 @@ def home(lang):
     first = VIDEOS[0]
     h += f"""<main id="main" class="home">
 <section class="hero">
-  <video class="hero-bg" muted loop playsinline preload="none" poster="{root}assets/img/hero-poster.jpg" aria-hidden="true" data-src="{root}assets/video/bg.mp4" data-src-s="{root}assets/video/bg-s.mp4"></video>
   <div class="hero-in">
     <p class="rec-line">{t['kicker']}</p>
     <h1>{t['h1']}</h1>
@@ -376,6 +389,10 @@ def home(lang):
       <a class="btn" href="{root}{PATHS[lang]['book']}">{t['btn_book']}</a>
       <button class="btn ghost play-btn" type="button" data-vimeo="{first['id']}" data-h="{first.get('h', '')}" aria-label="{e(lk['watch'])}: {e(vt(first))}">{lk['watch']}</button>
     </div>
+  </div>
+  <div class="finder" aria-hidden="true">
+    <video class="hero-bg" muted loop playsinline preload="none" poster="{root}assets/img/hero-poster.jpg" data-src="{root}assets/video/bg.mp4" data-src-s="{root}assets/video/bg-s.mp4" width="1280" height="720"></video>
+    <span class="rec-dot"></span>
   </div>
   <div class="stats" role="group" aria-label="{hw['stats_label']}">{"".join(f"<div><strong>{n}</strong><span>{x}</span></div>" for n, x in hw["stats"])}</div>
 </section>
@@ -405,45 +422,25 @@ def home(lang):
   <div class="gal mosaic">{gal}</div>
 </div></section>
 
+<section class="band" id="service"><div class="band-in">
+  <div class="band-head"><h2>{t['lead2']}</h2><p class="head-links"><a href="{root}{lpath(lang, "/eventfilm-frankfurt/").strip("/")}/#arbeitsweise">{lk['more_service']}</a></p></div>
+  <ol class="why">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in lk["why"])}</ol>
+  {cta}
+</div></section>
+
 <section class="band fog" id="track"><div class="band-in split">
-  <div class="split-h"><h2>{t['track_h']}</h2><p class="big">{t['track_big']}</p></div>
+  <div class="split-h"><h2>{t['track_h']}</h2><p class="big">{t['track_big']}</p>
+    <div class="vgrid one">{video_tile(HR_FILM['id'], HR_FILM[lang], root, t['play'])}</div></div>
   <div>
-    <p>{t['track_p']}</p>
+    <p class="intro">{t['track_p']}</p>
     <h3 class="sub-h">{u['refs_h']}</h3>
     <ul class="points refs">{refs}</ul>
-    <div class="vgrid one">{video_tile(HR_FILM['id'], HR_FILM[lang], root, t['play'])}</div>
   </div>
-</div></section>
-
-<section class="band" id="service"><div class="band-in split">
-  <div class="split-h"><h2>{t['service_h']}</h2><p class="big">{t['lead2']}</p></div>
-  <div>
-    <p class="intro">{t['service_intro']}</p>
-    <p>{t['lead']}</p>
-    <ul class="points">{"".join(f"<li>{x}</li>" for x in t["service_points"])}</ul>
-    {cta}
-  </div>
-</div></section>
-
-<section class="band fog" id="mehrwert"><div class="band-in">
-  <div class="band-head"><h2>{t['value_h']}</h2></div>
-  <ul class="points two">{"".join(f"<li>{x}</li>" for x in t["value_points"])}</ul>
 </div></section>
 
 <section class="band" id="faq"><div class="band-in split">
   <div class="split-h"><h2>{u['faq_h']}</h2><p class="more-link"><a href="{root}{PATHS[lang]['faq']}">{u['faq_all']}</a></p></div>
   <div>{faq_items(lang, root, only_top=True)}</div>
-</div></section>
-
-<section class="band dark" id="warum"><div class="band-in split">
-  <div class="split-h"><h2>{t['closing_1']}</h2>
-    <div class="vgrid one">{video_tile(last['id'], vt(last), root, t['play'])}</div></div>
-  <div>
-    <p class="intro">{t['closing_q']}</p>
-    <ul class="points">{''.join(f'<li>{x}</li>' for x in t['closing_points'])}</ul>
-    <p>{t['closing_2']}</p>
-    {cta}
-  </div>
 </div></section>
 
 <section class="band" id="kontakt"><div class="band-in split">
@@ -677,7 +674,10 @@ def content_page(p0, lang="de"):
     body = re.sub(r"\{\{VID:(\d+)\}\}", lambda m: film_tile(m.group(1), root, lang), body)
     h2s = re.findall(r"<h2>(.*?)</h2>", body)
     if p["videos"]:
-        body = body.replace('<div class="vgrid">', f'<p class="note left">{ui(lang, "vimeo_note")}</p><div class="vgrid">', 1)
+        i = body.find('<div class="vgrid">')
+        j = body.find("</div>", i) + 6 if i >= 0 else -1
+        if j > 5:
+            body = body[:j] + f'<p class="fine">{ui(lang, "vimeo_note")}</p>' + body[j:]
     if de_path == "/eventfotograf-frankfurt/":
         gi = 1 if lang == "de" else 2
         gal = "".join(f'<figure><img src="{root}assets/img/gallery/{g[0]}" alt="{e(g[gi])}" loading="lazy" width="1200" height="800"></figure>' for g in GALLERY)
@@ -686,6 +686,12 @@ def content_page(p0, lang="de"):
         body = body.replace(f"<h2>{h2s[0]}</h2>", f'<h2>{BTS_H[lang][0]}</h2>\n{bts_block(lang, root)}\n<h2>{h2s[0]}</h2>', 1)
     if de_path == "/konferenz-video-frankfurt/":
         body = body.replace(f"<h2>{h2s[1]}</h2>", f'{bts_block(lang, root, with_video=False, n=3)}\n<h2>{h2s[1]}</h2>', 1)
+    if de_path == "/eventfilm-frankfurt/":
+        tt = T[lang]
+        body += (f'\n<h2 id="arbeitsweise">{tt["service_h"]}</h2>\n<p>{tt["lead"]}</p>\n<ul>{"".join(f"<li>{x}</li>" for x in tt["service_points"])}</ul>'
+                 f'\n<h2>{tt["value_h"]}</h2>\n<ul>{"".join(f"<li>{x}</li>" for x in tt["value_points"])}</ul>')
+    # Abläufe „1. … 2. …" als nummerierte Schritte statt Punkt plus Ziffer
+    body = re.sub(r"<ul>(<li><strong>1\. .*?)</ul>", lambda m: '<ol class="steps">' + re.sub(r":</strong>", "</strong>", re.sub(r"<li><strong>\d+\. ", "<li><strong>", m.group(1))) + "</ol>", body, flags=re.S)
     if p["kind"] == "leistung" and p["cta"] == "event":
         h3 = re.search(r"<h3>(.*?)</h3>", body).group(0)
         body = body.replace(h3, f'<p><a class="btn" href="{root}{PATHS[lang]["book"]}">{ui(lang, "book_btn")}</a></p>\n{h3}', 1)
@@ -738,7 +744,7 @@ def content_page(p0, lang="de"):
         graph.append({"@type": "VideoObject", "name": film_title(lang, vid), "description": f"{film_title(lang, vid)} – {by}",
                       "thumbnailUrl": f"{SITE}/assets/img/video/{vid}.jpg", "uploadDate": f["date"], "duration": f["dur"],
                       "embedUrl": f"https://player.vimeo.com/video/{vid}"})
-    return page(lang, p["title"], p["desc"], p["path"], html_, root, alts=alts, extra=ld(*graph), og_image=og, og_type="website" if p["kind"] == "leistung" else "article")
+    return page(lang, p["title"], p["desc"], p["path"], html_, root, alts=alts, extra=ld(*graph), og_image=og, og_type="website" if p["kind"] == "leistung" else "article", cls="panel prose k-" + p["kind"])
 
 
 BY_PATH = {p["path"]: p for p in PAGES}
