@@ -397,7 +397,7 @@ PAGES["/projekte/eventfilm-same-day-edit-frankfurt/"] = {
 }
 
 PAGES["/ratgeber/interview-video-unternehmen/"] = {
-    "kicker": "Guía", "h1": "Vídeo de entrevistas para empresas: cómo es el rodaje y cómo preparar a su gente",
+    "kicker": "Entrevista y preparación", "h1": "Vídeo de entrevistas para empresas: cómo es el rodaje y cómo preparar a su gente",
     "title": "Vídeo de entrevistas para empresas: proceso | Mayorov Media",
     "desc": "Cómo es un rodaje de entrevistas, cuánto dura y cómo se preparan los entrevistados, con un esquema de nuestro montaje de entrevista.",
     "faq": [["¿Reciben los entrevistados las preguntas con antelación?", "Sí, en forma de puntos clave. Las respuestas preparadas palabra por palabra casi siempre suenan leídas ante la cámara."],
@@ -421,7 +421,7 @@ PAGES["/ratgeber/interview-video-unternehmen/"] = {
 }
 
 PAGES["/ratgeber/konferenz-filmen-checkliste/"] = {
-    "kicker": "Guía", "h1": "Grabar una conferencia: la lista de comprobación para organizadores",
+    "kicker": "Conferencia y lista de comprobación", "h1": "Grabar una conferencia: la lista de comprobación para organizadores",
     "title": "Grabar una conferencia: lista de comprobación | Mayorov Media",
     "desc": "Lo que conviene aclarar antes del rodaje: programa, posiciones de cámara, diapositivas, sonido, consentimientos y formatos, con calendario y precios.",
     "faq": [["¿Necesitamos varias cámaras para una conferencia?", "Para un vídeo resumen suele bastar una cámara. Si se van a publicar ponencias completas, es mucho mejor contar con dos o tres cámaras y las diapositivas directamente en la imagen."],
@@ -445,7 +445,7 @@ PAGES["/ratgeber/konferenz-filmen-checkliste/"] = {
 }
 
 PAGES["/ratgeber/eventvideo-verwendungen/"] = {
-    "kicker": "Guía", "h1": "¿Qué obtiene de un día de rodaje? Seis usos para el material de su evento",
+    "kicker": "Material del evento y usos", "h1": "¿Qué obtiene de un día de rodaje? Seis usos para el material de su evento",
     "title": "Vídeo de evento: 6 usos de un día de rodaje | Mayorov Media",
     "desc": "Vídeo resumen, clips de ponentes, fotos de prensa, informe para patrocinadores, teaser y documentación: material para meses de un solo día de rodaje.",
     "faq": [["¿Recibimos también formato vertical?", "Sí, si lo sabemos de antemano. Entonces ya durante el rodaje cuidamos que lo importante quepa en el centro de la imagen."]],
@@ -472,7 +472,7 @@ PAGES["/ratgeber/eventvideo-verwendungen/"] = {
 }
 
 PAGES["/ratgeber/eventfilm-kosten/"] = {
-    "kicker": "Guía", "h1": "¿Cuánto cuesta un vídeo de evento? Paquetes, precios y qué influye en el precio",
+    "kicker": "Costes y paquetes", "h1": "¿Cuánto cuesta un vídeo de evento? Paquetes, precios y qué influye en el precio",
     "title": "¿Cuánto cuesta un vídeo de evento? | Mayorov Media",
     "desc": "Vídeo de evento desde 890 €: qué incluyen nuestros paquetes, qué factores determinan el precio y cómo encontrar el paquete adecuado para su evento.",
     "faq": [["¿Hay costes ocultos?", "No. Lo que incluye el paquete está en la tabla de arriba. Los extras, como más horas de rodaje, fotos o una segunda cámara, los indicamos antes en el presupuesto: no paga nada que no se haya acordado."],

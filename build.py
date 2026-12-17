@@ -244,7 +244,7 @@ def form_end(lang, root, send):
 
 def form_ok(lang):
     u = U[lang]
-    return f'<div class="form-ok" role="status" hidden tabindex="-1"><p class="big">{u["ok_h"]}</p><p>{u["ok_p"]} <a href="tel:{PHONE}">{PHONE_H}</a></p></div>'
+    return f'<div class="form-ok" role="status" hidden tabindex="-1"><p class="big">{u["ok_h"]}</p><p>{u["ok_p"].replace(". ", ".<br>", 1)} <a class="nowrap" href="tel:{PHONE}">{PHONE_H}</a></p></div>'
 
 
 def contact_form(lang, root):
@@ -726,6 +726,7 @@ def content_page(p0, lang="de"):
 
 BY_PATH = {p["path"]: p for p in PAGES}
 
+PROJ_GO = {"de": "Projekt ansehen", "en": "View project", "es": "Ver proyecto"}
 REDIRECTS = {"/blog-1/": "/blog/", "/imprint/": "/impressum/"}
 
 
@@ -735,17 +736,28 @@ def overview(kind, lang="de", extra_cards=""):
     path = lpath(lang, de_path)
     root = "../" * (path.strip("/").count("/") + 1)
     title, h1, intro = ui(lang, key + "_title"), ui(lang, key), ui(lang, key + "_intro")
-    cards = ""
+    cards, n = "", 0
     for p0 in PAGES:
         if p0["kind"] != kind or not avail(p0, lang):
             continue
         p = loc_page(p0, lang)
+        href = f'{root}{p["path"].strip("/")}/'
+        if kind == "projekt":
+            # Projekte als Bildraster: großes Foto, Thema, Titel, Kurztext erst beim Überfahren (17.12.2026)
+            n += 1
+            cards += (f'<a class="proj-card{" feat" if n == 1 else ""}" href="{href}">'
+                      f'<img src="{root}assets/img/content/{p["image"]}" alt="" loading="{"eager" if n == 1 else "lazy"}" width="1600" height="900">'
+                      f'<span class="proj-no" aria-hidden="true">{n:02d}</span>'
+                      f'<span class="proj-txt"><span class="proj-kick">{e(p["kicker"])}</span><h2>{e(p["h1"])}</h2>'
+                      f'<span class="proj-desc" data-nosnippet><span>{e(p["desc"])}</span></span><span class="proj-go">{PROJ_GO[lang]}</span></span></a>')
+            continue
         img = f'<img src="{root}assets/img/content/{p["image"]}" alt="" loading="lazy" width="640" height="360">' if p["image"] else '<span class="noimg" aria-hidden="true"></span>'
-        cards += f'<a class="post-card" href="{root}{p["path"].strip("/")}/">{img}<div><p class="date">{e(p["kicker"])}</p><h2>{e(p["h1"])}</h2><p data-nosnippet>{e(p["desc"])}</p></div></a>'
+        cards += f'<a class="post-card" href="{href}">{img}<div><p class="date topic">{e(p["kicker"])}</p><h2>{e(p["h1"])}</h2><p data-nosnippet>{e(p["desc"])}</p></div></a>'
     home_href = (root + PATHS[lang]["home"]) or "./"
-    body = f'<p class="crumb"><a href="{home_href}">{ui(lang, "home")}</a></p><h1>{h1}</h1><p class="intro">{intro}</p><div class="posts">{cards}{extra_cards}</div>'
+    grid = f'<div class="proj-grid">{cards}</div>' if kind == "projekt" else f'<div class="posts">{cards}{extra_cards}</div>'
+    body = f'<p class="crumb"><a href="{home_href}">{ui(lang, "home")}</a></p><h1>{h1}</h1><p class="intro">{intro}</p>{grid}'
     alts = {l: lpath(l, de_path) for l in LANGS}
-    return page(lang, title, intro, path, body, root, alts=alts, extra=ld(crumbs_ld([(ui(lang, "home"), "/" + PATHS[lang]["home"]), (h1, path)])))
+    return page(lang, title, intro, path, body, root, alts=alts, cls="panel prose" + (" roomy" if kind == "projekt" else ""), extra=ld(crumbs_ld([(ui(lang, "home"), "/" + PATHS[lang]["home"]), (h1, path)])))
 
 
 def main():

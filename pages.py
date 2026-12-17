@@ -537,7 +537,7 @@ PAGES = [
  {
   'path': '/ratgeber/interview-video-unternehmen/',
   'kind': 'ratgeber',
-  'kicker': 'Ratgeber',
+  'kicker': 'Interview & Vorbereitung',
   'h1': 'Interview-Video fürs Unternehmen: So läuft der Dreh ab und so bereiten Sie Ihre Leute vor',
   'title': 'Interview-Video fürs Unternehmen: Ablauf | Mayorov Media',
   'desc': 'Wie ein Interview-Dreh abläuft, wie lange er dauert und wie sich Gesprächspartner vorbereiten – mit Skizze unseres Interview-Aufbaus.',
@@ -567,7 +567,7 @@ PAGES = [
  {
   'path': '/ratgeber/konferenz-filmen-checkliste/',
   'kind': 'ratgeber',
-  'kicker': 'Ratgeber',
+  'kicker': 'Konferenz & Checkliste',
   'h1': 'Konferenz filmen: Die Checkliste für Veranstalter',
   'title': 'Konferenz filmen: Checkliste | Mayorov Media',
   'desc': 'Was Veranstalter vor dem Dreh klären sollten: Programm, Kamerapositionen, Folien, Ton, Einwilligungen, Lieferformate – mit Zeitplan und Kosten.',
@@ -597,7 +597,7 @@ PAGES = [
  {
   'path': '/ratgeber/eventvideo-verwendungen/',
   'kind': 'ratgeber',
-  'kicker': 'Ratgeber',
+  'kicker': 'Eventmaterial & Verwendung',
   'h1': 'Was bekommen Sie aus einem Drehtag? Sechs Verwendungen für Ihr Eventmaterial',
   'title': 'Eventvideo: 6 Verwendungen für einen Drehtag | Mayorov Media',
   'desc': 'Highlight-Film, Speaker-Clips, Pressefotos, Sponsoren-Report, Teaser, Dokumentation: Wie Veranstalter aus einem Drehtag Material für Monate gewinnen.',
@@ -631,7 +631,7 @@ PAGES = [
  {
   'path': '/ratgeber/eventfilm-kosten/',
   'kind': 'ratgeber',
-  'kicker': 'Ratgeber',
+  'kicker': 'Kosten & Pakete',
   'h1': 'Was kostet ein Eventfilm? Pakete, Preise und was den Preis beeinflusst',
   'title': 'Was kostet ein Eventfilm? Preise erklärt | Mayorov Media',
   'desc': 'Eventfilm ab 890 €: Was in unseren Paketen steckt, welche Faktoren den Preis bestimmen und wie Sie das passende Paket für Ihr Event finden.',
