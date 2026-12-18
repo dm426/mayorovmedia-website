@@ -32,7 +32,7 @@ SLUGS = {
 UI = {
     "home": "Home", "projects": "Projects", "guides": "Guides", "more": "Read more", "faq": "FAQ",
     "vimeo_note": "Clicking a video loads it from Vimeo.", "play": "Play video", "book_btn": "Book a package",
-    "rating": "<strong>Google: 5.0 out of 5 stars from 12 reviews</strong> (as of 7 December 2026) · Facebook: 5.0 from 7 reviews",
+    "rating": "<strong>Google: 5.0 out of 5 stars from 15 reviews</strong> (as of 18 December 2026) · Facebook: 5.0 from 7 reviews",
     "case": "Case study", "guide": "Guide",
     "projects_title": "Projects: Event & Corporate Video Frankfurt | Mayorov Media",
     "projects_intro": "Case studies from our work in Frankfurt and the Rhine-Main region: conference recording, recruiting video, interview film and same-day event video.",
@@ -160,7 +160,7 @@ PAGES["/eventfotograf-frankfurt/"] = {
 <h2>What we photograph</h2>
 <ul><li>Speakers, panels and award ceremonies</li><li>Audience and reactions</li><li>Networking and breaks</li><li>Sponsors, stands and branding</li><li>Venue and details</li></ul>
 <h2>How it works</h2>
-<ul><li><strong>1. Briefing call:</strong> programme and shot list (who absolutely has to be in the picture?).</li><li><strong>2. Event day:</strong> photos throughout the whole programme.</li><li><strong>3. Editing:</strong> selection, colour, cropping.</li><li><strong>4. Delivery:</strong> download gallery with all pictures in web and print quality.</li></ul>
+<ul><li><strong>1. Briefing call:</strong> programme and a list of must-have pictures (who absolutely has to be in the picture?).</li><li><strong>2. Event day:</strong> photos throughout the whole programme.</li><li><strong>3. Editing:</strong> selection, colour, cropping.</li><li><strong>4. Delivery:</strong> download gallery with all pictures in web and print quality.</li></ul>
 <h2>Prices</h2>
 <p>40 edited photos are available with every video package for €400 plus VAT.</p>
 <h3>Reference films</h3>
@@ -212,7 +212,7 @@ PAGES["/projekte/konferenz-aufzeichnung-medizin-gipfel/"] = {
 <dl class="facts"><dt>Event</dt><dd>Heart Failure and CKD Management Summit</dd><dt>Service</dt><dd>3 cameras, vision mixer, recording</dd><dt>Result</dt><dd>Recordings of the talks</dd></dl>
 {{FIG:konferenz-buehne-led-waende.jpg|Before the programme starts: test patterns on both LED walls, stage with lectern and panel armchairs.}}
 <h3>More of our conference films</h3>
-<div class="vgrid">{{VID:915282007}}{{VID:866799621}}</div>
+<div class="vgrid">{{VID:915282007}}</div>
 <p>There is no published recording of the summit; this article is a technical look at the multi-camera set-up.</p>
 <h2>The brief</h2>
 <p>The organiser wanted to record the talks and panels of the “Heart Failure and CKD Management Summit” so that they would later work as finished videos without much effort: speaker in the picture, slides readable, sound directly from the venue desk.</p>
@@ -369,7 +369,7 @@ PAGES["/einblicke/eventtag-hinter-den-kulissen/"] = {
 <p>One example is the <a href="{{P:/projekte/eventfilm-same-day-edit-frankfurt/}}">case study “Same-day event video”</a>: at the Investment Management Exhibition 2023 the film was finished on the same day.</p>
 {{FIG:ablauf-erstgespraech-bis-lieferung.png|Our process from the first call to delivery (labels in German).}}
 <h2>Afterwards: delivery</h2>
-<p>The edited photos – if booked – arrive the next day at the latest, the first video cut within 48 hours. How many revision rounds are included depends on the package: none with the 2-hour package, two with the half day, three with the full day.</p>
+<p>The edited photos – if booked – arrive the day after the event at the latest, the first video cut within 48 hours. How many revision rounds are included depends on the package: none with the 2-hour package, two with the half day, three with the full day.</p>
 """,
 }
 

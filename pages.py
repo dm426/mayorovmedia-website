@@ -179,7 +179,7 @@ PAGES = [
 <h3>Referenzfilme</h3>
 <div class="vgrid">{{VID:885716472}}{{VID:1053796329}}{{VID:1010291924}}{{VID:987127540}}{{VID:850891077}}</div>
 <p>Schneller als 48 Stunden geht auch: Bei der Investment Management Exhibition 2023 in Frankfurt entstand der Film noch am selben Tag – siehe <a href="{{ROOT}}projekte/eventfilm-same-day-edit-frankfurt/">Fallbeispiel „Eventfilm am selben Tag“</a>.</p>
-<p><strong>Google: 5,0 von 5 Sternen aus 12 Bewertungen</strong> (Stand 07.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
+<p><strong>Google: 5,0 von 5 Sternen aus 15 Bewertungen</strong> (Stand 18.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
 <blockquote class="quote"><p>„Mayorov Media ist, nach unserer Erfahrung, sehr professionell und liefert Top-Qualität. Kann herzlich empfehlen.“</p><footer>Vladimir D., Google-Bewertung</footer></blockquote>
 <blockquote class="quote"><p>„Ich habe mit Mayorov Media mehrfach zusammengearbeitet und bin sehr zufrieden. Spannende Projekte, kreative Umsetzung, zuverlässige Kommunikation – immer wieder gern!“</p><footer>Nikita V., Google-Bewertung</footer></blockquote>
 """,
@@ -196,7 +196,7 @@ PAGES = [
   'cta': 'event',
   'videos': ['1095708301', '866799621', '915282007', '893516099', '774902431', '1163336941'],
   'links': [['/projekte/konferenz-aufzeichnung-medizin-gipfel/', 'Fallbeispiel: Medizin-Gipfel mit drei Kameras'], ['/ratgeber/konferenz-filmen-checkliste/', 'Ratgeber: Konferenz filmen: Checkliste'], ['/ratgeber/eventfilm-kosten/', 'Ratgeber: Was kostet ein Eventfilm?']],
-  'faq': [['Brauchen wir mehrere Kameras?', 'Für einen Highlight-Film reicht oft eine. Für komplette Vorträge sind zwei bis drei Kameras und Folien direkt im Bild deutlich besser.'], ['Was brauchen Sie von unserer Saaltechnik?', 'Einen festen Platz für die Totale, einen Folien-Ausgang (HDMI oder SDI) und ein Tonsignal vom Saalpult.'], ['Was, wenn ein Redner nicht gefilmt werden möchte?', 'Dann schalten wir bei diesem Programmpunkt ab oder zeigen nur die Folien.']],
+  'faq': [['Brauchen wir mehrere Kameras?', 'Für einen Highlight-Film reicht oft eine. Für komplette Vorträge sind zwei bis drei Kameras und Folien direkt im Bild deutlich besser.'], ['Was brauchen Sie von unserer Saaltechnik?', 'Einen festen Platz für die Kamera, die den ganzen Saal zeigt, einen Folien-Ausgang (HDMI oder SDI) und ein Tonsignal vom Saalpult.'], ['Was, wenn ein Redner nicht gefilmt werden möchte?', 'Dann schalten wir bei diesem Programmpunkt ab oder zeigen nur die Folien.']],
   "html": """<p class="intro">Vorträge, Panels und Keynotes sind das Kapital einer Konferenz – wenn sie gut aufgezeichnet sind. Wir arbeiten mit bis zu drei Kameras, holen die Folien direkt vom Präsentationsrechner ins Bild und nehmen den Ton vom Saalpult. So entstehen Vortragsvideos, die Sie ohne lange Nachbearbeitung veröffentlichen können.</p>
 <h2>Was Sie davon haben</h2>
 <ul><li><strong>Lesbare Folien:</strong> direkt aus dem Präsentationsrechner statt abgefilmt.</li><li><strong>Sauberer Ton:</strong> vom Saalpult, nicht aus dem Raum.</li><li><strong>Mehrfach nutzbar:</strong> komplette Vorträge, Highlight-Film, Speaker-Clips aus einem Dreh.</li></ul>
@@ -209,14 +209,14 @@ PAGES = [
 <h3>Referenzfilme</h3>
 <div class="vgrid">{{VID:1095708301}}{{VID:866799621}}{{VID:915282007}}{{VID:893516099}}{{VID:774902431}}{{VID:1163336941}}</div>
 <p>Für Fachkongresse mit Speaker-Statements: „Eigenkapitalforum mit Interviews“ zeigt, wie Vorträge und kurze Interviews in einem Film zusammenkommen.</p>
-<p><strong>Google: 5,0 von 5 Sternen aus 12 Bewertungen</strong> (Stand 07.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
+<p><strong>Google: 5,0 von 5 Sternen aus 15 Bewertungen</strong> (Stand 18.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
 <blockquote class="quote"><p>„Sehr professionell mit tollen Ergebnissen! Individuelle Herangehensweise und ideenreiche Lösungsansätze!“</p><footer>Yuliya M., Google-Bewertung</footer></blockquote>
 <blockquote class="quote"><p>„Mayorov Media ist, nach unserer Erfahrung, sehr professionell und liefert Top-Qualität. Kann herzlich empfehlen.“</p><footer>Vladimir D., Google-Bewertung</footer></blockquote>
 <h2>Häufige Fragen</h2>
 <h3>Brauchen wir mehrere Kameras?</h3>
 <p>Für einen Highlight-Film reicht oft eine. Für komplette Vorträge sind zwei bis drei Kameras und Folien direkt im Bild deutlich besser.</p>
 <h3>Was brauchen Sie von unserer Saaltechnik?</h3>
-<p>Einen festen Platz für die Totale, einen Folien-Ausgang (HDMI oder SDI) und ein Tonsignal vom Saalpult.</p>
+<p>Einen festen Platz für die Kamera, die den ganzen Saal zeigt, einen Folien-Ausgang (HDMI oder SDI) und ein Tonsignal vom Saalpult.</p>
 <h3>Was, wenn ein Redner nicht gefilmt werden möchte?</h3>
 <p>Dann schalten wir bei diesem Programmpunkt ab oder zeigen nur die Folien.</p>
 """,
@@ -240,12 +240,12 @@ PAGES = [
 <h2>Was wir fotografieren</h2>
 <ul><li>Redner, Panels und Preisverleihungen</li><li>Publikum und Reaktionen</li><li>Networking und Pausen</li><li>Sponsoren, Stände und Branding</li><li>Location und Details</li></ul>
 <h2>So läuft es ab</h2>
-<ul><li><strong>1. Vorgespräch:</strong> Programm und Shotlist (wer muss unbedingt aufs Bild?).</li><li><strong>2. Eventtag:</strong> Fotos über den ganzen Programmablauf.</li><li><strong>3. Bearbeitung:</strong> Auswahl, Farbe, Zuschnitt.</li><li><strong>4. Lieferung:</strong> Download-Galerie mit allen Bildern in Web- und Druckqualität.</li></ul>
+<ul><li><strong>1. Vorgespräch:</strong> Programm und Liste der wichtigsten Motive (wer muss unbedingt aufs Bild?).</li><li><strong>2. Eventtag:</strong> Fotos über den ganzen Programmablauf.</li><li><strong>3. Bearbeitung:</strong> Auswahl, Farbe, Zuschnitt.</li><li><strong>4. Lieferung:</strong> Download-Galerie mit allen Bildern in Web- und Druckqualität.</li></ul>
 <h2>Preise</h2>
 <p>40 bearbeitete Fotos gibt es zu jedem Videopaket für 400 € zzgl. MwSt.</p>
 <h3>Referenzfilme</h3>
 <div class="vgrid">{{VID:846428069}}</div>
-<p><strong>Google: 5,0 von 5 Sternen aus 12 Bewertungen</strong> (Stand 07.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
+<p><strong>Google: 5,0 von 5 Sternen aus 15 Bewertungen</strong> (Stand 18.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
 <blockquote class="quote"><p>„Really great photographs, quick delivery and communication!“</p><footer>Karina S. (KI Park e.V.), Google-Bewertung</footer></blockquote>
 <blockquote class="quote"><p>„Sehr professionell mit tollen Ergebnissen! Individuelle Herangehensweise und ideenreiche Lösungsansätze!“</p><footer>Yuliya M., Google-Bewertung</footer></blockquote>
 <h2>Häufige Fragen</h2>
@@ -280,7 +280,7 @@ PAGES = [
 <h3>Referenzfilme</h3>
 <div class="vgrid">{{VID:954359975}}{{VID:1064687077}}{{VID:937465825}}{{VID:769673585}}{{VID:769671330}}</div>
 <p>Recruitingfilme gibt es auch im Hochformat für Instagram und TikTok, z. B. Geiger Lagerlogistik (<a href="https://vimeo.com/954360110" target="_blank" rel="noopener">Film bei Vimeo</a>).</p>
-<p><strong>Google: 5,0 von 5 Sternen aus 12 Bewertungen</strong> (Stand 07.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
+<p><strong>Google: 5,0 von 5 Sternen aus 15 Bewertungen</strong> (Stand 18.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
 <blockquote class="quote"><p>„Die Zusammenarbeit mit Daniel Mayorov und seinem Team lief hervorragend. Ich habe mehrfach gemeinsam mit Mayorov Media Recruiting-Videos für Unternehmen in ganz Deutschland produziert. Die Produktionen wurden immer gut geplant und professionell durchgeführt.“</p><footer>Niclas B., Google-Bewertung</footer></blockquote>
 <blockquote class="quote"><p>„Meine Videos wurden von Daniel Mayorov rundherum gut betreut! Von den Dreharbeiten bis hin zu kleineren Aufträgen was Schnitt und Vertonung anging – Super!“</p><footer>Anja H., Google-Bewertung</footer></blockquote>
 <h2>Häufige Fragen</h2>
@@ -298,7 +298,7 @@ PAGES = [
   'teaser': 'Ein Saal mit Kronleuchtern, zwei LED-Wände, ein Rednerpult, vier Panel-Sessel und ein eng getaktetes Programm: Bei einem Fachkongress muss jede Wortmeldung sauber im Bild sein, denn die Vorträge sollen danach weiter genutzt werden.',
   'image': 'konferenz-buehne-led-waende.jpg',
   'cta': 'event',
-  'videos': ['915282007', '866799621'],
+  'videos': ['915282007'],
   'links': [['/konferenz-video-frankfurt/', 'Konferenz filmen & aufzeichnen'], ['/ratgeber/konferenz-filmen-checkliste/', 'Ratgeber: Konferenz filmen: Checkliste']],
   'faq': [],
   "html": """<p class="intro">Ein Saal mit Kronleuchtern, zwei LED-Wände, ein Rednerpult, vier Panel-Sessel und ein eng getaktetes Programm: Bei einem Fachkongress muss jede Wortmeldung sauber im Bild sein, denn die Vorträge sollen danach weiter genutzt werden.</p>
@@ -306,7 +306,7 @@ PAGES = [
 <dl class="facts"><dt>Event</dt><dd>Heart Failure and CKD Management Summit</dd><dt>Leistung</dt><dd>3 Kameras, Bildmischer, Aufzeichnung</dd><dt>Ergebnis</dt><dd>Vortragsaufzeichnungen</dd></dl>
 <figure class="fig"><img src="{{ROOT}}assets/img/content/konferenz-buehne-led-waende.jpg" alt="Vor Programmbeginn: Testbilder auf beiden LED-Wänden, Bühne mit Pult und Panel-Sesseln." loading="lazy" width="1600" height="900"><figcaption>Vor Programmbeginn: Testbilder auf beiden LED-Wänden, Bühne mit Pult und Panel-Sesseln.</figcaption></figure>
 <h3>Weitere Konferenzfilme von uns</h3>
-<div class="vgrid">{{VID:915282007}}{{VID:866799621}}</div>
+<div class="vgrid">{{VID:915282007}}</div>
 <p>Vom Summit gibt es keine veröffentlichte Aufzeichnung; dieser Beitrag ist ein Technik-Einblick in den Mehrkamera-Aufbau.</p>
 <h2>Die Aufgabe</h2>
 <p>Der Veranstalter wollte die Vorträge und Panels des „Heart Failure and CKD Management Summit“ so aufzeichnen, dass sie später ohne großen Aufwand als fertige Videos funktionieren: Redner im Bild, Folien lesbar, Ton direkt vom Saalpult.</p>
@@ -317,14 +317,14 @@ PAGES = [
 <p><strong>Folien:</strong> Abgefilmte Präsentationen sind fast immer unscharf und flimmern.</p>
 <div class="figs"><figure class="fig"><img src="{{ROOT}}assets/img/content/konferenz-hauptkamera-kontrollmonitor.jpg" alt="Blick über die Hauptkamera mit Kontrollmonitor auf die Bühne." loading="lazy" width="1600" height="900"><figcaption>Blick über die Hauptkamera mit Kontrollmonitor auf die Bühne.</figcaption></figure><figure class="fig"><img src="{{ROOT}}assets/img/content/konferenz-bildmischer-multiview.jpg" alt="Multiview im Bildmischer: alle Kamerabilder auf einen Blick." loading="lazy" width="1600" height="900"><figcaption>Multiview im Bildmischer: alle Kamerabilder auf einen Blick.</figcaption></figure></div>
 <h2>Unsere Lösung</h2>
-<p>Wir haben mit <strong>drei Kameras</strong> gearbeitet: eine Totale von hinten, eine Kamera mit langer Brennweite auf das Rednerpult und eine dritte seitlich für Panel und Publikum. Alle liefen in eine kleine Regie neben der Bühne, wo ein <strong>Bildmischer</strong> live zwischen den Einstellungen schneidet. Im Multiview sieht der Regisseur alle Kameras gleichzeitig.</p>
+<p>Wir haben mit <strong>drei Kameras</strong> gearbeitet: eine für die Gesamtansicht von hinten, eine mit Teleobjektiv auf das Rednerpult und eine dritte seitlich für Panel und Publikum. Alle liefen in eine kleine Regie neben der Bühne, wo ein <strong>Bildmischer</strong> live zwischen den Einstellungen schneidet. Im Multiview sieht der Regisseur alle Kameras gleichzeitig.</p>
 <p>Die Folien haben wir nicht abgefilmt, sondern als Signal vom Präsentationsrechner in den Bildmischer geholt. So stehen Redner und Folie nebeneinander, oder das Bild schaltet bei einer Grafik ganz auf die Folie. Den Ton haben wir vom Saalpult übernommen.</p>
 <p>Vor Programmbeginn liefen auf beiden LED-Wänden Testbilder – damit lassen sich Helligkeit und Farbe der Wände mit den Kameras abgleichen.</p>
 <figure class="fig"><img src="{{ROOT}}assets/img/content/kameraplan-konferenz-drei-kameras.png" alt="So waren Kameras und Regie im Saal verteilt (Schema)." loading="lazy" width="1600" height="1019"><figcaption>So waren Kameras und Regie im Saal verteilt (Schema).</figcaption></figure>
 <h2>Das Ergebnis</h2>
 <p>Weil der Schnitt schon live im Bildmischer passiert, liegen die Vorträge kurz nach dem Event als fertige Aufzeichnungen vor. In der Nachbearbeitung kommen nur noch Titel, Logos und der Export dazu.</p>
 <h2>Tipp für Veranstalter</h2>
-<p>Planen Sie die Kameraposition gemeinsam mit der Saaltechnik und nicht erst am Eventtag. Die Totale braucht einen festen Platz mit freier Sicht. Und fragen Sie nach einem Folien-Ausgang (HDMI oder SDI) am Regiepult – das ist die günstigste Einzelmaßnahme für deutlich bessere Vortragsvideos.</p>
+<p>Planen Sie die Kameraposition gemeinsam mit der Saaltechnik und nicht erst am Eventtag. Die Kamera für die Gesamtansicht braucht einen festen Platz mit freier Sicht. Und fragen Sie nach einem Folien-Ausgang (HDMI oder SDI) am Regiepult – das ist die günstigste Einzelmaßnahme für deutlich bessere Vortragsvideos.</p>
 <figure class="fig"><img src="{{ROOT}}assets/img/content/konferenz-regie-neben-buehne.jpg" alt="Die Regie neben der Bühne: Hier wird live geschnitten." loading="lazy" width="1600" height="900"><figcaption>Die Regie neben der Bühne: Hier wird live geschnitten.</figcaption></figure>
 """,
  },
@@ -497,7 +497,7 @@ PAGES = [
 <p>Ein Beispiel ist <a href="{{ROOT}}projekte/eventfilm-same-day-edit-frankfurt/">Fallbeispiel „Eventfilm am selben Tag“</a>: Bei der Investment Management Exhibition 2023 entstand der Film noch am selben Tag.</p>
 <figure class="fig"><img src="{{ROOT}}assets/img/content/ablauf-erstgespraech-bis-lieferung.png" alt="Unser Ablauf vom Erstgespräch bis zur Lieferung." loading="lazy" width="1600" height="454"><figcaption>Unser Ablauf vom Erstgespräch bis zur Lieferung.</figcaption></figure>
 <h2>Danach: Liefern</h2>
-<p>Die bearbeiteten Fotos kommen – falls gebucht – spätestens am Folgetag, der erste Videoschnitt innerhalb von 48 Stunden. Wie viele Korrekturrunden enthalten sind, hängt vom Paket ab: keine beim 2-Stunden-Paket, zwei beim Halbtag, drei beim Ganztag.</p>
+<p>Die bearbeiteten Fotos kommen – falls gebucht – spätestens am Folgetag der Veranstaltung, der erste Videoschnitt innerhalb von 48 Stunden. Wie viele Korrekturrunden enthalten sind, hängt vom Paket ab: keine beim 2-Stunden-Paket, zwei beim Halbtag, drei beim Ganztag.</p>
 """,
  },
  {
@@ -700,16 +700,15 @@ REGION = ('<h2>Einsatzgebiet: Frankfurt und Rhein-Main</h2>\n<p>Wir sitzen in Fr
           'Genauso kommen wir zu Ihnen nach Offenbach, Wiesbaden, Mainz, Darmstadt, Hanau, Bad Homburg und in den Taunus. '
           'Mehr dazu: <a href="{{ROOT}}eventfilm-rhein-main/">Eventfilm im Rhein-Main-Gebiet</a>.</p>\n')
 
-REGELN = ('<h2>Was in jedem Paket gilt</h2>\n<ul><li><strong>Sie haben das letzte Wort:</strong> Sie nehmen den Film ab und können in jedem Paket einzelne Aufnahmen entfernen lassen. '
-          'Nichts, was Sie nicht abgenommen haben, wird veröffentlicht.</li>'
+REGELN = ('<h2>Was in jedem Paket gilt</h2>\n<ul><li><strong>Sie haben das letzte Wort:</strong> Sie nehmen den Film ab und können in jedem Paket einzelne Aufnahmen entfernen lassen.</li>'
           '<li><strong>Postproduktion inklusive:</strong> Schnitt, Farbe, Ton und lizenzierte Musik sind im Festpreis enthalten.</li>'
           '<li><strong>Klare Abrechnung:</strong> Mit der Buchungsbestätigung kommt die Rechnung, zahlbar vor dem Event.</li>'
-          '<li><strong>Drei Sprachen:</strong> Interviews und Absprachen auf Deutsch, Englisch oder Spanisch.</li></ul>\n')
+          '<li><strong>Zwei Sprachen:</strong> Interviews und Absprachen auf Deutsch oder Englisch.</li></ul>\n')
 
 F_PREIS = ['Was kostet ein Eventfilm bei Ihnen?', 'Es gibt drei feste Pakete nach Dauer des Events: 2 Stunden 890 €, 4 Stunden 1.490 € und 8 Stunden 1.990 €, jeweils zzgl. MwSt. Postproduktion und lizenzierte Musik sind enthalten.']
 F_SCHNELL = ['Wie schnell bekommen wir den Film?', 'Den ersten Schnitt liefern wir innerhalb von 48 Stunden. Wenn es eilt, ist auch ein Film am selben Tag möglich.']
 F_ENTFERNEN = ['Können wir Aufnahmen entfernen lassen?', 'Ja, in jedem Paket. Sie nehmen den Film ab, und nichts, was Sie nicht freigegeben haben, wird veröffentlicht.']
-F_SPRACHE = ['In welchen Sprachen arbeiten Sie?', 'Auf Deutsch, Englisch und Spanisch – auch Interviews mit internationalen Gästen und Rednern.']
+F_SPRACHE = ['In welchen Sprachen arbeiten Sie?', 'Auf Deutsch und Englisch – auch Interviews mit internationalen Gästen und Rednern.']
 F_ZAHLUNG = ['Wie wird bezahlt?', 'Mit der Buchungsbestätigung erhalten Sie die Rechnung. Sie ist vor dem Event zu zahlen.']
 F_FOTOS = ['Können wir Fotos dazubuchen?', 'Ja. Zu jedem Videopaket gibt es 40 bearbeitete Fotos für 400 € zzgl. MwSt. Mehr als 40 Fotos bieten wir gesondert an.']
 F_REGION = ['Kommen Sie auch außerhalb von Frankfurt?', 'Ja, im ganzen Rhein-Main-Gebiet, zum Beispiel nach Offenbach, Wiesbaden, Mainz, Darmstadt, Hanau oder Bad Homburg.']
@@ -791,7 +790,7 @@ PAGES += [
 """ + REGELN + """<h3>Referenzfilme</h3>
 <div class="vgrid">{{VID:850891077}}{{VID:885716472}}{{VID:866799621}}{{VID:937465825}}</div>
 <p>Auch fürs Fernsehen: Für den Hessischen Rundfunk haben wir an der Doku-Reihe „Mittendrin – Flughafen Frankfurt“ mitgearbeitet.</p>
-""" + KUNDEN + REGION + """<p><strong>Google: 5,0 von 5 Sternen aus 12 Bewertungen</strong> (Stand 07.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
+""" + KUNDEN + REGION + """<p><strong>Google: 5,0 von 5 Sternen aus 15 Bewertungen</strong> (Stand 18.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
 <blockquote class="quote"><p>„Mayorov Media ist, nach unserer Erfahrung, sehr professionell und liefert Top-Qualität. Kann herzlich empfehlen.“</p><footer>Vladimir D., Google-Bewertung</footer></blockquote>
 <h2>Häufige Fragen</h2>
 """ + _faq_html([F_PREIS, F_SCHNELL, F_FOTOS, F_ENTFERNEN, F_SPRACHE, F_REGION]),
@@ -820,7 +819,7 @@ PAGES += [
 <p>2 Stunden 890 €, 4 Stunden 1.490 €, 8 Stunden 1.990 €, jeweils zzgl. MwSt.; 40 Fotos für 400 € dazu. Für Events außerhalb Frankfurts erhalten Sie vorab ein Festpreis-Angebot.</p>
 """ + REGELN + """<h3>Referenzfilme</h3>
 <div class="vgrid">{{VID:1019813680}}{{VID:718310627}}{{VID:1053796329}}</div>
-""" + KUNDEN + """<p><strong>Google: 5,0 von 5 Sternen aus 12 Bewertungen</strong> (Stand 07.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
+""" + KUNDEN + """<p><strong>Google: 5,0 von 5 Sternen aus 15 Bewertungen</strong> (Stand 18.12.2026) · Facebook: 5,0 aus 7 Bewertungen</p>
 <h2>Häufige Fragen</h2>
 """ + _faq_html([F_REGION, F_PREIS, F_SCHNELL, F_SPRACHE]),
  },
@@ -842,7 +841,7 @@ MORE = {
 <ul><li><strong>2 Stunden (890 €):</strong> wenn Sie allgemeine Eindrücke brauchen und sich das Programm wiederholt – etwa bei einem Stand oder einer Ausstellung. Ergebnis ist ein kurzer Clip in Full HD.</li><li><strong>4 Stunden (1.490 €):</strong> das typische Abendevent mit Begrüßung, ein paar Statements, Buffet und Networking. In 4K, mit zwei Korrekturrunden.</li><li><strong>8 Stunden (1.990 €):</strong> Konferenz, Townhall oder ein ganzer Eventtag mit wechselndem Programm. In 4K, mit drei Korrekturrunden.</li></ul>
 <p>Unsicher? Schicken Sie uns kurz Datum und Ablauf – wir sagen Ihnen, welches Paket reicht.</p>
 <h2>Tipps für einen guten Eventfilm</h2>
-<ul><li><strong>Wichtige Personen vorher nennen:</strong> Wer muss unbedingt im Film vorkommen – Geschäftsführung, Ehrengäste, Sponsoren?</li><li><strong>Zeit für Statements einplanen:</strong> Zehn ruhige Minuten mit zwei oder drei Gästen machen den Film persönlicher als jede Totale.</li><li><strong>Gäste informieren:</strong> Ein Hinweis in der Einladung oder am Eingang, dass gefilmt wird, erspart Diskussionen.</li><li><strong>Formate früh festlegen:</strong> Brauchen Sie zusätzlich Hochformat für Instagram oder LinkedIn? Dann planen wir das beim Dreh mit ein.</li><li><strong>Programm schicken:</strong> Mit dem Ablaufplan wissen wir, wann wir wo stehen müssen.</li></ul>
+<ul><li><strong>Wichtige Personen vorher nennen:</strong> Wer muss unbedingt im Film vorkommen – Geschäftsführung, Ehrengäste, Sponsoren?</li><li><strong>Zeit für Statements einplanen:</strong> Zehn ruhige Minuten mit zwei oder drei Gästen machen den Film persönlicher.</li><li><strong>Gäste informieren:</strong> Ein Hinweis in der Einladung oder am Eingang, dass gefilmt wird, erspart Diskussionen.</li><li><strong>Formate früh festlegen:</strong> Brauchen Sie zusätzlich Hochformat für Instagram oder LinkedIn? Dann planen wir das beim Dreh mit ein.</li><li><strong>Programm schicken:</strong> Mit dem Ablaufplan wissen wir, wann wir wo sein müssen.</li></ul>
 <p>Was Sie aus einem Drehtag noch alles machen können, steht im <a href="{{ROOT}}ratgeber/eventvideo-verwendungen/">Ratgeber „Sechs Verwendungen für Ihr Eventmaterial“</a>.</p>
 """,
 '/konferenz-video-frankfurt/': """<h2>Wofür sich eine Konferenzaufzeichnung lohnt</h2>
@@ -852,14 +851,14 @@ MORE = {
 <h2>Livestream auf Anfrage</h2>
 <p>Sie möchten die Konferenz zusätzlich live übertragen – für Teilnehmende im Homeoffice oder an anderen Standorten? Das ist auf Anfrage möglich. Weil Technik und Aufwand stark vom Saal und vom Programm abhängen, gibt es dafür keinen Festpreis: Sie bekommen ein individuelles Angebot.</p>
 <h2>Internationale Konferenzen</h2>
-<p>Frankfurt ist eine internationale Konferenzstadt – viele Programme laufen auf Englisch. Wir arbeiten auf Deutsch, Englisch und Spanisch und führen Interviews mit Rednern direkt in ihrer Sprache. Beispiele sind der ESCRS Congress, die GITC und die Investment Management Exhibition.</p>
+<p>Frankfurt ist eine internationale Konferenzstadt – viele Programme laufen auf Englisch. Wir arbeiten auf Deutsch und Englisch und führen Interviews mit Rednern direkt in ihrer Sprache. Beispiele sind der ESCRS Congress, die GITC und die Investment Management Exhibition.</p>
 """,
 '/eventfotograf-frankfurt/': """<h2>Typische Einsätze</h2>
 <ul><li><strong>Konferenzen und Kongresse:</strong> Redner, Panels, Publikum, Sponsorenflächen</li><li><strong>Preisverleihungen und Galas:</strong> Bühne, Übergaben, Gruppenbilder</li><li><strong>Firmenevents:</strong> Jubiläen, Sommerfeste, Weihnachtsfeiern</li><li><strong>Eröffnungen und Empfänge:</strong> Gäste, Location, Details</li><li><strong>Ausstellungen:</strong> Exponate, Besucher, Eröffnungsrede</li></ul>
 <h2>Foto und Video aus einer Hand</h2>
 <p>Wenn Sie ohnehin einen Eventfilm planen, lohnt es sich, die Fotos gleich mitzubuchen: Sie haben einen Ansprechpartner, eine abgestimmte Bildsprache und ein Team, das sich vor Ort nicht gegenseitig im Weg steht. Die Fotos bekommen Sie spätestens am Tag nach dem Event, den ersten Videoschnitt innerhalb von 48 Stunden – so haben Sie für Pressemitteilung, LinkedIn-Beitrag und Newsletter alles beisammen, solange das Event noch Thema ist.</p>
 <h2>Tipps für Ihre Eventfotos</h2>
-<ul><li><strong>Shotlist schicken:</strong> Wer muss unbedingt aufs Bild – Vorstand, Sponsoren, Ehrengäste?</li><li><strong>Gruppenfoto einplanen:</strong> Fünf Minuten im Programm reichen, wenn alle wissen, wann und wo.</li><li><strong>Licht bedenken:</strong> Wir fotografieren mit dem vorhandenen Licht und setzen Blitz nur im Notfall ein. Gut beleuchtete Bühnen und Räume bringen die schönsten Bilder.</li><li><strong>Kennzeichnung anbieten:</strong> Ein Hinweis oder ein Sticker für Gäste, die nicht fotografiert werden möchten, macht es für alle einfacher.</li><li><strong>Verwendung klären:</strong> Presse, Website, Social Media, Sponsoren – dann wählen wir die passenden Motive und Formate.</li></ul>
+<ul><li><strong>Wunschliste für Motive schicken:</strong> Wer muss unbedingt aufs Bild – Vorstand, Sponsoren, Ehrengäste?</li><li><strong>Gruppenfoto einplanen:</strong> Fünf Minuten im Programm reichen, wenn alle wissen, wann und wo.</li><li><strong>Licht bedenken:</strong> Wir fotografieren mit dem vorhandenen Licht und setzen Blitz nur im Notfall ein. Gut beleuchtete Bühnen und Räume bringen die schönsten Bilder.</li><li><strong>Kennzeichnung anbieten:</strong> Ein Hinweis oder ein Sticker für Gäste, die nicht fotografiert werden möchten, macht es für alle einfacher.</li><li><strong>Verwendung klären:</strong> Presse, Website, Social Media, Sponsoren – dann wählen wir die passenden Motive und Formate.</li></ul>
 """,
 '/imagefilm-frankfurt/': """<h2>Imagefilm, Recruitingvideo oder Interview – was passt?</h2>
 <ul><li><strong>Imagefilm:</strong> zeigt, wer Sie sind und was Sie ausmacht – für Website, Messe und Vertrieb.</li><li><strong>Recruitingvideo:</strong> zeigt den Arbeitsalltag aus Sicht der Mitarbeitenden – für Stellenanzeigen, Karriereseite und Social Media, gern auch im Hochformat.</li><li><strong>Interviewfilm:</strong> lässt Geschäftsführung, Fachleute oder Kunden zu Wort kommen – glaubwürdig und schnell produziert.</li><li><strong>Jubiläumsfilm:</strong> erzählt die Geschichte des Unternehmens mit Menschen von heute.</li></ul>
@@ -891,7 +890,7 @@ for _p in PAGES:
 
 MORE2 = {
 '/eventfilm-rhein-main/': ("<h2>Was wir drehen</h2>", """<h2>So läuft es ab</h2>
-<ul><li><strong>1. Anfrage:</strong> Datum, Ort und grober Ablauf genügen – per Formular, Mail oder Telefon.</li><li><strong>2. Angebot und Bestätigung:</strong> Sie erhalten das passende Paket zum Festpreis; mit der Buchungsbestätigung kommt die Rechnung.</li><li><strong>3. Vorgespräch:</strong> wichtige Personen, Programmpunkte, gewünschte Formate.</li><li><strong>4. Eventtag:</strong> Wir sind vor den Gästen da und drehen unauffällig.</li><li><strong>5. Lieferung:</strong> erster Schnitt nach 48 Stunden, Fotos spätestens am Tag danach.</li></ul>
+<ul><li><strong>1. Anfrage:</strong> Datum, Ort und grober Ablauf genügen – per Formular, Mail oder Telefon.</li><li><strong>2. Angebot und Bestätigung:</strong> Sie erhalten das passende Paket zum Festpreis; mit der Buchungsbestätigung kommt die Rechnung.</li><li><strong>3. Vorgespräch:</strong> wichtige Personen, Programmpunkte, gewünschte Formate.</li><li><strong>4. Eventtag:</strong> Wir sind vor den Gästen da und drehen unauffällig.</li><li><strong>5. Lieferung:</strong> Erster Schnitt nach 48 Stunden, Fotos spätestens am Folgetag der Veranstaltung.</li></ul>
 <h2>Warum ein Team aus Frankfurt?</h2>
 <p>Viele Eventlocations im Rhein-Main-Gebiet sind von Frankfurt aus meist in weniger als einer Stunde erreichbar. Sie bekommen dieselbe Arbeitsweise wie bei einem Event in der Stadt: feste Pakete, kurze Abstimmung, schnelle Lieferung – und auf Wunsch Interviews auf Englisch oder Spanisch für internationale Gäste.</p>
 """),

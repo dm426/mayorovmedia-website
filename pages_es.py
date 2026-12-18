@@ -28,7 +28,7 @@ SLUGS = {
 UI = {
     "home": "Inicio", "projects": "Proyectos", "guides": "Guías", "more": "Seguir leyendo", "faq": "Preguntas frecuentes",
     "vimeo_note": "Al hacer clic, el vídeo se carga desde Vimeo.", "play": "Reproducir vídeo", "book_btn": "Reservar un paquete",
-    "rating": "<strong>Google: 5,0 de 5 estrellas en 12 reseñas</strong> (a 07.12.2026) · Facebook: 5,0 en 7 reseñas",
+    "rating": "<strong>Google: 5,0 de 5 estrellas en 15 reseñas</strong> (a 18.12.2026) · Facebook: 5,0 en 7 reseñas",
     "case": "Caso práctico", "guide": "Guía",
     "projects_title": "Proyectos de vídeo en Fráncfort | Mayorov Media",
     "projects_intro": "Casos prácticos de Fráncfort y Rin-Meno: grabación de conferencias, vídeo de reclutamiento, entrevistas y vídeo de evento el mismo día.",
@@ -208,7 +208,7 @@ PAGES["/projekte/konferenz-aufzeichnung-medizin-gipfel/"] = {
 <dl class="facts"><dt>Evento</dt><dd>Heart Failure and CKD Management Summit</dd><dt>Servicio</dt><dd>3 cámaras, mezclador de vídeo, grabación</dd><dt>Resultado</dt><dd>Grabaciones de las ponencias</dd></dl>
 {{FIG:konferenz-buehne-led-waende.jpg|Antes de empezar el programa: imágenes de prueba en las dos pantallas LED, escenario con atril y sillones.}}
 <h3>Otros vídeos de conferencias nuestros</h3>
-<div class="vgrid">{{VID:915282007}}{{VID:866799621}}</div>
+<div class="vgrid">{{VID:915282007}}</div>
 <p>De la cumbre no hay ninguna grabación publicada; este artículo es una mirada técnica al montaje multicámara.</p>
 <h2>El encargo</h2>
 <p>El organizador quería grabar las ponencias y mesas redondas del «Heart Failure and CKD Management Summit» de modo que después funcionaran como vídeos terminados sin gran esfuerzo: ponente en imagen, diapositivas legibles, sonido directo de la mesa de sala.</p>
@@ -365,7 +365,7 @@ PAGES["/einblicke/eventtag-hinter-den-kulissen/"] = {
 <p>Un ejemplo es el <a href="{{P:/projekte/eventfilm-same-day-edit-frankfurt/}}">caso práctico «Vídeo de evento el mismo día»</a>: en la Investment Management Exhibition 2023 el vídeo estuvo listo el mismo día.</p>
 {{FIG:ablauf-erstgespraech-bis-lieferung.png|Nuestro proceso desde la primera llamada hasta la entrega (rótulos en alemán).}}
 <h2>Después: entregar</h2>
-<p>Las fotos editadas –si se han contratado– llegan como muy tarde al día siguiente; el primer montaje de vídeo, en un plazo de 48 horas. El número de rondas de correcciones depende del paquete: ninguna en el de 2 horas, dos en el de medio día y tres en el de día completo.</p>
+<p>Las fotos editadas –si se han contratado– llegan como muy tarde al día siguiente del evento; el primer montaje de vídeo, en un plazo de 48 horas. El número de rondas de correcciones depende del paquete: ninguna en el de 2 horas, dos en el de medio día y tres en el de día completo.</p>
 """,
 }
 

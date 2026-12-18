@@ -19,6 +19,28 @@ from i18n import PATHS, HOME_SEO, ES, U, REFS, HR_FILM
 import pages_en, pages_es
 
 LOC = {"en": pages_en, "es": pages_es}
+import pages_extra_loc as XL
+
+
+def apply_extra_loc():
+    """Zusatzabschnitte der Leistungsseiten auf Englisch und Spanisch einfügen (siehe pages_extra_loc.py)."""
+    for lang, mod in LOC.items():
+        for path, x in XL.PAGES.items():
+            p = mod.PAGES[path]
+            h = p["html"]
+            before = x["before"][lang]
+            assert before in h, (lang, path, before)
+            h = h.replace(before, x["mid"][lang] + (XL.RULES[lang] if x["rules"] else "") + XL.REGION[lang] + before, 1)
+            have = [q for q, _ in p.get("faq", [])]
+            new = [XL.F[lang][k] for k in x["faq"] if XL.F[lang][k][0] not in have]
+            p["faq"] = list(p.get("faq", [])) + new
+            items = "".join(f"<h3>{q}</h3>\n<p>{a}</p>\n" for q, a in new)
+            head_ = f"<h2>{XL.FAQ_H[lang]}</h2>"
+            h = h.rstrip() + "\n" + ("" if head_ in h else head_ + "\n") + items + XL.CLIENTS[lang]
+            p["html"] = h
+
+
+apply_extra_loc()
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "docs")
@@ -108,22 +130,28 @@ def loc_page(p, lang):
 
 # Agentur-Look 17.12.2026: kurze Texte für Kopfbereich, Film-Fenster, Empfehlung, Handy-Menü und Buchen-Balken
 LOOK = {
-    "de": {"hero_p": "Foto- und Videopakete zum Festpreis für Messen, Konferenzen und Firmenfeiern im Rhein-Main-Gebiet. Den ersten Schnitt bekommen Sie in 48 Stunden.",
+    "de": {"side_h": "Eventfilm ab 890 €", "side_points": ["Erster Schnitt in 48 Stunden", "Festpreis nach Eventdauer", "40 Fotos für 400 € dazu"], "side_vat": "zzgl. MwSt.",
+           "side_h_firma": "Ihr Projekt besprechen", "film_h": "Der Film zum Projekt", "yt_note": "Ein Klick auf das Video lädt es von YouTube.",
+           "hero_p": "Foto- und Videopakete zum Festpreis für Messen, Konferenzen und Firmenfeiern im Rhein-Main-Gebiet. Den ersten Schnitt bekommen Sie in 48 Stunden.",
            "watch": "Eventfilm ansehen", "rec": "Empfohlen", "menu": "Menü", "close": "Schließen", "from": "Eventfilm ab 890 €", "all_films": "Alle Projekte",
            "more_service": "Mehr über unsere Arbeitsweise", "to_submit": "Zur Anfrage",
-           "why": [("Geliefert in 48 Stunden", "Fotos bekommen Sie spätestens am Folgetag, den ersten Videoschnitt maximal 48 Stunden später."),
+           "why": [("Geliefert in 48 Stunden", "Fotos bekommen Sie spätestens am Folgetag der Veranstaltung, den ersten Videoschnitt maximal 48 Stunden nach dem Event."),
                    ("Festpreis nach Eventdauer", "Uns interessiert nur, wie lange Ihr Event dauert. Die Nutzungsrechte sind inklusive: Nutzen Sie das Material, wie Sie wollen."),
                    ("Wir kennen Ihre Location", "In fast jeder Eventlocation der Region haben wir bereits produziert. Sie müssen keine Fotos schicken und keine Besichtigung organisieren.")]},
-    "en": {"hero_p": "Photo and video packages at fixed prices for trade fairs, conferences and corporate events in the Rhine-Main area. You get the first cut within 48 hours.",
+    "en": {"side_h": "Event film from €890", "side_points": ["First cut within 48 hours", "Fixed price by event length", "Add 40 photos for €400"], "side_vat": "plus VAT",
+           "side_h_firma": "Discuss your project", "film_h": "The film from this project", "yt_note": "Clicking the video loads it from YouTube.",
+           "hero_p": "Photo and video packages at fixed prices for trade fairs, conferences and corporate events in the Rhine-Main area. You get the first cut within 48 hours.",
            "watch": "Watch an event film", "rec": "Recommended", "menu": "Menu", "close": "Close", "from": "Event film from €890", "all_films": "All projects",
            "more_service": "More about how we work", "to_submit": "Go to request",
-           "why": [("Delivered within 48 hours", "You get photos by the next day at the latest and the first video cut no more than 48 hours later."),
+           "why": [("Delivered within 48 hours", "You get photos by the day after the event at the latest and the first video cut no more than 48 hours after the event."),
                    ("Fixed price by event length", "All we need to know is how long your event runs. Usage rights are included: use the material however you like."),
                    ("We know your venue", "We have already produced at almost every event venue in the region. No need to send photos or arrange a site visit.")]},
-    "es": {"hero_p": "Paquetes de foto y vídeo a precio fijo para ferias, conferencias y eventos de empresa en la región Rin-Meno. Recibe el primer montaje en 48 horas.",
+    "es": {"side_h": "Vídeo de evento desde 890 €", "side_points": ["Primer montaje en 48 horas", "Precio fijo según la duración", "40 fotos por 400 € más"], "side_vat": "más IVA",
+           "side_h_firma": "Hablemos de su proyecto", "film_h": "El vídeo del proyecto", "yt_note": "Al hacer clic, el vídeo se carga desde YouTube.",
+           "hero_p": "Paquetes de foto y vídeo a precio fijo para ferias, conferencias y eventos de empresa en la región Rin-Meno. Recibe el primer montaje en 48 horas.",
            "watch": "Ver un vídeo de evento", "rec": "Recomendado", "menu": "Menú", "close": "Cerrar", "from": "Vídeo de evento desde 890 €", "all_films": "Todos los proyectos",
            "more_service": "Más sobre cómo trabajamos", "to_submit": "Ir a la solicitud",
-           "why": [("Entrega en 48 horas", "Recibe las fotos como muy tarde al día siguiente y el primer montaje del vídeo en un máximo de 48 horas."),
+           "why": [("Entrega en 48 horas", "Recibe las fotos como muy tarde al día siguiente del evento y el primer montaje del vídeo en un máximo de 48 horas."),
                    ("Precio fijo según la duración", "Solo necesitamos saber cuánto dura su evento. Los derechos de uso están incluidos: utilice el material como quiera."),
                    ("Conocemos su sede", "Ya hemos producido en casi todos los espacios para eventos de la región. No hace falta enviar fotos ni organizar una visita previa.")]},
 }
@@ -193,7 +221,7 @@ def footer(lang, root):
     conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "close": LOOK[lang]["close"], "to_submit": LOOK[lang]["to_submit"], "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
   <div class="foot-in">
-    <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p>{u['foot_claim']}</p></div>
+    <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p class="slogan">{t['lead2']}</p><p>{u['foot_claim']}</p></div>
     <div><h2>{u['foot_services']}</h2><ul>{services}</ul></div>
     <div><h2>{u['foot_more']}</h2><ul>{more}</ul></div>
     <div data-nosnippet><h2>{u['foot_contact']}</h2><p>Mayorov Media<br>Platz der Einheit 2<br>60327 Frankfurt am Main</p><p><a href="tel:{PHONE}">{PHONE_H}</a><br>{mail_link()}</p></div>
@@ -334,6 +362,10 @@ LEAD_IMG = {  # Kopfbild je Leistungsseite: (Ordner, Datei)
     "/eventfilm-rhein-main/": ("content", "bts-kameramann-gimbal-messehalle-frankfurt.jpg"),
 }
 
+YT_FILM = {"id": "tEWyGkbW-Dk", "title": "Connect the Unconnected: The Heidelberg Multiverse of Urology"}  # Film zum Klinik-Projekt (YouTube, Daniel 17.12.2026)
+# Reihenfolge der Projekte in der Übersicht: Geiger zuerst (Daniel: „der coolste Projektbeitrag"), Medizin-Gipfel zuletzt
+PROJ_FIRST, PROJ_LAST = "/projekte/recruitingfilm-geiger/", "/projekte/konferenz-aufzeichnung-medizin-gipfel/"
+
 REV_PICK_EN = (7, 21, 13)  # englische Bewertungen für die englische und spanische Startseite
 REV_PICK = (9, 17, 7)  # drei aussagekräftige Bewertungen für die Startseite (Rest über den Google-Link)
 
@@ -421,10 +453,16 @@ def home(lang):
   <p class="fine">{t['films_note']}</p>
 </div></section>
 
+<section class="band" id="service"><div class="band-in">
+  <div class="band-head"><h2>{t['lead2']}</h2><p class="head-links"><a href="{root}{lpath(lang, "/eventfilm-frankfurt/").strip("/")}/#arbeitsweise">{lk['more_service']}</a></p></div>
+  <ol class="why">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in lk["why"])}</ol>
+  {cta}
+</div></section>
+
 {leistungen}<section class="band fog" id="preise"><div class="band-in">
   <div class="band-head"><h2>{t['prices_h']}</h2><p class="head-p">{t['prices_intro']}</p></div>
   <div class="pkgs">{pk}</div>
-  <p class="fine"><strong>{t['prices_note']}</strong></p>
+  <p class="addon"><span aria-hidden="true">+</span>{t['prices_note']}</p>
 </div></section>
 
 <section class="band" id="stimmen"><div class="band-in">
@@ -436,12 +474,6 @@ def home(lang):
 {team}<section class="band" id="eindruecke"><div class="band-in">
   <div class="band-head"><h2>{t['gallery_h']}</h2></div>
   <div class="gal mosaic">{gal}</div>
-</div></section>
-
-<section class="band" id="service"><div class="band-in">
-  <div class="band-head"><h2>{t['lead2']}</h2><p class="head-links"><a href="{root}{lpath(lang, "/eventfilm-frankfurt/").strip("/")}/#arbeitsweise">{lk['more_service']}</a></p></div>
-  <ol class="why">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in lk["why"])}</ol>
-  {cta}
 </div></section>
 
 <section class="band fog" id="track"><div class="band-in split">
@@ -732,11 +764,33 @@ def content_page(p0, lang="de"):
     cta_box = (f'<div class="cta-box"><p class="big">{c[0]}</p><p>{c[1]}</p><div class="cta"><a class="btn" href="{link(lang, root, c[3])}">{c[2]}</a>{second}'
                f'<a class="btn ghost" href="tel:{PHONE}">{PHONE_H}</a></div><p class="note">{mail_link()} · <a href="{root}{PATHS[lang]["faq"]}">{ui(lang, "faq")}</a></p></div>')
     author = ui(lang, "author") if p["kind"] in ("projekt", "ratgeber") else ""
-    lead_fig = ""
+    lk = LOOK[lang]
+    if de_path == "/projekte/videodreh-klinik-op/":
+        yt = (f'<button class="vid" type="button" data-yt="{YT_FILM["id"]}" aria-label="{e(ui(lang, "play"))}: {e(YT_FILM["title"])}">'
+              f'<img src="{root}assets/img/video/yt-{YT_FILM["id"]}.jpg" alt="" loading="lazy" width="960" height="540">'
+              f'<span class="play" aria-hidden="true"></span><span class="vt">{e(YT_FILM["title"])}</span></button>')
+        body += f'\n<h2>{lk["film_h"]}</h2>\n<div class="vgrid one">{yt}</div><p class="fine">{lk["yt_note"]}</p>'
+    lead_fig, facts = "", ""
+    if p["kind"] == "projekt":
+        m = re.search(r'<figure class="fig">.*?</figure>', body, re.S)
+        if m:
+            lead_fig = "\n" + m.group(0).replace('class="fig"', 'class="lead-fig"', 1).replace(' loading="lazy"', ' fetchpriority="high"', 1)
+            body = body.replace(m.group(0), "", 1)
+        m = re.search(r'<dl class="facts">.*?</dl>', body, re.S)
+        if m:
+            facts = "\n" + m.group(0)
+            body = body.replace(m.group(0), "", 1)
     if de_path in LEAD_IMG:
         d, fn = LEAD_IMG[de_path]
         lead_fig = f'\n<figure class="lead-fig"><img src="{root}assets/img/{d}/{fn}" alt="{e(p["h1"])}" width="2400" height="1600" fetchpriority="high"></figure>'
-    html_ = f'{crumb}\n<p class="kick">{e(p["kicker"])}</p>\n<h1>{e(p["h1"])}</h1>{lead_fig}\n{body}{tags}{more}\n{cta_box}\n{author}'
+    if (p["cta"] or "event") == "event":
+        side = (f'<aside class="page-side"><p class="side-h">{lk["side_h"]}</p><p class="side-vat">{lk["side_vat"]}</p><ul>{"".join(f"<li>{x}</li>" for x in lk["side_points"])}</ul>'
+                f'<a class="btn" href="{link(lang, root, c[3])}">{c[2]}</a><a class="side-tel" href="tel:{PHONE}">{PHONE_H}</a></aside>')
+    else:
+        side = (f'<aside class="page-side"><p class="side-h">{lk["side_h_firma"]}</p><p>{c[1]}</p>'
+                f'<a class="btn" href="{link(lang, root, c[3])}">{c[2]}</a><a class="side-tel" href="tel:{PHONE}">{PHONE_H}</a></aside>')
+    html_ = (f'{crumb}\n<p class="kick">{e(p["kicker"])}</p>\n<h1>{e(p["h1"])}</h1>{lead_fig}{facts}\n'
+             f'<div class="page-cols"><div class="page-main">{body}{tags}{more}</div>{side}</div>\n{cta_box}\n{author}')
     url = SITE + p["path"]
     alts = {l: lpath(l, de_path) for l in LANGS}
     if p0.get("de_only"):
@@ -780,7 +834,7 @@ def overview(kind, lang="de", extra_cards=""):
     root = "../" * (path.strip("/").count("/") + 1)
     title, h1, intro = ui(lang, key + "_title"), ui(lang, key), ui(lang, key + "_intro")
     cards, n = "", 0
-    for p0 in PAGES:
+    for p0 in sorted(PAGES, key=lambda x: (x["path"] != PROJ_FIRST, x["path"] == PROJ_LAST)):
         if p0["kind"] != kind or not avail(p0, lang):
             continue
         p = loc_page(p0, lang)

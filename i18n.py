@@ -13,16 +13,16 @@ PATHS = {
 # Überschreibt Titel/Beschreibung der Startseiten (SEO-Feinschliff 07.12.2026)
 HOME_SEO = {
  "de": {"title": "Eventfilm & Eventfotograf Frankfurt | Mayorov Media",
-        "desc": "Eventfilm und Eventfotografie in Frankfurt und Rhein-Main: feste Pakete ab 890 €, Fotos am Folgetag, erster Videoschnitt in 48 Stunden.",
+        "desc": "Eventfilm und Eventfotografie in Frankfurt und Rhein-Main: feste Pakete ab 890 €, Fotos am Tag nach dem Event, erster Videoschnitt in 48 Stunden.",
         "sub": "Eventfilm &amp; Eventfotografie in Frankfurt · Messen – Konferenzen – Firmenfeiern"},
  "en": {"title": "Event Videographer & Photographer Frankfurt | Mayorov Media",
-        "desc": "Local event video and photo team in Frankfurt, Germany. Fixed-price packages from €890, photos the next day, first video cut within 48 hours.",
+        "desc": "Local event video and photo team in Frankfurt, Germany. Fixed-price packages from €890, photos the day after the event, first video cut within 48 hours.",
         "sub": "Event video &amp; photography in Frankfurt · Trade fairs – Conferences – Corporate events"},
 }
 
 ES = {
   "title": "Vídeo y fotografía de eventos en Frankfurt | Mayorov Media",
-  "desc": "Vídeo y foto de eventos en Frankfurt (Fráncfort): paquetes con precio fijo desde 890 €, fotos al día siguiente y primer montaje en 48 horas.",
+  "desc": "Vídeo y foto de eventos en Frankfurt (Fráncfort): paquetes con precio fijo desde 890 €, fotos al día siguiente del evento y primer montaje en 48 horas.",
   "nav_label": "Navegación principal", "nav_service": "Servicio", "nav_films": "Vídeos", "nav_prices": "Precios", "nav_reviews": "Opiniones", "nav_contact": "Contacto",
   "imprint": "Aviso legal (DE)", "privacy": "Privacidad (DE)", "cookies": "Ajustes de cookies",
   "btn_contact": "Contacto", "btn_book": "Reservar un paquete", "play": "Reproducir vídeo", "stars": "5 de 5 estrellas",
@@ -38,7 +38,7 @@ ES = {
   "service_h": "Nuestro servicio",
   "service_intro": "¿Organiza una feria? ¿Celebra un congreso o un evento de equipo? ¿Hay algo que celebrar?",
   "service_points": [
-   "Los eventos se suceden a toda velocidad y nadie mira imágenes de hace dos semanas. Por eso recibe los resultados rápido: las fotos, como muy tarde, al día siguiente, y un primer montaje del vídeo en un máximo de 48 horas.",
+   "Los eventos se suceden a toda velocidad y nadie mira imágenes de hace dos semanas. Por eso recibe los resultados rápido: las fotos, como muy tarde, al día siguiente del evento, y un primer montaje del vídeo en un máximo de 48 horas.",
    "El tamaño del equipo depende de su proyecto. El equipo técnico es compacto: no bloqueamos pasillos, pasamos desapercibidos y llegamos rápido a cada momento importante.",
    "Conocemos casi todos los espacios para eventos de la región y ya hemos producido en ellos. Para usted significa que no tiene que enviarnos fotos del lugar ni organizar una visita previa.",
    "Nuestros precios son muy sencillos: solo nos interesa la duración del evento. Con eso sabemos cuánto vamos a grabar y editar.",
@@ -65,7 +65,7 @@ ES = {
     "desc": "Congreso, reunión general de empresa, evento de equipo. Muestre su programa, a la dirección y a sus invitados.",
     "features": ["8 horas de rodaje", "Calidad 4K", "Posproducción", "3 rondas de correcciones", "Música con licencia"]}],
   "prices_note": "Puede añadir 40 fotos a cualquier paquete por 400 € más. Todos los precios sin IVA.",
-  "reviews_h": "Lo que dicen nuestros clientes", "reviews_sub": "opiniones", "reviews_all": "Ver todas las opiniones en Google",
+  "reviews_h": "Lo que dicen nuestros clientes", "reviews_sub": "5,0 en 15 opiniones en Google", "reviews_all": "Ver todas las opiniones en Google",
   "closing_1": "Capturamos los mejores momentos de su evento: de forma profesional, sin complicaciones y con entrega en 48 horas.",
   "closing_q": "¿Qué gana usted?",
   "closing_points": ["Más alcance e interacción en redes sociales.", "Recuerdos que usted y sus invitados pueden compartir.", "Ideas para que su próximo evento sea aún mejor."],
