@@ -843,3 +843,6 @@ html.hell article.k-projekt>.lead-fig img{width:100%;aspect-ratio:2/1;object-fit
 /* Textspalte darf nie breiter werden als der Bildschirm (Fehler am Handy: Text rechts abgeschnitten) */
 .page-main{min-width:0}
 @media(max-width:1000px){html.hell article.prose>.page-cols{grid-template-columns:minmax(0,1fr)}}
+
+.facts-sub{display:block;font-family:inherit;font-stretch:100%;font-weight:400;font-size:.95rem;line-height:1.4;color:var(--muted);margin-top:.35rem}
+html.hell article.prose>.facts dd .facts-sub{font-family:'Source Sans 3',sans-serif;font-stretch:100%;font-weight:400;font-size:.95rem}

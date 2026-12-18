@@ -266,7 +266,7 @@ PAGES["/projekte/recruitingfilm-geiger/"] = {
     "faq": [],
     "html": r"""<p class="intro">Un buen vídeo corporativo no muestra fotos de archivo con los colores de la empresa, sino a las personas que de verdad trabajan allí. Para ello el equipo tiene que sentirse cómodo ante la cámara, y aun así el set debe tener un aspecto profesional.</p>
 <p class="glance"><strong>De un vistazo:</strong> varias localizaciones dentro de la empresa · empleados reales en lugar de actores · iluminación grande y gimbal</p>
-<dl class="facts"><dt>Cliente</dt><dd>Geiger</dd><dt>Alcance</dt><dd>Localizaciones: oficina, almacén, taller, sala de descanso, flota de vehículos</dd><dt>Equipo</dt><dd>Cámara, iluminación, gimbal</dd></dl>
+<dl class="facts"><dt>Cliente</dt><dd>Alois Geiger Söhne, Aschaffenburg<span class="facts-sub">Mayorista de madera, suelos de madera y revestimientos de suelo, desde hace más de 165 años, seis sedes</span></dd><dt>Alcance</dt><dd>Localizaciones: oficina, almacén, taller, sala de descanso, flota de vehículos</dd><dt>Equipo</dt><dd>Dirección, cámara, iluminación, sonido, gimbal, montaje, etalonaje</dd></dl>
 {{FIG:imagefilm-dreh-buero.jpg|Escena en la oficina: fuentes de luz grandes y suaves hacen el espacio luminoso y agradable.}}
 <h3>El vídeo del proyecto</h3>
 <div class="vgrid">{{VID:954359975}}{{VID:954360110}}</div>
@@ -274,7 +274,7 @@ PAGES["/projekte/recruitingfilm-geiger/"] = {
 <div class="vgrid">{{VID:1019813680}}</div>
 <p>Del mismo proyecto proceden la versión horizontal y la versión vertical para logística de almacén.</p>
 <h2>El encargo</h2>
-<p>Geiger quería un vídeo de reclutamiento que mostrara cómo trabaja la empresa: desde el almacén y el taller hasta la oficina y la pausa con los compañeros. El objetivo: atraer candidatas y candidatos para formación profesional, estudios duales y logística de almacén.</p>
+<p>Alois Geiger Söhne GmbH &amp; Co. KG, con sede central en Aschaffenburg, es mayorista de madera, suelos de madera, revestimientos textiles y elásticos y sus accesorios desde hace más de 165 años, con unos 10.000 productos y seis sedes. Geiger quería un vídeo de reclutamiento que mostrara cómo trabaja la empresa: desde el almacén y el taller hasta la oficina y la pausa con los compañeros. El objetivo: atraer candidatas y candidatos para formación profesional, estudios duales y logística de almacén.</p>
 <h2>El reto</h2>
 <p><strong>Personas sin experiencia ante la cámara:</strong> quien se pone por primera vez delante de una cámara con luces y equipo se queda rígido enseguida.</p>
 <p><strong>Muchos lugares:</strong> almacén de gran altura, taller, oficina, sala de descanso, flota de vehículos. Cada lugar tiene una luz distinta y procesos que deben seguir funcionando.</p>
