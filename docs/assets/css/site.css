@@ -832,3 +832,14 @@ html.hell article.prose>.facts dd{grid-row:2;font-family:var(--disp);font-stretc
 html.hell .glance{background:none;border-left:3px solid var(--red);border-radius:0;padding:2px 0 2px 16px;font-size:1.08rem}
 html.hell article.k-projekt>.lead-fig{max-width:1200px;margin:0 0 clamp(20px,3vw,32px)}
 html.hell article.k-projekt>.lead-fig img{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:16px}
+
+/* ===== STUFE 5 (18.12.2026): Vorschau-Clips auf Filmkacheln, Handy-Fehler der Unterseiten ===== */
+.vid video.clip{position:absolute;inset:0 0 auto 0;width:100%;height:auto;aspect-ratio:16/9;border-radius:inherit;object-fit:cover;opacity:0;transition:opacity .3s;pointer-events:none}
+.vid.sq video.clip{aspect-ratio:1/1}
+.vid.live video.clip{opacity:1}
+.vid .play,.vid .vt{z-index:1}
+.vid.live .play{opacity:.0;transition:opacity .3s}
+.vid .play{transition:opacity .3s}
+/* Textspalte darf nie breiter werden als der Bildschirm (Fehler am Handy: Text rechts abgeschnitten) */
+.page-main{min-width:0}
+@media(max-width:1000px){html.hell article.prose>.page-cols{grid-template-columns:minmax(0,1fr)}}

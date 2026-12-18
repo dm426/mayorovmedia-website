@@ -46,7 +46,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "docs")
 DOMAIN = "mayorovmedia.com"
 SITE = "https://" + DOMAIN
-PHONE, PHONE_H = "+4917622662285", "+49 176 22662285"
+PHONE, PHONE_H = "+4917622662285", "+49 176 2266 2285"
 TODAY = datetime.date.today().isoformat()
 LANGS = ["de", "en", "es"]
 e = html.escape
@@ -269,11 +269,13 @@ def write(rel, text):
 
 # ---------- Bausteine ----------
 def video_tile(vid, title, root, play, h="", sq=False):
+    clip = (f' data-clip="{root}assets/video/vorschau/{vid}.mp4"'
+            if os.path.exists(os.path.join(HERE, "static", "video", "vorschau", f"{vid}.mp4")) else "")
     if sq:
-        return (f'<button class="vid sq" type="button" data-vimeo="{vid}" data-h="{h}" aria-label="{e(play)}: {e(title)}">'
+        return (f'<button class="vid sq" type="button" data-vimeo="{vid}" data-h="{h}"{clip} aria-label="{e(play)}: {e(title)}">'
                 f'<img src="{root}assets/img/video/{vid}.jpg" alt="" loading="lazy" width="960" height="960">'
                 f'<span class="play" aria-hidden="true"></span><span class="vt">{e(title)}</span></button>')
-    return (f'<button class="vid" type="button" data-vimeo="{vid}" data-h="{h}" aria-label="{e(play)}: {e(title)}">'
+    return (f'<button class="vid" type="button" data-vimeo="{vid}" data-h="{h}"{clip} aria-label="{e(play)}: {e(title)}">'
             f'<img src="{root}assets/img/video/{vid}.jpg" alt="" loading="lazy" width="960" height="540">'
             f'<span class="play" aria-hidden="true"></span><span class="vt">{e(title)}</span></button>')
 
