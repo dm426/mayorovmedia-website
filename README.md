@@ -158,3 +158,8 @@ Dritte Bewertung des Webdesign-Agenten: Schnitt 4,9 → 6,9 → 7,7 (Startseite 
 - Daniel: Die Abschnitte „Unser Service" und „Unser Mehrwert" (Eventfilm-Seite, Anker `#arbeitsweise`) sind die stärksten Inhalte der Website.
 - In jedem Punkt ist die Kernaussage mit `<strong>` umschlossen (`service_points`/`value_points` in `content.py` DE/EN und `i18n.py` ES). Die Listen tragen `class="kern"`; das CSS am Ende von `site.css` hinterlegt die Kernaussagen fett und wie mit einem Textmarker in Markenrot.
 - **Regel:** Neue oder geänderte Punkte in diesen beiden Abschnitten bekommen wieder genau eine markierte Kernaussage, in allen drei Sprachen.
+
+## Stand 18.12.2026 (spätnachmittags): Arbeitsweise stärker verlinkt, Filmraster gerade
+- **Startseite:** „Mehr über unsere Arbeitsweise“ ist kein kleiner Textlink mehr, sondern ein Knopf zwischen „Paket buchen“ und „Kontakt“ im Band „Gutes Handwerk statt Künstlerattitüde.“ (Daniels Vorschlag 2).
+- **Fußzeile:** Der Slogan „Gutes Handwerk statt Künstlerattitüde.“ ist auf jeder Seite ein Link mit Pfeil auf `/eventfilm-frankfurt/#arbeitsweise` (in EN/ES auf die jeweilige Sprachfassung). Adresse kommt aus `arbeitsweise_href()` in `build.py` (Vorschlag 5).
+- **Filmraster:** Die Kacheln (`<button class="vid">`) stehen jetzt oben bündig (`.vgrid>.vid{align-self:start}`). Vorher rutschte die rechte Kachel nach unten, wenn die Bildunterschrift links zweizeilig war. **Regel:** Nach Änderungen an Filmtiteln Raster am Rechner ansehen.
