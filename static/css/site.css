@@ -773,6 +773,9 @@ html.hell .band .team-top .intro{font-size:1.2rem;color:var(--muted);font-weight
 html.hell article.prose>.lead-fig{max-width:1200px;margin:0 0 clamp(26px,4vw,48px)}
 .lead-fig img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 38%;border-radius:16px}
 @media(max-width:700px){.lead-fig img{aspect-ratio:3/2}}
+/* Kopfbild ungeschnitten zeigen (Daniel, 18.12.2026: Enten und Kran sichtbar), Höhe auf das Fenster begrenzt */
+html.hell article.prose>.lead-fig.ganz{max-width:min(1200px,max(480px,96vh))}
+.lead-fig.ganz img{height:auto;aspect-ratio:3/2}
 
 /* --- Korrekturen nach der dritten Bewertung (17.12.2026) */
 /* Kopfbereich: Motiv weiter nach links, Text beginnt später; unter 1200 px Foto oben, Text darunter */

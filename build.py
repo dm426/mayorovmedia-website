@@ -366,7 +366,7 @@ TEAM_PICS = [  # (Datei, Breite, Höhe, Bildtext de, en, es)
     ("team-delorean-museum-fuer-kommunikation.jpg", 1800, 1200, "Beim Dreh zur Ausstellung „Back to Future“ im Museum für Kommunikation Frankfurt.", "On the shoot for the exhibition “Back to Future” at the Museum für Kommunikation Frankfurt.", "En el rodaje de la exposición «Back to Future» en el Museum für Kommunikation de Fráncfort."),
 ]
 LEAD_IMG = {  # Kopfbild je Leistungsseite: (Ordner, Datei)
-    "/eventfilm-frankfurt/": ("gallery", "brand-usa-sommerfest-rooftop.jpg"),
+    "/eventfilm-frankfurt/": ("content", "eventfilm-rooftop-sommerfest.jpg"),
     "/konferenz-video-frankfurt/": ("content", "konferenz-hauptkamera-kontrollmonitor.jpg"),
     "/eventfotograf-frankfurt/": ("gallery", "investmentkonferenz-steigenberger.jpg"),
     "/imagefilm-frankfurt/": ("content", "interview-set-lager-kontrollmonitor.jpg"),
@@ -859,7 +859,7 @@ def content_page(p0, lang="de"):
             body = body.replace(m.group(0), "", 1)
     if de_path in LEAD_IMG:
         d, fn = LEAD_IMG[de_path]
-        lead_fig = f'\n<figure class="lead-fig"><img src="{root}assets/img/{d}/{fn}" alt="{e(p["h1"])}" width="2400" height="1600" fetchpriority="high"></figure>'
+        lead_fig = f'\n<figure class="lead-fig{" ganz" if fn == "eventfilm-rooftop-sommerfest.jpg" else ""}"><img src="{root}assets/img/{d}/{fn}" alt="{e(p["h1"])}" width="2400" height="1600" fetchpriority="high"></figure>'
     if (p["cta"] or "event") == "event":
         side = (f'<aside class="page-side"><p class="side-h">{lk["side_h"]}</p><p class="side-vat">{lk["side_vat"]}</p><ul>{"".join(f"<li>{x}</li>" for x in lk["side_points"])}</ul>'
                 f'<a class="btn" href="{link(lang, root, c[3])}">{c[2]}</a><a class="side-tel" href="tel:{PHONE}">{PHONE_H}</a></aside>')
