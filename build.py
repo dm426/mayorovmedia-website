@@ -738,8 +738,8 @@ def content_page(p0, lang="de"):
         body = body.replace(f"<h2>{h2s[1]}</h2>", f'{bts_block(lang, root, with_video=False, n=3)}\n<h2>{h2s[1]}</h2>', 1)
     if de_path == "/eventfilm-frankfurt/":
         tt = T[lang]
-        body += (f'\n<h2 id="arbeitsweise">{tt["service_h"]}</h2>\n<p>{tt["lead"]}</p>\n<ul>{"".join(f"<li>{x}</li>" for x in tt["service_points"])}</ul>'
-                 f'\n<h2>{tt["value_h"]}</h2>\n<ul>{"".join(f"<li>{x}</li>" for x in tt["value_points"])}</ul>')
+        body += (f'\n<h2 id="arbeitsweise">{tt["service_h"]}</h2>\n<p>{tt["lead"]}</p>\n<ul class="kern">{"".join(f"<li>{x}</li>" for x in tt["service_points"])}</ul>'
+                 f'\n<h2>{tt["value_h"]}</h2>\n<ul class="kern">{"".join(f"<li>{x}</li>" for x in tt["value_points"])}</ul>')
     # Abläufe „1. … 2. …" als nummerierte Schritte statt Punkt plus Ziffer
     body = re.sub(r"<ul>(<li><strong>1\. .*?)</ul>", lambda m: '<ol class="steps">' + re.sub(r":</strong>", "</strong>", re.sub(r"<li><strong>\d+\. ", "<li><strong>", m.group(1))) + "</ol>", body, flags=re.S)
     if p["kind"] == "leistung" and p["cta"] == "event":

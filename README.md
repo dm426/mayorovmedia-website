@@ -153,3 +153,8 @@ Dritte Bewertung des Webdesign-Agenten: Schnitt 4,9 → 6,9 → 7,7 (Startseite 
 - **Regeln für die Auswahl der Ausschnitte:** keine Kinder, keine erkennbaren Personen als Hauptmotiv, keine großen Kundenlogos, keine eingebrannten Untertitel (beim CommerzReal-Film ist der untere Bildrand deshalb abgeschnitten). Gewählt: Boote auf dem See, Wunderkerzen, Skyline bei Nacht, Festhalle mit Deko, Stadion/Torwart, Konferenzsaal in der Totalen.
 - **Fehler am Handy behoben** (aus der vierten Bewertung): Auf Leistungsseiten und im Kosten-Ratgeber war der Text rechts abgeschnitten, weil die Textspalte breiter als der Bildschirm wurde. Regel: Spalten in einem Raster immer mit `minmax(0,1fr)` bzw. `min-width:0` anlegen und jede neue Unterseite am Handy (390 px) prüfen.
 - Telefonnummer wird überall als „+49 176 2266 2285“ geschrieben.
+
+## Stand 18.12.2026 (nachmittags): Kernaussagen auf der Eventfilm-Seite markiert
+- Daniel: Die Abschnitte „Unser Service" und „Unser Mehrwert" (Eventfilm-Seite, Anker `#arbeitsweise`) sind die stärksten Inhalte der Website.
+- In jedem Punkt ist die Kernaussage mit `<strong>` umschlossen (`service_points`/`value_points` in `content.py` DE/EN und `i18n.py` ES). Die Listen tragen `class="kern"`; das CSS am Ende von `site.css` hinterlegt die Kernaussagen fett und wie mit einem Textmarker in Markenrot.
+- **Regel:** Neue oder geänderte Punkte in diesen beiden Abschnitten bekommen wieder genau eine markierte Kernaussage, in allen drei Sprachen.
