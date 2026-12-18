@@ -16,6 +16,7 @@ Diese Datei ist die gültige Anleitung für jeden Lauf. Daniels Korrekturen werd
 - **Sprache:** Deutsch, Sie-Form (wie die ganze Website), sachlich, konkret, kein Verkaufston, keine Superlative. Kurze Absätze, Zwischenüberschriften (`<h2>`).
 - **Preise und Zusagen** nur so, wie sie auf der Startseite stehen (Pakete 890 / 1.490 / 1.990 € zzgl. MwSt., Fotos +400 €). Keine neuen Aufpreise, Lieferzeiten oder Leistungen versprechen.
 - **Fotos:** keine Patienten, keine OP-Monitore mit lesbaren Daten; groß lesbare fremde Logos oder Veranstaltungstitel lieber vermeiden. Fotos mit erkennbaren Personen aus Klinik, OP, Geiger, Mainufer sind von Daniel freigegeben (08.12.2026).
+- **Bildqualität** (Korrektur Daniel, 18.12.2026, zum Teamfoto im Interview-Licht-Beitrag): keine beiläufigen Handy-Schnappschüsse vom Team und keine Fotos, in denen etwas verpixelt oder unscharf gemacht werden müsste – dann ein anderes Foto nehmen. Bevorzugt scharfe, professionell aufgenommene Fotos, die das Thema des Absatzes direkt zeigen (z. B. Ordner „Geiger Werbefilmdreh/BtS“). Vor der Auswahl prüfen, ob das Motiv schon irgendwo auf der Website steht.
 
 ## 3. Themen-Vorrat (Reihenfolge frei, nichts doppelt – Protokoll prüfen)
 Wechsel zwischen **Praxis** (ein Dreh, ein Ablauf, ein Blick hinter die Kulissen) und **Fachwissen** (Tipps für Veranstalter und Unternehmen).
