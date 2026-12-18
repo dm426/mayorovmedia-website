@@ -187,6 +187,30 @@ LEGAL = {
 }
 
 POSTS = [
+ {"slug": "interview-licht-seitlich", "date": "2026-12-18", "date_h": "18.12.2026",
+  "title": "Interview-Licht: Warum wir selten frontal beleuchten",
+  "teaser": "Licht schräg von vorn statt direkt ins Gesicht: wie wir Interviews ausleuchten und was Sie bei der Raumwahl beachten können.",
+  "image": "interview-licht-kontrollmonitor.jpg", "image_alt": "Kontrollmonitor an der Kamera zeigt ein Sitzinterview mit seitlichem Licht, im Hintergrund ein gerahmtes Porträt an einer Holzwand",
+  "html": """<p>Eine Lampe neben die Kamera stellen, einschalten, fertig: So lässt sich ein Gesicht hell machen. Gut sieht es selten aus. Licht, das genau aus der Richtung der Kamera kommt, nimmt dem Gesicht die Form. In einem Interview, in dem das Gesicht oft minutenlang das Hauptmotiv ist, fällt das besonders auf. Deshalb kommt unser wichtigstes Licht fast immer schräg von vorn.</p>
+<h2>Was frontales Licht mit einem Gesicht macht</h2>
+<p>Räumlich wirkt ein Gesicht durch den Übergang von hell zu dunkel: an der Nase, an den Wangen, am Kinn. Kommt das Licht frontal, verschwinden diese Übergänge, und das Bild wirkt flach, ähnlich wie bei einem Foto mit direktem Blitz. Dazu kommen praktische Nachteile: Die Person schaut in die Richtung der Lampe und blinzelt eher, in Brillengläsern spiegelt sich die Leuchte leichter, und ein Schatten kann direkt auf die Wand dahinter fallen.</p>
+<h2>Unser Aufbau: drei Lichter mit klaren Aufgaben</h2>
+<p>Für ein Sitzinterview arbeiten wir im Standard mit drei Lichtern:</p>
+<ul><li><strong>Das Hauptlicht</strong> kommt weich und schräg von vorn. Es formt das Gesicht.</li><li><strong>Die Aufhellung</strong> ist deutlich schwächer. Sie sorgt dafür, dass die Schattenseite nicht zuläuft.</li><li><strong>Das Kantenlicht</strong> kommt von hinten. Es trennt Haare und Schultern vom Hintergrund.</li></ul>
+<p>Weich wird Licht, wenn die leuchtende Fläche groß ist, zum Beispiel durch einen Diffusor oder hellen Stoff vor der Lampe. Die Person sitzt außerdem zwei bis drei Meter vor dem Hintergrund, damit dieser in der Unschärfe liegt. Eine Skizze des ganzen Aufbaus mit zwei Kameras finden Sie im Ratgeber <a href="{{ROOT}}ratgeber/interview-video-unternehmen/">„Interview-Video fürs Unternehmen“</a>.</p>
+<figure><img src="{{ROOT}}assets/img/gallery/interview-licht-team-am-set.jpg" alt="Zwei Teammitglieder neben Kamera und Kontrollmonitor bei einem Interviewdreh, rechts heller Stoff" loading="lazy" width="1200" height="800"><figcaption>Interviewdreh: Auf dem kleinen Monitor prüfen wir Bild und Licht, über Kopfhörer den Ton.</figcaption></figure>
+<h2>Wie dunkel darf die Schattenseite sein?</h2>
+<p>Das hängt davon ab, was der Film erzählen soll. Für ein Recruitingvideo passt meist ein helles, freundliches Bild mit wenig Schatten. Ein ruhiges Gespräch über ein ernstes oder historisches Thema verträgt mehr Kontrast.</p>
+<p>Das Titelbild zeigt so einen Fall: ein Sitzinterview für einen Wissenschaftsfilm über Paul Ehrlich. Wir haben es bewusst dunkler gestaltet, mit seitlichem Licht und dem Porträt an der Wand als Bezug zum Thema. Wie der Dreh ablief, lesen Sie im <a href="{{ROOT}}projekte/interviewfilm-frankfurt-mainufer/">Fallbeispiel „Interviewfilm am Mainufer“</a>.</p>
+<h2>Wenn kein Platz für Stative ist</h2>
+<p>Nicht jede Szene lässt sich ausleuchten wie ein Sitzinterview. Wenn sich Menschen bewegen oder der Raum eng ist, stehen Lichtstative schnell im Weg oder im Bild. Dann hilft eine leichte LED-Röhre, die jemand aus dem Team in der Hand hält. Sie lässt sich mitführen und kommt trotzdem von der Seite oder von oben statt aus der Kamerarichtung.</p>
+<figure><img src="{{ROOT}}assets/img/gallery/interview-licht-led-roehre.jpg" alt="Teammitglied hält eine LED-Röhre über Kopf, im Hintergrund zwei Klinikmitarbeitende im Gespräch, rechts eine Kamera auf dem Gimbal" loading="lazy" width="1200" height="800"><figcaption>Dreh in einer Klinik: Die LED-Röhre wird von Hand geführt, die Kamera läuft auf dem Gimbal.</figcaption></figure>
+<h2>Was Sie bei der Raumwahl beachten können</h2>
+<p>Um das Licht kümmern wir uns. Mit dem passenden Raum machen Sie es aber allen leichter:</p>
+<ul><li><strong>Tiefe vor Größe:</strong> Wichtig ist, dass die Person nicht direkt vor der Wand sitzen muss.</li><li><strong>Fenster zur Seite:</strong> Ein Fenster im Rücken macht das Gesicht dunkel, ein seitliches Fenster kann als Lichtquelle helfen.</li><li><strong>Jalousien oder Vorhänge:</strong> Wechseln draußen Sonne und Wolken, verändert sich sonst das Bild mitten im Satz.</li><li><strong>Deckenlicht schaltbar:</strong> Licht von oben wirft Schatten unter die Augen. Gut, wenn man es ausschalten kann.</li><li><strong>Zeit für den Aufbau:</strong> Das Licht sollte stehen, bevor Ihre Gesprächspartner den Raum betreten.</li></ul>
+<p>Der letzte Punkt hilft auch den Menschen vor der Kamera: Wer in einen fertigen Aufbau kommt, kann sich auf das Gespräch konzentrieren.</p>
+<h2>Kurz gesagt</h2>
+<p>Gutes Interview-Licht fällt nicht auf. Man sieht nur ein Gesicht, dem man gern zuhört. Mehr über Imagefilme, Recruitingvideos und Interviewfilme lesen Sie auf der Seite <a href="{{ROOT}}imagefilm-frankfurt/">Imagefilm Frankfurt</a>. Die Pakete mit festen Preisen finden Sie <a href="{{ROOT}}#preise">auf der Startseite</a>.</p>"""},
  {"slug": "gimbal-stativ-handkamera", "date": "2026-12-15", "date_h": "15.12.2026",
   "title": "Gimbal, Stativ, Handkamera: Welches Werkzeug wofür?",
   "teaser": "Stativ für Reden, Handkamera fürs Gedränge, Gimbal für Bewegung: Wann wir bei Events in Frankfurt welches Werkzeug einsetzen und warum.",
