@@ -24,6 +24,48 @@
     }
   }
 
+  // ---- Vorschau-Clips auf Filmkacheln: stumm, lokal, erst bei Bedarf laden.
+  // Rechner: beim Überfahren. Handy: die Kachel in der Bildmitte. Nicht im Datensparmodus / bei reduzierter Bewegung.
+  (function () {
+    var tiles = document.querySelectorAll('.vid[data-clip]');
+    if (!tiles.length) return;
+    var cn = navigator.connection || {};
+    var mm = window.matchMedia || function () { return { matches: false }; };
+    if (cn.saveData || /(^|-)[23]g$/.test(cn.effectiveType || '') || mm('(prefers-reduced-motion: reduce)').matches) return;
+    var start = function (b) {
+      var v = b.querySelector('video.clip');
+      if (!v) {
+        v = document.createElement('video');
+        v.className = 'clip'; v.muted = true; v.loop = true; v.playsInline = true;
+        v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true');
+        v.preload = 'auto'; v.src = b.dataset.clip;
+        v.addEventListener('playing', function () { if (b._on) b.classList.add('live'); });
+        b.insertBefore(v, b.querySelector('.play'));
+      }
+      var im = b.querySelector('img');
+      if (im && im.offsetHeight) { v.style.height = im.offsetHeight + 'px'; v.style.aspectRatio = 'auto'; }
+      b._on = true;
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    };
+    var stop = function (b) {
+      b._on = false; b.classList.remove('live');
+      var v = b.querySelector('video.clip'); if (v) v.pause();
+    };
+    if (mm('(hover: hover) and (pointer: fine)').matches) {
+      tiles.forEach(function (b) {
+        b.addEventListener('pointerenter', function () { start(b); });
+        b.addEventListener('pointerleave', function () { stop(b); });
+        b.addEventListener('focus', function () { start(b); });
+        b.addEventListener('blur', function () { stop(b); });
+      });
+    } else if ('IntersectionObserver' in window) {
+      var io2 = new IntersectionObserver(function (es) {
+        es.forEach(function (en) { if (en.isIntersecting) start(en.target); else stop(en.target); });
+      }, { rootMargin: '-42% 0px -42% 0px' });
+      tiles.forEach(function (b) { io2.observe(b); });
+    }
+  })();
+
   // ---- Videos: erst beim Klick von Vimeo laden (Datenschutz + Ladezeit) – groß in einem Fenster über der Seite
   var lb = null, lbFrame, lbTitle, lbIn, lastTrigger;
   var openFilm = function (b) {
