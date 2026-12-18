@@ -169,3 +169,4 @@ Dritte Bewertung des Webdesign-Agenten: Schnitt 4,9 → 6,9 → 7,7 (Startseite 
 - **Spanisch:** Stadtname einheitlich „Fráncfort" (Daniel, 18.12.2026) – geschieht automatisch beim Schreiben aller Seiten unter `es/`. Eigennamen (Messe Frankfurt, Flughafen Frankfurt, Museum für Kommunikation Frankfurt) und die Postanschrift bleiben deutsch. Anrede immer „usted" (Sie-Form), nie „tú".
 - Doppelte Überschrift auf der englischen und spanischen Eventfilm-Seite behoben (`VALUE_H2`).
 - Startseite: Abstand vor „Leistungen" und unter „Eindrücke" halbiert. Projektseiten am Handy: Faktenzeile kompakt (Bezeichnung links, Wert rechts).
+- **Kopfbild „Eventfilm Frankfurt“** (Dachterrasse, zwei gut erkennbare Gäste): von Daniel am 18.12.2026 freigegeben („ja, kann bleiben“) – nicht erneut nachfragen.
