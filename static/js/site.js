@@ -41,8 +41,9 @@
     lastTrigger = b;
     var label = b.getAttribute('aria-label') || 'Video';
     var f = document.createElement('iframe');
-    f.src = 'https://player.vimeo.com/video/' + b.dataset.vimeo + '?dnt=1&autoplay=1' + (b.dataset.h ? '&h=' + b.dataset.h : '');
-    f.allow = 'autoplay; fullscreen; picture-in-picture';
+    f.src = b.dataset.yt ? 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0'
+      : 'https://player.vimeo.com/video/' + b.dataset.vimeo + '?dnt=1&autoplay=1' + (b.dataset.h ? '&h=' + b.dataset.h : '');
+    f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
     f.allowFullscreen = true;
     f.title = label;
     lbIn.classList.toggle('sq', b.classList.contains('sq'));
@@ -50,7 +51,7 @@
     lbFrame.innerHTML = ''; lbFrame.appendChild(f);
     if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
   };
-  document.querySelectorAll('[data-vimeo]').forEach(function (b) {
+  document.querySelectorAll('[data-vimeo], [data-yt]').forEach(function (b) {
     b.addEventListener('click', function () { openFilm(b); });
   });
 

@@ -126,3 +126,23 @@ Dritte Bewertung des Webdesign-Agenten: Schnitt 4,9 → 6,9 → 7,7 (Startseite 
 - **Buchen-Balken am Handy** erscheint erst, wenn der Kopfbereich aus dem Bild ist (verdeckte vorher die Kennzahlen).
 - Leistungsseite Eventfilm hat ein anderes Kopfbild als die Startseite; Sprachumschalter am Handy größer; Abstand unter „So arbeiten wir".
 - **Offen laut Agent (nach Wirkung):** Unterseiten gliedern (Kopfbild randlos, Randspalte mit Preis und Knopf, eine rechte Kante, Faktenzeile statt zwei grauer Kästen auf Projektseiten); Vorschau-Clips auf den Filmkacheln (braucht die Filme als Datei); bessere Titelbilder für Medizin-Gipfel und Klinik (braucht Material); weitere scharfe Fotos für Kopfbilder; Zahl der Google-Bewertungen in der Bewertungszeile.
+
+## Stand 18.12.2026: Stufe 4 – Daniels Textkorrekturen, Slogan, Unterseiten, Sprachstand
+**Feste Regeln aus Daniels Korrekturen (17./18.12.2026):**
+- **Keine Fachwörter, die Kunden nicht kennen** („Totale", „Shotlist", „lange Brennweite" sind ersetzt). Vor dem Veröffentlichen neuer Texte darauf prüfen.
+- **Zeitangaben eindeutig:** nie „am Tag danach" oder „am Folgetag" ohne Bezug – immer „am Folgetag der Veranstaltung" bzw. „am Tag nach dem Event".
+- **Arbeitssprachen: Deutsch und Englisch** (nicht mehr Spanisch). Die spanische Sprachfassung der Website bleibt bestehen.
+- Der Satz „Nichts, was Sie nicht abgenommen haben, wird veröffentlicht." steht nicht mehr unter „Was in jedem Paket gilt". (Ähnlich formuliert steht die Aussage noch in den Fragen „Können wir Aufnahmen entfernen lassen?" und „Wer sieht den Film vor der Veröffentlichung?" – Daniel ist informiert.)
+- **Slogan „Gutes Handwerk statt Künstlerattitüde."** (Daniel: beschreibt den Fokus): Überschrift über den drei Gründen direkt nach den Eventfilmen und in der Fußzeile jeder Seite (`t['lead2']`).
+- **Projekte:** Die Geiger-Produktion steht immer zuerst und groß (`PROJ_FIRST`), der Medizin-Gipfel zuletzt (`PROJ_LAST`). Die Reihenfolge ändert sich nicht von selbst. Der IME-Film ist von der Medizin-Gipfel-Seite entfernt (kommt an anderer Stelle vor).
+- **Bewertungen:** 15 Google-Bewertungen (Angabe von Daniel, 17.12.2026; per Websuche nicht nachprüfbar). Steht in der Bewertungszeile der Startseite und auf den Leistungsseiten (drei Sprachen). Bei neuen Bewertungen beide Stellen ändern.
+- Das Dachterrassen-Foto mit „USA" ist nicht eingebaut (Vermerk von Jens Braune im Bild; nur ohne Vermerk erlaubt, nicht wegschneiden).
+
+**Neu gebaut:**
+- **Abschnittskopf:** Der kurze Satz steht direkt unter dem Titel (vorher weit rechts, Daniel: „sieht nicht gut aus"). Foto-Zusatz bei den Preisen als eigene Zeile mit Pluszeichen (`.addon`).
+- **Unterseiten:** Text links, rechts eine mitlaufende dunkle Randspalte mit Preis ab 890 €, drei Fakten, „Paket buchen" und Telefon (`.page-cols`, `.page-side`; Texte in `LOOK`). Projektseiten: Bild groß direkt unter dem Titel, Fakten als Zeile darunter.
+- **Film zum Klinik-Projekt** von YouTube (`YT_FILM`), Laden erst nach Klick über youtube-nocookie.com; im Datenschutztext ergänzt (Abschnitt „Vimeo und YouTube"). Kacheln mit `data-yt` öffnen das Film-Fenster wie die Vimeo-Kacheln.
+- **Englisch und Spanisch auf dem Stand der deutschen Leistungsseiten:** Die deutschen Leistungsseiten waren seit 08.–10.12.2026 rund viermal so lang wie die englischen und spanischen. Die fehlenden Abschnitte, Regeln, Einsatzgebiet, Referenzliste und Fragen stehen jetzt übersetzt in `pages_extra_loc.py` und werden von `build.py` eingefügt. **Regel:** Wer einen dieser Abschnitte auf Deutsch ändert, ändert `pages_extra_loc.py` mit.
+- Weiterhin nur auf Deutsch (gewollt): Blog, die Seiten „Videograf in Frankfurt" und „Eventfilm im Rhein-Main-Gebiet", die Hashtags unter den Artikeln.
+
+**Nicht gelungen:** Vorschau-Clips für die Filmkacheln. Die Vimeo-Filme lassen sich von der Arbeitsumgebung aus nicht herunterladen (Vimeo verlangt eine Anmeldung). Lösung: Daniel lädt die sechs Filme der Startseite in sein Vimeo-Konto eingeloggt herunter oder legt die Dateien in einen freigegebenen Ordner; dann je 3–5 Sekunden stumm schneiden (ca. 640 px, 300–500 KB) und beim Überfahren der Kachel abspielen.

@@ -793,3 +793,42 @@ html.hell .hero h1{font-size:clamp(2.2rem,3.6vw,3.4rem)}
 @media(max-width:700px){.hero-pic{aspect-ratio:4/3}.hero-pic img{object-position:40% 40%}}
 html.hell .team-top h2{margin-bottom:1.2rem}
 @media(max-width:900px){html.hell .langs a{min-width:38px;min-height:44px;display:grid;place-items:center;padding:0 6px}}
+
+/* =====================================================================
+   AGENTUR-LOOK STUFE 4 (18.12.2026)
+   ===================================================================== */
+/* Abschnittskopf: der kurze Satz steht direkt unter dem Titel (vorher weit rechts) */
+.band-head{grid-template-columns:1fr;gap:16px}
+.band-head:has(.head-links),.band-head:has(.g){grid-template-columns:minmax(0,1fr) auto;gap:14px 40px}
+.head-p{justify-self:start;max-width:38em;font-size:1.2rem}
+@media(max-width:760px){.band-head:has(.head-links),.band-head:has(.g){grid-template-columns:1fr}}
+/* Slogan */
+.foot .slogan{font-family:var(--disp);font-stretch:112%;font-weight:650;font-size:1.12rem;line-height:1.25;color:#fff;margin:0 0 .6rem}
+#service h2{font-size:clamp(2.1rem,5vw,3.9rem);max-width:13em}
+/* Foto-Zusatz bei den Preisen als eigene Zeile */
+.addon{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 24px;margin:clamp(14px,1.6vw,22px) 0 0;font-size:1.08rem;font-weight:600}
+.addon span{flex:none;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:1.4rem;font-weight:500;line-height:1}
+/* Unterseiten: Text + mitlaufende Randspalte, eine rechte Kante */
+html.hell article.prose>.page-cols{max-width:1200px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(36px,6vw,88px);align-items:start}
+.page-main>:first-child{margin-top:0}
+.page-main .fig,.page-main .figs,.page-main .vgrid,.page-main .gal,.page-main .tblwrap,.page-main ol.steps{max-width:none}
+.page-side{position:sticky;top:104px;background:var(--kino);color:#fff;border-radius:18px;padding:28px 26px;--muted:#bdbdc8}
+.page-side .side-h{font-family:var(--disp);font-stretch:112%;font-weight:700;font-size:1.45rem;line-height:1.12;letter-spacing:-.015em;margin:0 0 .3rem}
+.page-side .side-vat{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
+.page-side p{color:var(--muted);font-size:1rem;margin:0 0 1.2rem}
+html.hell .prose .page-side ul{list-style:none;padding:0;margin:0 0 1.4rem}
+html.hell .prose .page-side li{padding:.6em 0 .6em 1.5em;border-top:1px solid #33333d;margin:0;position:relative;font-size:1rem}
+.page-side li::before{content:"";position:absolute;left:2px;top:1.02em;width:.55em;height:.55em;border-radius:50%;background:var(--red)}
+.page-side .btn{display:block;width:100%}
+html.hell .prose .page-side a.side-tel{display:block;text-align:center;margin-top:14px;color:#fff;font-weight:650;text-decoration:none}
+@media(max-width:1000px){html.hell article.prose>.page-cols{grid-template-columns:1fr}.page-side{position:static;order:-1;display:none}}
+html.hell .prose ol.steps{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+/* Projektseiten: Bild groß nach oben, Fakten als Zeile, „Auf einen Blick" ohne Kasten */
+html.hell article.prose>.lead-fig figcaption{color:var(--muted);font-size:.92rem;margin-top:.5rem}
+html.hell article.prose>.facts{max-width:1200px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,48px);background:none;border-radius:0;padding:0;margin:0 0 clamp(28px,4vw,48px)}
+html.hell article.prose>.facts dt{grid-row:1;border-top:2px solid var(--text);padding-top:12px;color:var(--muted);font-weight:600;font-size:.95rem}
+html.hell article.prose>.facts dd{grid-row:2;font-family:var(--disp);font-stretch:112%;font-weight:650;font-size:1.15rem;line-height:1.25;margin:.2rem 0 0}
+@media(max-width:700px){html.hell article.prose>.facts{grid-template-columns:1fr}html.hell article.prose>.facts dt{grid-row:auto}html.hell article.prose>.facts dd{grid-row:auto;margin-bottom:1rem}}
+html.hell .glance{background:none;border-left:3px solid var(--red);border-radius:0;padding:2px 0 2px 16px;font-size:1.08rem}
+html.hell article.k-projekt>.lead-fig{max-width:1200px;margin:0 0 clamp(20px,3vw,32px)}
+html.hell article.k-projekt>.lead-fig img{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:16px}

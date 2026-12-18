@@ -54,7 +54,7 @@ T = {
   "service_h": "Unser Service",
   "service_intro": "Sie organisieren eine Messe? Sie halten eine Konferenz oder ein Teamevent? Es gibt etwas zu feiern?",
   "service_points": [
-   "Bei Events jagt heutzutage das eine das nächste und niemand schaut sich Bilder von vor zwei Wochen an. Selbstverständlich bekommen Sie die Ergebnisse schnell geliefert – Fotos spätestens am Folgetag, einen Videorohschnitt maximal 48 Stunden später.",
+   "Bei Events jagt heutzutage das eine das nächste und niemand schaut sich Bilder von vor zwei Wochen an. Selbstverständlich bekommen Sie die Ergebnisse schnell geliefert – Fotos spätestens am Folgetag der Veranstaltung, einen ersten Videoschnitt maximal 48 Stunden nach dem Event.",
    "Wie groß das Team ist, richtet sich nach Ihrem Projekt. Das Equipment ist kompakt – dadurch versperren wir keine Wege, sind unauffällig und schnell bei jedem Highlight.",
    "Wir kennen fast jede Eventlocation der Region, haben dort bereits produziert. Das bedeutet für Sie: Sie müssen uns keine Fotos der Location schicken und keine Vorab-Besichtigung organisieren.",
    "Wir sind extrem einfach in der Preisgestaltung – uns interessiert lediglich die Eventdauer, daraus können wir gut ableiten, wie viel wir produzieren werden und nachbearbeiten müssen.",
@@ -81,7 +81,7 @@ T = {
     "desc": "Konferenz, Townhall-Meeting, Teamevent. Zeigen Sie Ihr ausgefallenes Programm, Geschäftsführung und Gäste.",
     "features": ["8 Std. Dreh", "4K-Qualität", "Postproduktion", "3 Korrekturrunden", "Lizenzierte Musik"]}],
   "prices_note": "Sie können 40 Fotos zu jedem Paket für 400 € extra hinzufügen. Alle Preise zzgl. MwSt.",
-  "reviews_h": "Unsere Kunden sagen", "reviews_sub": "Bewertungen", "reviews_all": "Alle Bewertungen auf Google ansehen",
+  "reviews_h": "Unsere Kunden sagen", "reviews_sub": "5,0 aus 15 Bewertungen bei Google", "reviews_all": "Alle Bewertungen auf Google ansehen",
   "closing_1": "Wir fangen die besten Augenblicke Ihrer Veranstaltung ein – professionell, unkompliziert, in 48 Stunden geliefert.",
   "closing_q": "Was bringt’s Ihnen?",
   "closing_points": ["Mehr Reichweite &amp; Interaktion auf Social Media.", "Erinnerungen, die Sie und Ihre Gäste teilen können.", "Einsichten, wie Sie Ihr nächstes Event noch besser machen."],
@@ -93,7 +93,7 @@ T = {
  },
  "en": {
   "title": "Event Film & Photography in Frankfurt – Delivered in 48 Hours | Mayorov Media",
-  "desc": "Local event video and photo team in Frankfurt, Germany. Fixed-price packages, photos by the next day, a first video cut within 48 hours. 10 years, 400+ events.",
+  "desc": "Local event video and photo team in Frankfurt, Germany. Fixed-price packages, photos the day after the event, a first video cut within 48 hours. 10 years, 400+ events.",
   "nav_label": "Main navigation", "nav_service": "Service", "nav_films": "Films", "nav_prices": "Prices", "nav_reviews": "Reviews", "nav_contact": "Contact",
   "imprint": "Legal notice (DE)", "privacy": "Privacy (DE)", "cookies": "Cookie settings",
   "btn_contact": "Contact", "btn_book": "Book a package", "play": "Play video", "stars": "5 out of 5 stars",
@@ -109,7 +109,7 @@ T = {
   "service_h": "Our service",
   "service_intro": "Organising a trade fair? Hosting a conference or a team event? Something to celebrate?",
   "service_points": [
-   "Events move fast, and nobody looks at pictures from two weeks ago. So you get your results quickly – photos by the next day at the latest, and a first video cut no more than 48 hours later.",
+   "Events move fast, and nobody looks at pictures from two weeks ago. So you get your results quickly – photos by the day after the event at the latest, and a first video cut no more than 48 hours after the event.",
    "The size of the team depends on your project. Our equipment is compact – we don't block any aisles, stay unobtrusive and are quick to reach every highlight.",
    "We know almost every event venue in the region and have produced there before. For you that means: no need to send venue photos or arrange a site visit in advance.",
    "Our pricing is extremely simple – all we need to know is how long your event runs. From that we know how much we will produce and edit.",
@@ -136,7 +136,7 @@ T = {
     "desc": "Conference, town hall meeting, team event. Show your programme, your management and your guests.",
     "features": ["8 hours of filming", "4K quality", "Post-production", "3 revision rounds", "Licensed music"]}],
   "prices_note": "Add 40 photos to any package for an extra €400. All prices plus VAT.",
-  "reviews_h": "What our clients say", "reviews_sub": "reviews", "reviews_all": "See all reviews on Google",
+  "reviews_h": "What our clients say", "reviews_sub": "5.0 from 15 reviews on Google", "reviews_all": "See all reviews on Google",
   "closing_1": "We capture the best moments of your event – professional, uncomplicated, delivered within 48 hours.",
   "closing_q": "What's in it for you?",
   "closing_points": ["More reach &amp; interaction on social media.", "Memories you and your guests can share.", "Insights that make your next event even better."],
@@ -178,8 +178,9 @@ LEGAL = {
 <h2>5. Google Analytics</h2>
 <p>Nur mit Ihrer Einwilligung nutzen wir Google Analytics 4, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, um die Nutzung dieser Website auszuwerten. Dabei können Cookies gesetzt und Nutzungsdaten (z. B. gekürzte IP-Adresse, besuchte Seiten, Gerät, ungefährer Standort) an Google übertragen werden, auch in die USA. Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG, die Sie jederzeit widerrufen können. Google ist unter dem EU-US Data Privacy Framework zertifiziert. Werbe-Tracking (z. B. Google Ads) setzen wir nicht ein.</p>
 {{FORMULAR}}
-<h2>7. Vimeo</h2>
+<h2>7. Vimeo und YouTube</h2>
 <p>Videos auf dieser Website stammen von Vimeo (Vimeo.com, Inc., USA). Ein Video wird erst geladen, wenn Sie es anklicken. Erst dann wird eine Verbindung zu Vimeo hergestellt und Ihre IP-Adresse übertragen; die Einbindung erfolgt mit der Einstellung „Do Not Track“. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
+<p>Einzelne Videos stammen von YouTube (Google Ireland Limited, Irland). Auch sie werden erst geladen, wenn Sie sie anklicken; die Einbindung erfolgt im erweiterten Datenschutzmodus über youtube-nocookie.com. Erst mit dem Klick wird eine Verbindung zu YouTube hergestellt und Ihre IP-Adresse übertragen. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
 <h2>8. Ihre Rechte</h2>
 <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen die Verarbeitung (Art. 15–21 DSGVO). Eine erteilte Einwilligung können Sie jederzeit widerrufen. Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
 <p>Stand: Dezember 2026</p>""",
@@ -194,7 +195,7 @@ POSTS = [
 <h2>Das Stativ: wenn jedes Wort zählt</h2>
 <p>Sobald jemand spricht – eine Keynote, ein Grußwort, ein Interview –, steht die Kamera bei uns auf dem Stativ. Der Grund ist einfach: Ein ruhiges Bild sehen Zuschauer auch über viele Minuten gern an, ein wackelndes nicht. Auf dem Stativ können wir mit langer Brennweite nah an den Redner heran, ohne ihm auf der Bühne im Weg zu stehen, und Schwenks bleiben weich.</p>
 <figure><img src="{{ROOT}}assets/img/gallery/kamera-stativ-konferenz-saalrand.jpg" alt="Kameramann mit Kamera auf Stativ am Rand eines Konferenzsaals, im Vordergrund ein Regiemonitor" loading="lazy" width="1200" height="800"><figcaption>Medizin-Gipfel: Kamera auf dem Stativ am Saalrand, im Vordergrund der Regiemonitor.</figcaption></figure>
-<p>Bei Konferenzen planen wir die Stativpositionen deshalb vorab mit der Saaltechnik: eine Totale von hinten, eine Position mit Blick aufs Rednerpult. Wie ein solcher Aufbau mit mehreren Kameras aussieht, zeigt unser <a href="{{ROOT}}projekte/konferenz-aufzeichnung-medizin-gipfel/">Fallbeispiel „Medizin-Gipfel mit drei Kameras“</a>.</p>
+<p>Bei Konferenzen planen wir die Stativpositionen deshalb vorab mit der Saaltechnik: eine Kamera für die Gesamtansicht von hinten, eine Position mit Blick aufs Rednerpult. Wie ein solcher Aufbau mit mehreren Kameras aussieht, zeigt unser <a href="{{ROOT}}projekte/konferenz-aufzeichnung-medizin-gipfel/">Fallbeispiel „Medizin-Gipfel mit drei Kameras“</a>.</p>
 <p>Auch bei ruhigen Motiven arbeiten wir gern vom Stativ: Exponate, Räume, Details. Ein langsamer Schwenk über eine Ausstellungswand wirkt nur dann hochwertig, wenn er gleichmäßig ist.</p>
 <figure><img src="{{ROOT}}assets/img/gallery/kamera-stativ-ausstellung.jpg" alt="Kamera auf Stativ vor Ausstellungswänden in einem Museum" loading="lazy" width="1200" height="800"><figcaption>Vor der Eröffnung: Raumaufnahmen in der Ausstellung, solange noch keine Gäste da sind.</figcaption></figure>
 <h2>Die Handkamera: mitten im Geschehen</h2>
@@ -227,18 +228,18 @@ POSTS = [
   "title": "Eventfilm in 48 Stunden: So läuft die Zusammenarbeit ab",
   "teaser": "Von der Buchung bis zum fertigen Film: Was Sie vor, während und nach Ihrem Event in Frankfurt von uns erwarten können.",
   "image": "konferenz-uebersetzerkabine.jpg", "image_alt": "Eventfotografie bei einer Konferenz in Frankfurt",
-  "html": """<p>Bei Events jagt heute das eine das nächste. Bilder, die erst zwei Wochen später kommen, schaut sich niemand mehr an. Deshalb ist unser Ablauf auf Tempo gebaut: Fotos spätestens am Folgetag, ein erster Videoschnitt nach höchstens 48 Stunden. So läuft das in der Praxis.</p>
+  "html": """<p>Bei Events jagt heute das eine das nächste. Bilder, die erst zwei Wochen später kommen, schaut sich niemand mehr an. Deshalb ist unser Ablauf auf Tempo gebaut: Fotos spätestens am Folgetag der Veranstaltung, ein erster Videoschnitt nach höchstens 48 Stunden. So läuft das in der Praxis.</p>
 <h2>1. Buchung: Es zählt nur die Dauer</h2>
 <p>Für ein Angebot brauchen wir kein langes Briefing. Entscheidend ist, wie lange Ihr Event dauert. Daraus leiten wir ab, wie viel wir drehen und nachbearbeiten. Es gibt drei feste Pakete: 2 Stunden (890 €), 4 Stunden (1.490 €) und 8 Stunden (1.990 €), jeweils zuzüglich MwSt. Zu jedem Paket können Sie 40 Fotos für 400 € dazubuchen. Ihr Paket buchen Sie direkt <a href="{{ROOT}}buchen/">online</a> oder Sie schreiben uns kurz über das <a href="{{ROOT}}#kontakt">Kontaktformular</a>.</p>
 <h2>2. Vor dem Event: keine Besichtigung nötig</h2>
 <p>Wir kennen fast jede Eventlocation im Rhein-Main-Gebiet und haben dort schon produziert. Sie müssen uns deshalb keine Fotos der Location schicken und keine Vorab-Besichtigung organisieren. Hilfreich sind nur der Ablaufplan und ein Hinweis, welche Programmpunkte oder Personen auf keinen Fall fehlen dürfen.</p>
 <h2>3. Am Eventtag: kleines Team, kompaktes Equipment</h2>
 <p>Wie groß das Team ist, richtet sich nach Ihrem Projekt. Das Equipment ist kompakt. Dadurch versperren wir keine Wege, bleiben unauffällig und sind schnell bei jedem Highlight.</p>
-<h2>4. Nach dem Event: Fotos am Folgetag, Film nach 48 Stunden</h2>
+<h2>4. Nach dem Event: Fotos am Tag danach, Film nach 48 Stunden</h2>
 <p>Die Fotos bekommen Sie spätestens am Tag nach dem Event. Den ersten Videoschnitt liefern wir innerhalb von 48 Stunden. Je nach Paket sind zwei oder drei Korrekturrunden enthalten, die Musik ist lizenziert.</p>
 <h2>5. Nutzung: ohne Einschränkungen</h2>
 <p>Bei den Nutzungsrechten gibt es nichts zu verhandeln. Sie können Fotos und Film so einsetzen, wie Sie möchten: auf Social Media, auf der Website, intern oder für die Bewerbung der nächsten Veranstaltung.</p>
 <h2>Kurz gesagt</h2>
-<ul><li>Festpreis nach Eventdauer</li><li>Keine Vorab-Besichtigung</li><li>Fotos am Folgetag, Videoschnitt nach 48 Stunden</li><li>Freie Nutzung aller Inhalte</li></ul>
+<ul><li>Festpreis nach Eventdauer</li><li>Keine Vorab-Besichtigung</li><li>Fotos am Tag nach dem Event, Videoschnitt nach 48 Stunden</li><li>Freie Nutzung aller Inhalte</li></ul>
 <p><a class="btn" href="{{ROOT}}#preise">Pakete ansehen</a></p>"""},
 ]
