@@ -214,6 +214,11 @@ def nav(lang, root, alts=None):
 """
 
 
+def arbeitsweise_href(lang, root):
+    """Link auf „Unser Service“/„Unser Mehrwert“ der Eventfilm-Seite (Daniel, 18.12.2026: stärkste Inhalte)."""
+    return f'{root}{lpath(lang, "/eventfilm-frankfurt/").strip("/")}/#arbeitsweise'
+
+
 def footer(lang, root):
     t, u = T[lang], U[lang]
     services = "".join(f'<li><a href="{root}{lpath(lang, p["path"]).strip("/")}/">{e(loc_page(p, lang)["h1"])}</a></li>' for p in PAGES if p["kind"] == "leistung" and avail(p, lang))
@@ -221,7 +226,7 @@ def footer(lang, root):
     conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "close": LOOK[lang]["close"], "to_submit": LOOK[lang]["to_submit"], "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
   <div class="foot-in">
-    <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p class="slogan">{t['lead2']}</p><p>{u['foot_claim']}</p></div>
+    <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p class="slogan"><a href="{arbeitsweise_href(lang, root)}">{t['lead2']}</a></p><p>{u['foot_claim']}</p></div>
     <div><h2>{u['foot_services']}</h2><ul>{services}</ul></div>
     <div><h2>{u['foot_more']}</h2><ul>{more}</ul></div>
     <div data-nosnippet><h2>{u['foot_contact']}</h2><p>Mayorov Media<br>Platz der Einheit 2<br>60327 Frankfurt am Main</p><p><a href="tel:{PHONE}">{PHONE_H}</a><br>{mail_link()}</p></div>
@@ -425,10 +430,6 @@ def home(lang):
 </div></section>
 
 """
-    cta = f"""<div class="cta">
-  <a class="btn" href="{root}{PATHS[lang]['book']}">{t['btn_book']}</a>
-  <a class="btn ghost" href="#kontakt">{t['btn_contact']}</a>
-</div>"""
     h = head(lang, t["title"], t["desc"], root, alts[lang], alts, extra) + nav(lang, root, alts)
     lk = LOOK[lang]
     first = VIDEOS[0]
@@ -456,9 +457,13 @@ def home(lang):
 </div></section>
 
 <section class="band" id="service"><div class="band-in">
-  <div class="band-head"><h2>{t['lead2']}</h2><p class="head-links"><a href="{root}{lpath(lang, "/eventfilm-frankfurt/").strip("/")}/#arbeitsweise">{lk['more_service']}</a></p></div>
+  <div class="band-head"><h2>{t['lead2']}</h2></div>
   <ol class="why">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in lk["why"])}</ol>
-  {cta}
+  <div class="cta">
+  <a class="btn" href="{root}{PATHS[lang]['book']}">{t['btn_book']}</a>
+  <a class="btn ghost" href="{arbeitsweise_href(lang, root)}">{lk['more_service']}</a>
+  <a class="btn ghost" href="#kontakt">{t['btn_contact']}</a>
+</div>
 </div></section>
 
 {leistungen}<section class="band fog" id="preise"><div class="band-in">

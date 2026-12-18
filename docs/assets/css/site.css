@@ -848,3 +848,9 @@ html.hell article.k-projekt>.lead-fig img{width:100%;aspect-ratio:2/1;object-fit
 html.hell article.prose>.facts dd .facts-sub{font-family:'Source Sans 3',sans-serif;font-stretch:100%;font-weight:400;font-size:.95rem}
 /* Kernaussagen in „Unser Service" / „Unser Mehrwert" (Eventfilm-Seite, 18.12.2026): wie mit Textmarker in Markenrot hinterlegt */
 .prose ul.kern strong{font-weight:700;color:#17161b;background:linear-gradient(transparent 58%,rgba(204,23,27,.18) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .08em}
+/* Filmraster: Kacheln oben bündig (18.12.2026). Ein <button> zentriert seinen Inhalt senkrecht; war die Bildunterschrift links zweizeilig, rutschte die rechte Kachel nach unten. */
+.vgrid>.vid{align-self:start}
+/* Fußzeile: Slogan führt zu „Unser Service“ auf der Eventfilm-Seite (18.12.2026) */
+.foot .slogan a{color:inherit;text-decoration:none;border-bottom:2px solid var(--red);transition:border-color .2s}
+.foot .slogan a:hover,.foot .slogan a:focus-visible{border-color:#fff}
+.foot .slogan a::after{content:" →";font-family:var(--sans,inherit);font-stretch:100%}
