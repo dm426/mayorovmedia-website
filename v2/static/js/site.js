@@ -248,7 +248,8 @@
     if (TEST) {
       window.__mmLastSubmission = data;
       var log = store.get('mm_test_submissions') || []; log.push({ at: new Date().toISOString(), data: data }); store.set('mm_test_submissions', log.slice(-20));
-      return fetch(cfg.mock + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+      // Testmodus: Anfrage geht nur an eine statische Testdatei; die Daten stehen zur Prüfung in der Adresse (kein Versand)
+      return fetch(cfg.mock + '?t=' + Date.now() + '&d=' + encodeURIComponent(JSON.stringify(data)), { cache: 'no-store' }).then(function (r) {
         if (!r.ok) throw new Error('http'); return r.json();
       }).then(function (j) { if (!j.success) throw new Error('fail'); return j; });
     }
@@ -525,18 +526,20 @@
     });
     window.addEventListener('popstate', function (ev) {
       var n = (ev.state && ev.state.rq) || +((/#schritt-(\d)/.exec(location.hash) || [])[1]) || 1;
-      if (!$('.rq-ok').hidden) return;
+      var okBox = document.querySelector('.rq-ok'); if (okBox && !okBox.hidden) return;
       show(n, { noHistory: true });
     });
+    // Konferenz gewählt → Art des Events vorbelegen, wenn noch leer
+    var presetType = function () { var t = rq.elements.ev_type; if (t && !t.value && val('service') === 'konferenz') t.value = 'konferenz'; };
     var started = false;
     rq.addEventListener('input', function () { if (!started) { started = true; track('form_start', { form: 'request' }); } sync(); save(); });
     rq.addEventListener('change', function (ev) {
-      if (ev.target.name === 'service') track('form_service', { service: ev.target.value });
+      if (ev.target.name === 'service') { track('form_service', { service: ev.target.value }); presetType(); }
       if (ev.target.name === 'package') track('form_package', { package: ev.target.value });
       if (ev.target.name === 'extras') track('form_extras', { extra: ev.target.value, on: ev.target.checked });
       sync(); save();
     });
-    window.addEventListener('pagehide', function () { if ($('.rq-ok').hidden && started) track('form_abandon', { step: cur }); });
+    window.addEventListener('pagehide', function () { var okBox = document.querySelector('.rq-ok'); if ((!okBox || okBox.hidden) && started) track('form_abandon', { step: cur }); });
 
     // Start: gespeicherter Stand (auch aus einer anderen Sprachfassung), dann Adressparameter (Einstieg von Leistungsseite/Teilen-Link)
     var saved = store.get(KEY, SS);
@@ -547,6 +550,7 @@
     if (qSvc && SV[qSvc]) apply({ service: qSvc });
     sync();
     if (qPk && (PK[qPk] || qPk === 'custom') && SV[val('service')] && SV[val('service')].priced) apply({ package: qPk });
+    presetType();
     if (qs.get('fotos') === '1' && val('service') === 'eventfilm') { var ph = $('input[name="extras"][value="photos"]'); if (ph) ph.checked = true; }
     sync();
     var startStep = 1;
@@ -586,7 +590,7 @@
         'Konferenz': s.service === 'konferenz' ? (s.conf_scope || []).map(function (k) { return D.conf_scopes[k]; }).join(', ') + ' · Bühnen: ' + (s.conf_stages || '–') + ' · Vorträge: ' + (s.conf_talks || '–') : '',
         'Foto-Umfang': s.service === 'fotografie' ? s.photo_scope : '',
         'Projekt': s.service === 'imagefilm' ? [s.img_desc, 'Ergebnis: ' + (s.img_goal || '–'), 'Zeitraum: ' + (s.img_time || '–'), 'Budget: ' + (s.img_budget || '–')].join('\n') : (s.ind_desc || ''),
-        'Event': [s.ev_name, s.ev_type].filter(Boolean).join(' · '),
+        'Event': [s.ev_name, D.ev_types[s.ev_type] || s.ev_type].filter(Boolean).join(' · '),
         'Datum': (s.ev_date || 'offen') + (s.ev_multi ? ' bis ' + (s.ev_end_date || '?') + ' (mehrtägig)' : ''),
         'Zeit': s.ev_start ? s.ev_start + '–' + (s.ev_end || '?') + (du ? ' (' + du.h + ' Std.' + (du.over ? ', endet am Folgetag' : '') + ')' : '') : '–',
         'Einsatzort': (D.ev_areas[s.ev_area] || '') + ' · ' + (s.ev_loc_unknown ? 'Location steht noch nicht fest' : [s.ev_venue, s.ev_address, s.ev_city].filter(Boolean).join(', ')),

@@ -27,7 +27,7 @@ SLUGS = {
 
 UI = {
     "home": "Inicio", "projects": "Proyectos", "guides": "Guías", "more": "Seguir leyendo", "faq": "Preguntas frecuentes",
-    "vimeo_note": "Al hacer clic, el vídeo se carga desde Vimeo.", "play": "Reproducir vídeo", "book_btn": "Reservar un paquete",
+    "vimeo_note": "Al hacer clic, el vídeo se carga desde Vimeo.", "play": "Reproducir vídeo", "book_btn": "Consultar disponibilidad",
     "rating": "<strong>Google: 5,0 de 5 estrellas en 15 reseñas</strong> (a 18.12.2026) · Facebook: 5,0 en 7 reseñas",
     "case": "Caso práctico", "guide": "Guía",
     "projects_title": "Proyectos de vídeo en Fráncfort | Mayorov Media",
@@ -40,11 +40,11 @@ UI = {
                "y trabaja en Fráncfort con socios como el fotógrafo de empresa Jens Braune.</aside>"),
     "cta": {
         "event": ("¿Está organizando una conferencia o un evento de empresa en Fráncfort o la región Rin-Meno?",
-                  "Elija su paquete en línea o envíenos la fecha y el programa. Paquetes desde {{PRICE:2h}} (2 horas) · primer montaje en 48 horas · fotos si lo desea.",
-                  "Reservar un paquete", "@book", "Pedir presupuesto"),
+                  "Envíenos una solicitud sin compromiso con la fecha y el programa: comprobamos la disponibilidad y le enviamos un presupuesto. Paquetes desde {{PRICE:2h}} más IVA (2 horas de rodaje) · primer montaje de vídeo en un máximo de 48 horas después del evento · fotos si lo desea.",
+                  "Consultar disponibilidad", "@book", "Pedir presupuesto"),
         "firma": ("¿Quiere mostrar su empresa con las personas que de verdad trabajan en ella?",
                   "Planificamos el día de rodaje con usted para que su actividad no se detenga. Escríbanos brevemente qué tiene en mente.",
-                  "Concertar una primera llamada", "#kontakt", ""),
+                  "Cuéntenos su proyecto", "#kontakt", ""),
     },
 }
 
@@ -77,7 +77,7 @@ FILMS = {
     "769671330": "Vídeo de reclutamiento: Thinkport GmbH",
     "954360110": "Vídeo de reclutamiento vertical: Geiger – logística de almacén (9:16)",
     "1019813680": "Evento de empresa: Geiger Wiesn",
-    "490733983": "Película científica: Magic Targets for Paul Ehrlich’s Magic Bullets – fbb biomed (parte de Fráncfort)",
+    "490733983": "Vídeo científico: Magic Targets for Paul Ehrlich’s Magic Bullets – fbb biomed (parte de Fráncfort)",
     "777942527": "Teaser de exposición: «STREIT» – Museum für Kommunikation Frankfurt",
     "480902768": "Tráiler de exposición: Museum für Kommunikation Frankfurt",
     "751280973": "Vídeo de evento: Investment Management Exhibition 2022, Fráncfort",
@@ -91,21 +91,21 @@ PAGES = {}
 
 PAGES["/eventfilm-frankfurt/"] = {
     "kicker": "Servicio", "h1": "Vídeo de eventos en Fráncfort",
-    "title": "Vídeo de eventos en Fráncfort: montaje en 48 h | Mayorov Media",
-    "desc": "Vídeos de conferencias, eventos de empresa y celebraciones en Fráncfort y Rin-Meno. Paquetes fijos desde {{PRICE:2h}}, primer montaje en 48 horas.",
+    "title": "Vídeo de eventos en Fráncfort: primer montaje en 48 h | Mayorov Media",
+    "desc": "Vídeos de conferencias, eventos de empresa y celebraciones en Fráncfort y Rin-Meno. Paquetes fijos desde {{PRICE:2h}} más IVA, primer montaje de vídeo en un máximo de 48 horas después del evento.",
     "faq": [],
-    "html": r"""<p class="intro">¿Está organizando un evento en Fráncfort o en la región Rin-Meno y quiere después un vídeo que muestre cómo fue? Acompañamos con la cámara conferencias, fiestas de empresa, aniversarios y eventos nocturnos y entregamos el primer montaje en 48 horas, a precio fijo.</p>
+    "html": r"""<p class="intro">¿Está organizando un evento en Fráncfort o en la región Rin-Meno y quiere después un vídeo que muestre cómo fue? Acompañamos con la cámara conferencias, fiestas de empresa, aniversarios y eventos de tarde-noche y entregamos el primer montaje de vídeo en un máximo de 48 horas después del evento, a precio fijo.</p>
 <h2>Lo que usted gana</h2>
-<ul><li><strong>Rápido:</strong> primer montaje a las 48 horas, mientras todavía se habla del evento. Si lo desea, incluso el mismo día.</li><li><strong>Previsible:</strong> tres paquetes con precio fijo en lugar de partes de horas.</li><li><strong>De Fráncfort:</strong> estamos cerca y conocemos casi todos los espacios para eventos de la región.</li></ul>
+<ul><li><strong>Rápido:</strong> primer montaje de vídeo en un máximo de 48 horas después del evento, mientras todavía se habla de él. Un montaje el mismo día es posible bajo petición; consúltenos con antelación.</li><li><strong>Previsible:</strong> tres paquetes con precio fijo según el tiempo de rodaje en lugar de partes de horas.</li><li><strong>De Fráncfort:</strong> estamos cerca y conocemos muchos espacios para eventos de la región por producciones anteriores.</li></ul>
 <h2>Qué grabamos</h2>
-<ul><li>Discursos, ponencias principales y puntos del programa</li><li>Ambiente, invitados y networking</li><li>Declaraciones breves de invitados, ponentes o dirección</li><li>Detalles: espacio, imagen de marca, catering, patrocinadores</li><li>Eventos deportivos, por ejemplo una final de copa en el estadio</li></ul>
+<ul><li>Discursos, ponencias principales y puntos del programa</li><li>Ambiente, invitados y networking</li><li>Entrevistas breves con invitados, ponentes o dirección (bajo petición)</li><li>Detalles: espacio, imagen de marca, catering, patrocinadores</li><li>Eventos deportivos, por ejemplo una final de copa en el estadio</li></ul>
 <h2>Cómo funciona</h2>
-<ul><li><strong>1. Breve conversación previa:</strong> objetivo, programa, personas importantes.</li><li><strong>2. Día del evento:</strong> llegamos antes que los invitados y grabamos con discreción.</li><li><strong>3. Primer montaje a las 48 horas:</strong> como enlace para verlo.</li><li><strong>4. Ajustes finales:</strong> rondas de correcciones según el paquete y, después, los formatos finales (también vertical para redes sociales).</li></ul>
+<ul><li><strong>1. Solicitud sin compromiso:</strong> Su solicitud no es vinculante: comprobamos la disponibilidad y le enviamos un presupuesto; el encargo solo se formaliza cuando usted confirma el presupuesto.</li><li><strong>2. Breve conversación previa:</strong> objetivo, programa, personas importantes.</li><li><strong>3. Día del evento:</strong> llegamos antes que los invitados y grabamos con discreción.</li><li><strong>4. Primer montaje de vídeo en un máximo de 48 horas después del evento:</strong> como enlace para verlo.</li><li><strong>5. Ajustes finales:</strong> rondas de correcciones según el paquete y, después, los formatos acordados (vertical para redes sociales bajo petición).</li></ul>
 <h2>Paquetes</h2>
-<p>Paquetes desde {{PRICE:2h}} (2 horas) hasta {{PRICE:8h}} (8 horas), todos los precios más IVA. Todos los detalles y ejemplos de cálculo están en nuestra <a href="{{P:/ratgeber/eventfilm-kosten/}}">guía «¿Cuánto cuesta un vídeo de evento?»</a>.</p>
+<p>Paquetes desde {{PRICE:2h}} (2 horas de rodaje) hasta {{PRICE:8h}} (8 horas de rodaje), todos los precios más IVA. Si su evento dura más, puede solicitar horas adicionales. Todos los detalles y ejemplos de cálculo están en nuestra <a href="{{P:/ratgeber/eventfilm-kosten/}}">guía «¿Cuánto cuesta un vídeo de evento?»</a> y en nuestra <a href="{{ROOT}}es/precios/">página de precios</a>.</p>
 <h3>Vídeos de referencia</h3>
 <div class="vgrid">{{VID:885716472}}{{VID:1053796329}}{{VID:1010291924}}{{VID:987127540}}{{VID:718310627}}{{VID:850891077}}</div>
-<p>También es posible en menos de 48 horas: en la Investment Management Exhibition 2023 de Fráncfort el vídeo estuvo listo el mismo día; véase el <a href="{{P:/projekte/eventfilm-same-day-edit-frankfurt/}}">caso práctico «Vídeo de evento el mismo día»</a>.</p>
+<p>Bajo petición, puede ser aún más rápido: en la Investment Management Exhibition 2023 de Fráncfort el vídeo estuvo listo el mismo día; véase el <a href="{{P:/projekte/eventfilm-same-day-edit-frankfurt/}}">caso práctico «Vídeo de evento el mismo día»</a>.</p>
 <p>{{RATING}}</p>
 {{Q:vladimir}}
 {{Q:nikita}}
@@ -115,22 +115,22 @@ PAGES["/eventfilm-frankfurt/"] = {
 PAGES["/konferenz-video-frankfurt/"] = {
     "kicker": "Servicio", "h1": "Grabación de conferencias",
     "title": "Grabación de conferencias en Fráncfort | Mayorov Media",
-    "desc": "Grabamos ponencias, mesas redondas y keynotes con varias cámaras: diapositivas en imagen y sonido de la mesa de sala. Precios fijos, montaje en 48 h.",
+    "desc": "Grabación de conferencias en Fráncfort: vídeo resumen a precio de paquete; grabación completa de ponencias con varias cámaras, diapositivas en imagen y sonido de la mesa de sala con presupuesto individual.",
     "faq": [["¿Necesitamos varias cámaras?", "Para un vídeo resumen suele bastar una. Para ponencias completas es mucho mejor contar con dos o tres cámaras y las diapositivas directamente en la imagen."],
             ["¿Qué necesitan de los técnicos de la sala?", "Un lugar fijo para el plano general, una salida de diapositivas (HDMI o SDI) y una señal de audio de la mesa de sala."],
             ["¿Y si un ponente no quiere ser grabado?", "Entonces dejamos de grabar en ese punto del programa o mostramos solo las diapositivas."]],
-    "html": r"""<p class="intro">Las ponencias, las mesas redondas y las keynotes son el capital de una conferencia, siempre que estén bien grabadas. Trabajamos con hasta tres cámaras, llevamos las diapositivas a la imagen directamente desde el ordenador de la presentación y tomamos el sonido de la mesa de sala. Así se obtienen vídeos de ponencias que puede publicar sin una larga posproducción.</p>
+    "html": r"""<p class="intro">Las ponencias, las mesas redondas y las keynotes son el capital de una conferencia, siempre que estén bien grabadas. Según el objetivo, trabajamos con una cámara para el vídeo resumen o con hasta tres cámaras, realización en directo y las diapositivas directamente desde el ordenador de la presentación para la grabación completa; el sonido lo tomamos de la mesa de sala. Así se obtienen vídeos de ponencias que puede publicar sin una larga posproducción.</p>
 <h2>Lo que usted gana</h2>
-<ul><li><strong>Diapositivas legibles:</strong> directamente del ordenador de la presentación, no filmadas de la pantalla.</li><li><strong>Sonido limpio:</strong> de la mesa de sala, no del ambiente.</li><li><strong>Varios usos:</strong> ponencias completas, vídeo resumen y clips de ponentes de un solo rodaje.</li></ul>
+<ul><li><strong>Diapositivas legibles:</strong> directamente del ordenador de la presentación, no filmadas de la pantalla.</li><li><strong>Sonido limpio:</strong> de la mesa de sala, no del ambiente.</li><li><strong>Varios usos:</strong> de un día de rodaje pueden salir ponencias completas, un vídeo resumen y clips de ponentes; lo que necesita lo fijamos en el presupuesto.</li></ul>
 <h2>Qué grabamos</h2>
-<ul><li>Keynotes y ponencias con diapositivas</li><li>Mesas redondas y debates con varias personas</li><li>Preguntas del público</li><li>Entrevistas con ponentes al margen de la conferencia</li><li>Vídeo resumen y clips de ponentes para LinkedIn</li></ul>
+<ul><li>Keynotes y ponencias con diapositivas</li><li>Mesas redondas y debates con varias personas</li><li>Preguntas del público</li><li>Entrevistas breves con ponentes al margen de la conferencia (bajo petición)</li><li>Vídeo resumen y clips de ponentes para LinkedIn</li></ul>
 <h2>Cómo funciona</h2>
-<ul><li><strong>1. Conversación previa:</strong> programa, objetivo, técnica de sala (lista en nuestra <a href="{{P:/ratgeber/konferenz-filmen-checkliste/}}">guía «Grabar una conferencia: lista de comprobación»</a>).</li><li><strong>2. Coordinación con los técnicos de la sala:</strong> posiciones de cámara, salida de diapositivas, señal de audio.</li><li><strong>3. Día de la conferencia:</strong> montaje antes del inicio del programa, grabación con realización en directo.</li><li><strong>4. Entrega:</strong> primer montaje a las 48 horas y, después, los formatos finales.</li></ul>
+<ul><li><strong>1. Conversación previa:</strong> programa, objetivo, técnica de sala (lista en nuestra <a href="{{P:/ratgeber/konferenz-filmen-checkliste/}}">guía «Grabar una conferencia: lista de comprobación»</a>).</li><li><strong>2. Coordinación con los técnicos de la sala:</strong> posiciones de cámara, salida de diapositivas, señal de audio.</li><li><strong>3. Día de la conferencia:</strong> montaje antes del inicio del programa y rodaje; en grabaciones completas, con realización en directo.</li><li><strong>4. Entrega:</strong> primer montaje del vídeo resumen en un máximo de 48 horas después del evento; el plazo de entrega de las grabaciones completas de ponencias lo fijamos en el presupuesto.</li></ul>
 <h2>Paquetes</h2>
-<p>Desde {{PRICE:8h}} más IVA (día completo). Para una grabación multicámara con realización en directo preparamos un presupuesto individual. Detalles en nuestra <a href="{{P:/ratgeber/eventfilm-kosten/}}">guía «¿Cuánto cuesta un vídeo de evento?»</a>.</p>
+<p><strong>Vídeo resumen de su conferencia:</strong> con nuestros paquetes de evento, 2, 4 u 8 horas de rodaje desde {{PRICE:2h}} más IVA; para un día entero de conferencia, por ejemplo, el paquete de día completo por {{PRICE:8h}}. <strong>Grabación completa de todas las ponencias, ponencias sueltas, varias cámaras con realización en directo, escenarios paralelos o retransmisión en directo:</strong> presupuesto individual. Detalles en nuestra <a href="{{P:/ratgeber/eventfilm-kosten/}}">guía «¿Cuánto cuesta un vídeo de evento?»</a>.</p>
 <h3>Vídeos de referencia</h3>
 <div class="vgrid">{{VID:1095708301}}{{VID:866799621}}{{VID:915282007}}{{VID:893516099}}{{VID:774902431}}{{VID:1163336941}}</div>
-<p>Para congresos especializados con declaraciones de ponentes: «Eigenkapitalforum con entrevistas» muestra cómo se combinan ponencias y entrevistas breves en un solo vídeo.</p>
+<p>Para congresos especializados con entrevistas breves: «Eigenkapitalforum con entrevistas» muestra cómo se combinan ponencias y entrevistas breves en un solo vídeo.</p>
 <p>{{RATING}}</p>
 {{Q:yuliya}}
 {{Q:vladimir}}
@@ -148,25 +148,25 @@ PAGES["/eventfotograf-frankfurt/"] = {
     "kicker": "Servicio", "h1": "Fotógrafo de eventos en Fráncfort",
     "title": "Fotógrafo de eventos en Fráncfort | Mayorov Media",
     "desc": "Fotografía de conferencias y eventos de empresa en Fráncfort: escenario, público, networking y detalles, con entrega ordenada y editada.",
-    "faq": [["¿Podemos usar las fotos libremente?", "Sí, para su propia comunicación, incluidas prensa y redes sociales."],
+    "faq": [["¿Cómo podemos usar las fotos?", "Los derechos de uso están incluidos para redes sociales, su web, la comunicación interna y la promoción de su próximo evento. Los medios de pago (paid media), TV/cine o la cesión a terceros los aclaramos en el presupuesto."],
             ["¿Qué pasa con los invitados que no quieren ser fotografiados?", "Nos fijamos en los distintivos y dejamos fuera a esas personas."]],
     "html": r"""<p class="intro">Las buenas fotos de un evento no solo muestran quién estuvo en el escenario, sino también cómo reaccionó el público. Fotografiamos el escenario, a los invitados, el networking y los detalles y entregamos las imágenes editadas en una galería de descarga, listas para prensa, web y patrocinadores.</p>
 <h2>Lo que usted gana</h2>
-<ul><li><strong>Ordenadas:</strong> imágenes por puntos del programa, para que prensa y redes sociales encuentren enseguida la adecuada.</li><li><strong>Discretos:</strong> fotografiamos desde las filas, sin molestar a ponentes ni invitados.</li><li><strong>Combinable:</strong> foto y vídeo de un mismo equipo, una sola persona de contacto.</li></ul>
+<ul><li><strong>Ordenadas:</strong> imágenes por puntos del programa, para que prensa y redes sociales encuentren enseguida la adecuada.</li><li><strong>Discreción:</strong> fotografiamos desde las filas, sin molestar a ponentes ni invitados.</li><li><strong>Combinables:</strong> foto y vídeo de un mismo equipo, una sola persona de contacto.</li></ul>
 <h2>Qué fotografiamos</h2>
 <ul><li>Ponentes, mesas redondas y entregas de premios</li><li>Público y reacciones</li><li>Networking y pausas</li><li>Patrocinadores, stands e imagen de marca</li><li>Espacio y detalles</li></ul>
 <h2>Cómo funciona</h2>
-<ul><li><strong>1. Conversación previa:</strong> programa y lista de tomas (¿quién tiene que salir sí o sí?).</li><li><strong>2. Día del evento:</strong> fotos durante todo el programa.</li><li><strong>3. Edición:</strong> selección, color, encuadre.</li><li><strong>4. Entrega:</strong> galería de descarga con todas las imágenes en calidad web y de impresión.</li></ul>
+<ul><li><strong>1. Conversación previa:</strong> programa y lista de tomas (¿quién tiene que salir sí o sí?).</li><li><strong>2. Día del evento:</strong> fotos durante el tiempo contratado.</li><li><strong>3. Edición:</strong> selección, color, encuadre.</li><li><strong>4. Entrega:</strong> las fotos editadas en calidad web y de impresión en una galería de descarga, como muy tarde al día siguiente del evento.</li></ul>
 <h2>Precios</h2>
-<p>Con cada paquete de vídeo puede añadir 40 fotos editadas por {{PRICE:photos}} más IVA.</p>
-<h3>Vídeos de referencia</h3>
+<p>Ofrecemos las fotos de eventos como complemento a nuestros paquetes de vídeo: 40 fotos editadas por {{PRICE:photos}} más IVA, entregadas como muy tarde al día siguiente del evento. ¿Solo necesita fotos sin vídeo o más de 40 imágenes? Le preparamos un presupuesto individual.</p>
+<h3>Entre bastidores</h3>
 <div class="vgrid">{{VID:846428069}}</div>
 <p>{{RATING}}</p>
 {{Q:karina}}
 {{Q:yuliya}}
 <h2>Preguntas frecuentes</h2>
-<h3>¿Podemos usar las fotos libremente?</h3>
-<p>Sí, para su propia comunicación, incluidas prensa y redes sociales.</p>
+<h3>¿Cómo podemos usar las fotos?</h3>
+<p>Los derechos de uso están incluidos para redes sociales, su web, la comunicación interna y la promoción de su próximo evento. Los medios de pago (paid media), TV/cine o la cesión a terceros los aclaramos en el presupuesto.</p>
 <h3>¿Qué pasa con los invitados que no quieren ser fotografiados?</h3>
 <p>Nos fijamos en los distintivos y dejamos fuera a esas personas.</p>
 """,
@@ -179,16 +179,16 @@ PAGES["/imagefilm-frankfurt/"] = {
     "faq": [["¿Tienen que actuar nuestros empleados?", "No. Mostramos acciones reales y mantenemos conversaciones, en lugar de hacer que se aprendan textos de memoria."]],
     "html": r"""<p class="intro">Un vídeo corporativo funciona cuando muestra a las personas que de verdad trabajan en su empresa. Planificamos el día de rodaje junto con usted, acompañamos a su equipo ante la cámara y grabamos de forma que la actividad pueda continuar.</p>
 <h2>Lo que usted gana</h2>
-<ul><li><strong>Real en lugar de posado:</strong> sus empleados, sus espacios, sus procesos.</li><li><strong>Sin parones:</strong> plan de rodaje con franjas horarias fijas por área.</li><li><strong>Más que un vídeo:</strong> de un día de rodaje salen el vídeo principal y también clips cortos y fotos para redes sociales y ofertas de empleo.</li></ul>
+<ul><li><strong>Real en lugar de posado:</strong> sus empleados, sus espacios, sus procesos.</li><li><strong>Sin parones:</strong> plan de rodaje con franjas horarias fijas por área.</li><li><strong>Más que un vídeo:</strong> de un día de rodaje pueden salir, además del vídeo principal, clips cortos y fotos para redes sociales y ofertas de empleo; lo que necesita lo fijamos en el presupuesto.</li></ul>
 <h2>Para qué nos contratan las empresas</h2>
 <ul><li>Vídeo corporativo para web y ferias</li><li>Vídeo de reclutamiento para ofertas de empleo y página de empleo</li><li>Entrevistas con dirección y empleados</li><li>Vídeos de aniversario</li><li>Clips cortos para LinkedIn e Instagram</li></ul>
 <h2>Cómo funciona</h2>
 <ul><li><strong>1. Concepto:</strong> mensaje, público objetivo, localizaciones, personas.</li><li><strong>2. Plan de rodaje:</strong> franjas horarias por área, personas de contacto, voluntarios ante la cámara.</li><li><strong>3. Día de rodaje:</strong> entrevistas, escenas de trabajo, planos de recurso.</li><li><strong>4. Montaje y correcciones:</strong> primer montaje, revisión, formatos finales.</li></ul>
 <h2>Precios</h2>
-<p>Los vídeos corporativos y de reclutamiento los calculamos de forma individual. Escríbanos brevemente qué tiene en mente y recibirá un presupuesto a precio fijo.</p>
+<p>Los vídeos corporativos y de reclutamiento los calculamos de forma individual. <a href="{{ROOT}}es/reservar/?leistung=imagefilm">Cuéntenos su proyecto</a> y recibirá un presupuesto individual con precio fijo y plazo de entrega.</p>
 <h3>Vídeos de referencia</h3>
 <div class="vgrid">{{VID:954359975}}{{VID:1064687077}}{{VID:937465825}}{{VID:769673585}}{{VID:769671330}}</div>
-<p>Los vídeos de reclutamiento también existen en formato vertical para Instagram y TikTok, por ejemplo Geiger, logística de almacén (<a href="https://vimeo.com/954360110" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
+<p>Bajo petición, los vídeos de reclutamiento también existen en formato vertical para Instagram y TikTok, por ejemplo Geiger, logística de almacén (<a href="https://vimeo.com/954360110" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
 <p>{{RATING}}</p>
 {{Q:niclas}}
 {{Q:anja}}
@@ -207,7 +207,7 @@ PAGES["/projekte/konferenz-aufzeichnung-medizin-gipfel/"] = {
 <p class="glance"><strong>De un vistazo:</strong> 2 días · 3 cámaras · realización en directo en la sala · diapositivas directamente del ordenador de la presentación</p>
 <dl class="facts"><dt>Evento</dt><dd>Heart Failure and CKD Management Summit</dd><dt>Servicio</dt><dd>3 cámaras, mezclador de vídeo, grabación</dd><dt>Resultado</dt><dd>Grabaciones de las ponencias</dd></dl>
 {{FIG:konferenz-buehne-led-waende.jpg|Antes de empezar el programa: imágenes de prueba en las dos pantallas LED, escenario con atril y sillones.}}
-<h3>Otros vídeos de conferencias nuestros</h3>
+<h3>Vídeos de congresos de otros proyectos</h3>
 <div class="vgrid">{{VID:915282007}}</div>
 <p>De la cumbre no hay ninguna grabación publicada; este artículo es una mirada técnica al montaje multicámara.</p>
 <h2>El encargo</h2>
@@ -295,17 +295,17 @@ PAGES["/projekte/recruitingfilm-geiger/"] = {
 PAGES["/projekte/interviewfilm-frankfurt-mainufer/"] = {
     "kicker": "Entrevista y retrato", "h1": "Vídeo de entrevistas en Fráncfort: orilla del Meno en exteriores, sala histórica en interiores",
     "title": "Vídeo de entrevistas en Fráncfort | Mayorov Media",
-    "desc": "La parte de Fráncfort de una película científica sobre Paul Ehrlich: conversación a orillas del Meno y entrevista sentada en una sala histórica.",
+    "desc": "La parte de Fráncfort de un vídeo científico sobre Paul Ehrlich: conversación a orillas del Meno y entrevista sentada en una sala histórica.",
     "faq": [],
     "html": r"""<p class="intro">Un vídeo de entrevistas cobra vida cuando alterna dos mundos visuales: fuera, abierto y en movimiento; dentro, tranquilo y concentrado. Fráncfort ofrece con la orilla del Meno el escenario adecuado.</p>
-<p class="glance"><strong>De un vistazo:</strong> dos localizaciones · exteriores junto al Meno · entrevista sentada con luz lateral · parte de una película científica de 6 minutos</p>
-<dl class="facts"><dt>Lugar</dt><dd>Orilla del Meno e interior, Fráncfort</dd><dt>Fecha</dt><dd>Película publicada el 14.12.2020</dd><dt>Encargo</dt><dd>Parte de Fráncfort de la película científica «Magic Targets for Paul Ehrlich’s Magic Bullets» (fbb biomed)</dd><dt>Formato</dt><dd>Escena exterior más entrevista sentada, película completa de 6:09 minutos</dd></dl>
-{{FIG:interviewfilm-sitzinterview.jpg|Fotograma de la película terminada: la entrevista sentada con luz lateral.}}
+<p class="glance"><strong>De un vistazo:</strong> dos localizaciones · exteriores junto al Meno · entrevista sentada con luz lateral · parte de un vídeo científico de 6 minutos</p>
+<dl class="facts"><dt>Lugar</dt><dd>Orilla del Meno e interior, Fráncfort</dd><dt>Fecha</dt><dd>Vídeo publicado el 14.12.2020</dd><dt>Encargo</dt><dd>Parte de Fráncfort del vídeo científico «Magic Targets for Paul Ehrlich’s Magic Bullets» (fbb biomed)</dd><dt>Formato</dt><dd>Escena exterior más entrevista sentada, vídeo completo de 6:09 minutos</dd></dl>
+{{FIG:interviewfilm-sitzinterview.jpg|Fotograma del vídeo terminado: la entrevista sentada con luz lateral.}}
 <h3>El vídeo del proyecto</h3>
 <div class="vgrid">{{VID:490733983}}</div>
-<p>Mayorov Media rodó la parte de Fráncfort de esta película científica.</p>
+<p>Mayorov Media rodó la parte de Fráncfort de este vídeo científico.</p>
 <h2>El encargo</h2>
-<p>Para una película científica sobre Paul Ehrlich y su idea de las «balas mágicas» (medicamentos de acción dirigida) teníamos que rodar la parte de Fráncfort: una conversación entre dos personas a orillas del Meno y una entrevista clásica en una sala con vínculo histórico. Paul Ehrlich investigó durante muchos años en Fráncfort; por eso la localización forma parte de la historia.</p>
+<p>Para un vídeo científico sobre Paul Ehrlich y su idea de las «balas mágicas» (medicamentos de acción dirigida) teníamos que rodar la parte de Fráncfort: una conversación entre dos personas a orillas del Meno y una entrevista clásica en una sala con vínculo histórico. Paul Ehrlich investigó durante muchos años en Fráncfort; por eso la localización forma parte de la historia.</p>
 <h2>El reto</h2>
 <p><strong>Sonido en exteriores:</strong> el viento, el tráfico y el agua dificultan el sonido al aire libre.</p>
 <p><strong>Luz cambiante:</strong> fuera, el sol y las nubes cambian rápido, y aun así la escena tiene que encajar en el montaje.</p>
@@ -313,7 +313,7 @@ PAGES["/projekte/interviewfilm-frankfurt-mainufer/"] = {
 <p>En la orilla del Meno grabamos a los dos interlocutores junto a la barandilla, mirando al río, desde varias perspectivas para disponer de variantes en el montaje. Para el sonido en exteriores, los micrófonos inalámbricos con protección contra el viento son lo habitual.</p>
 <p>La entrevista sentada en interiores la planteamos a propósito más oscura y tranquila: una luz lateral, mucho espacio al fondo y el retrato en la pared como referencia al tema.</p>
 <h2>El resultado</h2>
-<p>Dos mundos visuales en una sola película. Precisamente ese cambio mantiene la atención del espectador en una película científica de seis minutos. El fotograma de arriba muestra la entrevista terminada.</p>
+<p>Dos mundos visuales en un solo vídeo. Precisamente ese cambio mantiene la atención del espectador en un vídeo científico de seis minutos. El fotograma de arriba muestra la entrevista terminada.</p>
 {{FIG:interviewfilm-mainufer-frankfurt.jpg|Rodaje a orillas del Meno: dos interlocutores junto a la barandilla, la cámara a la altura de los ojos.}}
 """,
 }
@@ -349,8 +349,8 @@ PAGES["/einblicke/eventtag-hinter-den-kulissen/"] = {
     "desc": "Preparar el equipo, montar, grabar y editar durante el propio evento: una mirada sincera entre bastidores de un día de evento con Mayorov Media.",
     "faq": [],
     "html": r"""<p class="intro">Un día de evento no empieza con la primera ponencia, sino la tarde anterior, con un carro de transporte lleno. Una mirada a lo que los clientes normalmente no ven.</p>
-<p class="glance"><strong>De un vistazo:</strong> proceso en cuatro pasos · puesto de montaje en el propio espacio si se desea · primer montaje en 48 horas</p>
-<dl class="facts"><dt>Para quién</dt><dd>Organizadores que quieren saber qué pasa el día del evento</dd><dt>Plazo de entrega</dt><dd>Primer montaje en 48 horas, fotos si se desea</dd><dt>Correcciones</dt><dd>según el paquete: ninguna, 2 o 3 rondas</dd></dl>
+<p class="glance"><strong>De un vistazo:</strong> proceso en cuatro pasos · puesto de montaje en el propio espacio bajo petición · primer montaje de vídeo en un máximo de 48 horas</p>
+<dl class="facts"><dt>Para quién</dt><dd>Organizadores que quieren saber qué pasa el día del evento</dd><dt>Plazo de entrega</dt><dd>Primer montaje de vídeo en un máximo de 48 horas después del evento; fotos contratadas, como muy tarde al día siguiente del evento</dd><dt>Correcciones</dt><dd>según el paquete: ninguna, 2 o 3 rondas</dd></dl>
 {{FIG:eventtag-transportwagen-equipment.jpg|La tarde anterior: todo va en un solo carro.}}
 <h3>Nuestro equipo trabajando</h3>
 <div class="vgrid">{{VID:562393646}}{{VID:783682791}}{{VID:846428069}}</div>
@@ -361,17 +361,17 @@ PAGES["/einblicke/eventtag-hinter-den-kulissen/"] = {
 <p>Llegamos antes que los invitados, recogemos la acreditación, hablamos con los técnicos de la sala y colocamos las cámaras fijas. Durante el programa trabajamos en movimiento: en la sala, en la zona de exposición, en entrevistas delante del edificio.</p>
 <div class="figs">{{FIG:eventtag-interview-im-freien.jpg|Entrevista al aire libre: también aquí el sonido y la cámara se montan con cuidado.}}{{FIG:eventtag-schnittplatz-location.jpg|Puesto de montaje en el propio espacio para clips rápidos.}}</div>
 <h2>Durante el evento: montar</h2>
-<p>Si el cliente necesita el material muy rápido, por ejemplo para redes sociales esa misma noche, instalamos un puesto de montaje en el propio espacio. Así salen los primeros clips mientras el evento sigue en marcha.</p>
+<p>Si el cliente necesita el material muy rápido, por ejemplo para redes sociales esa misma noche, instalamos bajo petición un puesto de montaje en el propio espacio. Así salen los primeros clips mientras el evento sigue en marcha.</p>
 <p>Un ejemplo es el <a href="{{P:/projekte/eventfilm-same-day-edit-frankfurt/}}">caso práctico «Vídeo de evento el mismo día»</a>: en la Investment Management Exhibition 2023 el vídeo estuvo listo el mismo día.</p>
 {{FIG:ablauf-erstgespraech-bis-lieferung.png|Nuestro proceso desde la primera llamada hasta la entrega (rótulos en alemán).}}
 <h2>Después: entregar</h2>
-<p>Las fotos editadas –si se han contratado– llegan como muy tarde al día siguiente del evento; el primer montaje de vídeo, en un plazo de 48 horas. El número de rondas de correcciones depende del paquete: ninguna en el de 2 horas, dos en el de medio día y tres en el de día completo.</p>
+<p>Las fotos editadas –si se han contratado– llegan como muy tarde al día siguiente del evento; el primer montaje de vídeo, en un máximo de 48 horas después del evento. El número de rondas de correcciones depende del paquete: ninguna en el de 2 horas, dos en el de medio día y tres en el de día completo.</p>
 """,
 }
 
 PAGES["/projekte/eventfilm-same-day-edit-frankfurt/"] = {
     "kicker": "Montaje el mismo día", "h1": "Vídeo de evento el mismo día: Investment Management Exhibition 2023",
-    "title": "Same-day edit: vídeo de evento el mismo día | Mayorov Media",
+    "title": "Montaje el mismo día: vídeo de evento listo esa jornada | Mayorov Media",
     "desc": "Informe de proyecto: vídeo de la Investment Management Exhibition 2023 en Fráncfort, grabado, montado y entregado el mismo día.",
     "faq": [],
     "html": r"""<p class="intro">Un vídeo de evento tiene más fuerza mientras el evento sigue en marcha: puede compartirse por la noche y proyectarse a la mañana siguiente. Para eso el montaje tiene que estar terminado el mismo día.</p>
@@ -392,7 +392,7 @@ PAGES["/projekte/eventfilm-same-day-edit-frankfurt/"] = {
 <h2>El resultado</h2>
 <p>Un vídeo de evento de 2:35 minutos, entregado el mismo día. El organizador ya nos había contratado en 2022 y volvió en 2023: para nosotros, la mejor forma de valoración.</p>
 <h2>Consejo para organizadores</h2>
-<p>Si necesita el vídeo el mismo día, dígalo al reservar, no el día del evento. Decida quién lo aprueba y envíe con antelación logotipo, colores y programa. Así es realista tener un vídeo terminado por la noche.</p>
+<p>Un montaje el mismo día es posible bajo petición; el esfuerzo y el precio se los indicamos antes en el presupuesto. Si necesita el vídeo el mismo día, menciónelo ya en su solicitud, no el día del evento. Decida quién lo aprueba y envíe con antelación logotipo, colores y programa. Así es realista tener un vídeo terminado por la noche.</p>
 """,
 }
 
@@ -401,7 +401,7 @@ PAGES["/ratgeber/interview-video-unternehmen/"] = {
     "title": "Vídeo de entrevistas para empresas: proceso | Mayorov Media",
     "desc": "Cómo es un rodaje de entrevistas, cuánto dura y cómo se preparan los entrevistados, con un esquema de nuestro montaje de entrevista.",
     "faq": [["¿Reciben los entrevistados las preguntas con antelación?", "Sí, en forma de puntos clave. Las respuestas preparadas palabra por palabra casi siempre suenan leídas ante la cámara."],
-            ["¿Podemos ver la entrevista antes de publicarla?", "Sí. Recibe un primer montaje y puede pedir cambios. Los paquetes de medio día y de día completo incluyen dos y tres rondas de correcciones respectivamente; el paquete compacto, ninguna."]],
+            ["¿Podemos ver la entrevista antes de publicarla?", "Sí. Recibe un primer montaje y puede pedir cambios. Cuántas rondas de correcciones están incluidas figura en su presupuesto."]],
     "html": r"""<p class="intro">Las entrevistas son el corazón de casi todos los vídeos de empresa: dirección, especialistas y empleados cuentan con sus propias palabras. Para que funcione ante la cámara hacen falta dos cosas: un montaje tranquilo y profesional y entrevistados que sepan lo que les espera.</p>
 <h2>Cómo es un rodaje de entrevistas</h2>
 <ul><li><strong>Conversación previa (15–30 minutos, por teléfono):</strong> aclaramos el objetivo del vídeo, los entrevistados y los temas. Enviamos las preguntas con antelación como puntos clave, no como texto cerrado.</li><li><strong>Montaje:</strong> instalamos cámara, luz y sonido antes de que lleguen los entrevistados.</li><li><strong>Entrevista (15–30 minutos por persona):</strong> una conversación relajada, no un interrogatorio. Los errores al hablar no son un problema: los cortamos.</li><li><strong>Planos de recurso (30–60 minutos):</strong> la persona trabajando, en su puesto, hablando con compañeros, para que el vídeo no consista solo en «bustos parlantes».</li></ul>
@@ -411,12 +411,12 @@ PAGES["/ratgeber/interview-video-unternehmen/"] = {
 <h2>Cómo preparar a sus entrevistados</h2>
 <div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Tema</strong></th><th><strong>Nuestra recomendación</strong></th></tr></thead><tbody><tr><th scope="row">Ropa</th><td>Lisa, sin rayas finas ni cuadros pequeños (parpadean en imagen), nada completamente blanco o negro</td></tr><tr><th scope="row">Preparación</th><td>Leer los puntos clave, no aprenderlos de memoria. Hablar con naturalidad resulta más creíble</td></tr><tr><th scope="row">Mirada</th><td>Mirar al entrevistador, no a la cámara</td></tr><tr><th scope="row">Respuestas</th><td>Responder con frases completas y retomar la pregunta («En nuestro almacén…»), porque la pregunta no se oye en el vídeo</td></tr><tr><th scope="row">Lugar</th><td>Una sala tranquila con algo de profundidad; mejor ventanas a un lado que a la espalda</td></tr></tbody></table></div>
 <h2>Ejemplos de nuestro trabajo</h2>
-<p>Entrevistas con empleados: vídeo de reclutamiento de personal de enfermería para el Rheumazentrum RLP (3:22, <a href="https://vimeo.com/1064687077" target="_blank" rel="noopener">vídeo en Vimeo</a>). Entrevistas con especialistas en dos localizaciones: la película científica sobre Paul Ehrlich (<a href="{{P:/projekte/interviewfilm-frankfurt-mainufer/}}">caso práctico «Vídeo de entrevistas en Fráncfort»</a>, <a href="https://vimeo.com/490733983" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
+<p>Entrevistas con empleados: vídeo de reclutamiento de personal de enfermería para el Rheumazentrum RLP (3:22, <a href="https://vimeo.com/1064687077" target="_blank" rel="noopener">vídeo en Vimeo</a>). Entrevistas con especialistas en dos localizaciones: el vídeo científico sobre Paul Ehrlich (<a href="{{P:/projekte/interviewfilm-frankfurt-mainufer/}}">caso práctico «Vídeo de entrevistas en Fráncfort»</a>, <a href="https://vimeo.com/490733983" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
 <h2>Preguntas frecuentes</h2>
 <h3>¿Reciben los entrevistados las preguntas con antelación?</h3>
 <p>Sí, en forma de puntos clave. Las respuestas preparadas palabra por palabra casi siempre suenan leídas ante la cámara.</p>
 <h3>¿Podemos ver la entrevista antes de publicarla?</h3>
-<p>Sí. Recibe un primer montaje y puede pedir cambios. Los paquetes de medio día y de día completo incluyen dos y tres rondas de correcciones respectivamente; el paquete compacto, ninguna.</p>
+<p>Sí. Recibe un primer montaje y puede pedir cambios. Cuántas rondas de correcciones están incluidas figura en su presupuesto.</p>
 """,
 }
 
@@ -430,12 +430,12 @@ PAGES["/ratgeber/konferenz-filmen-checkliste/"] = {
 <h2>El calendario</h2>
 <div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Cuándo</strong></th><th><strong>Qué</strong></th></tr></thead><tbody><tr><th scope="row">6 semanas antes</th><td>Definir el objetivo (vídeo resumen, ponencias completas, retransmisión en directo, redes sociales), pedir equipo, aclarar el presupuesto</td></tr><tr><th scope="row">4 semanas antes</th><td>Incluir en la inscripción el aviso sobre la toma de fotos y vídeo</td></tr><tr><th scope="row">2 semanas antes</th><td>Enviar al equipo el programa con horarios y nombres de los ponentes; poner en contacto con los técnicos de la sala</td></tr><tr><th scope="row">1 semana antes</th><td>Acordar con los técnicos de la sala las posiciones de cámara, la salida de diapositivas y la señal de audio; decidir a quién se entrevista</td></tr><tr><th scope="row">La víspera / por la mañana</th><td>Montaje, imagen de prueba, prueba de sonido; breve repaso con quien modera</td></tr><tr><th scope="row">Después</th><td>Aprobación del primer montaje, reparto de los formatos a prensa, patrocinadores y redes sociales</td></tr></tbody></table></div>
 <h2>La lista de comprobación</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Tema</strong></th><th><strong>Qué hay que aclarar</strong></th></tr></thead><tbody><tr><th scope="row">Objetivo</th><td>¿Para qué se va a usar el material? ¿Quién lo va a ver?</td></tr><tr><th scope="row">Programa</th><td>Horario, nombres de los ponentes, ¿quién es especialmente importante (keynote, patrocinador, dirección)?</td></tr><tr><th scope="row">Posiciones de cámara</th><td>Lugar fijo para el plano general con visión despejada, corriente cerca</td></tr><tr><th scope="row">Diapositivas</th><td>¿Hay una salida HDMI o SDI en la mesa de control de la sala?</td></tr><tr><th scope="row">Sonido</th><td>¿Recibimos una señal de la mesa de sala? ¿Hay micrófonos de mano para las preguntas del público?</td></tr><tr><th scope="row">Luz</th><td>¿Está iluminado el escenario? ¿Son muy luminosas las pantallas LED?</td></tr><tr><th scope="row">Entrevistas</th><td>¿Con quién, cuándo, dónde? Basta una sala tranquila durante 30 minutos.</td></tr><tr><th scope="row">Entrega</th><td>¿Qué formatos (16:9, 9:16, subtítulos), para cuándo, a quién?</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Tema</strong></th><th><strong>Qué hay que aclarar</strong></th></tr></thead><tbody><tr><th scope="row">Objetivo</th><td>¿Para qué se va a usar el material? ¿Quién lo va a ver?</td></tr><tr><th scope="row">Programa</th><td>Horario, nombres de los ponentes, ¿quién es especialmente importante (keynote, patrocinador, dirección)?</td></tr><tr><th scope="row">Posiciones de cámara</th><td>Lugar fijo para la cámara que muestra toda la sala, con visión despejada y corriente cerca</td></tr><tr><th scope="row">Diapositivas</th><td>¿Hay una salida HDMI o SDI en la mesa de control de la sala?</td></tr><tr><th scope="row">Sonido</th><td>¿Recibimos una señal de la mesa de sala? ¿Hay micrófonos de mano para las preguntas del público?</td></tr><tr><th scope="row">Luz</th><td>¿Está iluminado el escenario? ¿Son muy luminosas las pantallas LED?</td></tr><tr><th scope="row">Entrevistas</th><td>¿Con quién, cuándo, dónde? Basta una sala tranquila durante 30 minutos.</td></tr><tr><th scope="row">Entrega</th><td>¿Qué formatos (16:9, 9:16, subtítulos), para cuándo, a quién?</td></tr></tbody></table></div>
 <p>Cómo es en la práctica un montaje con tres cámaras y realización lo muestra el esquema del <a href="{{P:/projekte/konferenz-aufzeichnung-medizin-gipfel/}}">caso práctico «Cumbre médica con tres cámaras»</a>.</p>
 <h2>Consentimientos y protección de datos</h2>
 <p>En los eventos celebrados en Alemania, las tomas de foto y vídeo se rigen por la ley alemana de derechos de imagen (Kunsturhebergesetz) y por el RGPD. Funciona bien un aviso claro en la inscripción y en la entrada, una zona sin cámaras y una forma de que los invitados se identifiquen si no quieren salir en imagen. Lo mejor es que el organizador aclare los detalles con su asesoría jurídica; nosotros ayudamos con los textos de aviso.</p>
 <h2>¿Cuánto cuesta grabar una conferencia?</h2>
-<p>Paquetes desde {{PRICE:2h}} (2 horas) hasta {{PRICE:8h}} (8 horas) más IVA; para una conferencia de un día entero encaja el paquete de día completo. Todos los detalles y ejemplos de cálculo están en la <a href="{{P:/ratgeber/eventfilm-kosten/}}">guía «¿Cuánto cuesta un vídeo de evento?»</a>.</p>
+<p>Para un vídeo resumen de su conferencia, utilice nuestros paquetes de evento: 2, 4 u 8 horas de rodaje desde {{PRICE:2h}} más IVA; para un día entero de conferencia, por ejemplo, el paquete de día completo por {{PRICE:8h}}. Las grabaciones completas de todas las ponencias, ponencias sueltas, varias cámaras con realización en directo, escenarios paralelos o retransmisión en directo se presupuestan de forma individual. Todos los detalles y ejemplos de cálculo están en la <a href="{{P:/ratgeber/eventfilm-kosten/}}">guía «¿Cuánto cuesta un vídeo de evento?»</a>.</p>
 <h2>Preguntas frecuentes</h2>
 <h3>¿Necesitamos varias cámaras para una conferencia?</h3>
 <p>Para un vídeo resumen suele bastar una cámara. Si se van a publicar ponencias completas, es mucho mejor contar con dos o tres cámaras y las diapositivas directamente en la imagen.</p>
@@ -448,50 +448,50 @@ PAGES["/ratgeber/eventvideo-verwendungen/"] = {
     "kicker": "Material del evento y usos", "h1": "¿Qué obtiene de un día de rodaje? Seis usos para el material de su evento",
     "title": "Vídeo de evento: 6 usos de un día de rodaje | Mayorov Media",
     "desc": "Vídeo resumen, clips de ponentes, fotos de prensa, informe para patrocinadores, teaser y documentación: material para meses de un solo día de rodaje.",
-    "faq": [["¿Recibimos también formato vertical?", "Sí, si lo sabemos de antemano. Entonces ya durante el rodaje cuidamos que lo importante quepa en el centro de la imagen."]],
+    "faq": [["¿Recibimos también formato vertical?", "El formato vertical es posible bajo petición si lo sabemos de antemano; si está incluido en el paquete o se cobra como extra figura en su presupuesto. Entonces ya durante el rodaje cuidamos que lo importante quepa en el centro de la imagen."]],
     "html": r"""<p class="intro">Muchos organizadores contratan un vídeo de evento y al final utilizan exactamente un vídeo. Sin embargo, en un día de rodaje hay material para meses, si se piensa en ello antes.</p>
 {{FIG:drehtag-sechs-verwendungen.png|Un día de rodaje, seis usos (rótulos en alemán).}}
 <h2>1. Vídeo resumen</h2>
-<p>De 60 segundos a algo más de 2 minutos para la web, el boletín y la invitación del año siguiente. Muestra el ambiente, a las personas y los momentos más importantes. Ejemplo: fiesta de verano de Gauditours (2:08, <a href="https://vimeo.com/1053796329" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
+<p>Normalmente de uno a tres minutos, según el evento, para la web, el boletín y la invitación del año siguiente. Muestra el ambiente, a las personas y los momentos más importantes. Ejemplo: fiesta de verano de Gauditours (2:08, <a href="https://vimeo.com/1053796329" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
 <h2>2. Clips de ponentes</h2>
-<p>De 30 a 60 segundos por ponente con la frase más potente de la ponencia. Ideal para LinkedIn; además, a los ponentes les gusta compartir su propio clip, lo que multiplica el alcance del evento. Cómo se integran las declaraciones de ponentes en un vídeo de evento lo muestra «Eigenkapitalforum con entrevistas» (<a href="https://vimeo.com/1163336941" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
+<p>De 30 a 60 segundos por ponente con la frase más potente de la ponencia. Ideal para LinkedIn; además, a los ponentes les gusta compartir su propio clip, lo que multiplica el alcance del evento. Cómo se integran las entrevistas breves con ponentes en un vídeo de evento lo muestra «Eigenkapitalforum con entrevistas» (<a href="https://vimeo.com/1163336941" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
 <h2>3. Fotos para prensa y web</h2>
 <p>Escenario, público, networking, detalles como acreditaciones o catering. Ordenadas por puntos del programa para que prensa y redes sociales encuentren enseguida la adecuada.</p>
 <h2>4. Informe para patrocinadores</h2>
-<p>Imágenes en las que se ven los logotipos y stands de los patrocinadores. Con ellas acredita la presencia acordada y facilita la renovación al año siguiente.</p>
+<p>Imágenes en las que se ven los logotipos y stands de los patrocinadores. Con ellas acredita la presencia acordada y facilita la renovación al año siguiente. La cesión a patrocinadores como terceros la aclaramos en el presupuesto.</p>
 <h2>5. Teaser para el próximo evento</h2>
-<p>Con el material de este año se promociona el próximo evento. Un teaser vertical de 15 segundos sirve para anuncios e historias.</p>
+<p>Con el material de este año se promociona el próximo evento. Un teaser vertical de 15 segundos sirve para historias; el formato vertical y el uso en anuncios de pago los aclaramos en el presupuesto.</p>
 <h2>6. Documentación interna</h2>
 <p>En eventos cerrados suele ser el fin más importante: ponencias para empleados que no pudieron asistir o como justificante ante entidades financiadoras.</p>
 <h2>Qué significa esto para la planificación</h2>
 <p>Para que funcione, acordamos antes qué usos están previstos. Un clip de ponente para LinkedIn, por ejemplo, necesita formato vertical y una frase corta y clara: eso ya lo cuidamos durante el rodaje.</p>
 <h2>Preguntas frecuentes</h2>
 <h3>¿Recibimos también formato vertical?</h3>
-<p>Sí, si lo sabemos de antemano. Entonces ya durante el rodaje cuidamos que lo importante quepa en el centro de la imagen.</p>
+<p>El formato vertical es posible bajo petición si lo sabemos de antemano; si está incluido en el paquete o se cobra como extra figura en su presupuesto. Entonces ya durante el rodaje cuidamos que lo importante quepa en el centro de la imagen.</p>
 """,
 }
 
 PAGES["/ratgeber/eventfilm-kosten/"] = {
     "kicker": "Costes y paquetes", "h1": "¿Cuánto cuesta un vídeo de evento? Paquetes, precios y qué influye en el precio",
     "title": "¿Cuánto cuesta un vídeo de evento? | Mayorov Media",
-    "desc": "Vídeo de evento desde {{PRICE:2h}}: qué incluyen nuestros paquetes, qué factores determinan el precio y cómo encontrar el paquete adecuado para su evento.",
-    "faq": [["¿Hay costes ocultos?", "No. Lo que incluye el paquete está en la tabla de arriba. Los extras, como más horas de rodaje, fotos o una segunda cámara, los indicamos antes en el presupuesto: no paga nada que no se haya acordado."],
+    "desc": "Vídeo de evento desde {{PRICE:2h}} más IVA: qué incluyen nuestros paquetes, qué factores determinan el precio y cómo encontrar el paquete adecuado para su evento.",
+    "faq": [["¿Hay costes ocultos?", "No. Lo que incluye el paquete está en la tabla de arriba. Todo lo demás, por ejemplo horas de rodaje adicionales, una segunda cámara o gastos de desplazamiento, se lo indicamos antes en el presupuesto. Solo paga lo acordado."],
             ["¿Podemos reservar varios días?", "Sí. Para conferencias de varios días preparamos un presupuesto individual."]],
     "html": r"""<p class="intro">«¿Cuánto cuesta?» es la primera pregunta de casi todos los organizadores, y la respuesta «depende» no ayuda a nadie. Por eso trabajamos con paquetes fijos y decimos abiertamente qué incluyen.</p>
 <h2>Nuestros tres paquetes</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th></th><th><strong>Compacto</strong></th><th><strong>Medio día</strong></th><th><strong>Día completo</strong></th></tr></thead><tbody><tr><th scope="row">Precio</th><td>{{PRICE:2h}}</td><td>{{PRICE:4h}}</td><td>{{PRICE:8h}}</td></tr><tr><th scope="row">Tiempo de rodaje</th><td>2 horas</td><td>4 horas</td><td>8 horas</td></tr><tr><th scope="row">Calidad</th><td>Full HD</td><td>4K</td><td>4K</td></tr><tr><th scope="row">Posproducción</th><td>incluida</td><td>incluida</td><td>incluida</td></tr><tr><th scope="row">Rondas de correcciones</th><td>ninguna</td><td>2</td><td>3</td></tr><tr><th scope="row">Música</th><td>con licencia</td><td>con licencia</td><td>con licencia</td></tr><tr><th scope="row">Uso típico</th><td>Clip corto, algunas impresiones</td><td>Evento de tarde con declaraciones y networking</td><td>Conferencia, reunión general, evento de equipo</td></tr></tbody></table></div>
-<p>Todos los precios más IVA. Puede añadir 40 fotos editadas a cualquier paquete por {{PRICE:photos}}. El primer montaje de vídeo llega en un plazo de 48 horas.</p>
+<div class="tblwrap"><table class="tbl"><thead><tr><th></th><th><strong>Compacto</strong></th><th><strong>Medio día</strong></th><th><strong>Día completo</strong></th></tr></thead><tbody><tr><th scope="row">Precio</th><td>{{PRICE:2h}}</td><td>{{PRICE:4h}}</td><td>{{PRICE:8h}}</td></tr><tr><th scope="row">Tiempo de rodaje</th><td>2 horas</td><td>4 horas</td><td>8 horas</td></tr><tr><th scope="row">Calidad</th><td>Full HD</td><td>4K</td><td>4K</td></tr><tr><th scope="row">Posproducción</th><td>incluida</td><td>incluida</td><td>incluida</td></tr><tr><th scope="row">Rondas de correcciones</th><td>ninguna</td><td>2</td><td>3</td></tr><tr><th scope="row">Música</th><td>con licencia</td><td>con licencia</td><td>con licencia</td></tr><tr><th scope="row">Uso típico</th><td>Clip corto, algunas impresiones</td><td>Evento de tarde-noche con discursos y networking</td><td>Conferencia, reunión general, evento de equipo</td></tr></tbody></table></div>
+<p>Todos los precios más IVA. Puede añadir 40 fotos editadas a cualquier paquete por {{PRICE:photos}}; llegan como muy tarde al día siguiente del evento. El primer montaje de vídeo llega en un máximo de 48 horas después del evento. Si su evento dura más que el tiempo de rodaje contratado, puede solicitar horas adicionales.</p>
 <h2>Qué determina el precio de un vídeo de evento</h2>
-<ul><li><strong>Tiempo de rodaje:</strong> el factor más importante. Una recepción de tarde necesita menos tiempo que una conferencia de un día entero.</li><li><strong>Número de cámaras:</strong> para grabaciones completas de ponencias o retransmisiones en directo hace falta más técnica y personal que para un vídeo resumen.</li><li><strong>Volumen de posproducción:</strong> un vídeo resumen se monta más rápido que doce ponencias sueltas con diapositivas y rótulos.</li><li><strong>Extras:</strong> fotos, entrevistas, tomas con dron, subtítulos, versiones verticales para redes sociales.</li></ul>
+<ul><li><strong>Tiempo de rodaje:</strong> el factor más importante. Una recepción de tarde-noche necesita menos tiempo que una conferencia de un día entero.</li><li><strong>Número de cámaras:</strong> para grabaciones completas de ponencias o retransmisiones en directo hace falta más técnica y personal que para un vídeo resumen.</li><li><strong>Volumen de posproducción:</strong> un vídeo resumen se monta más rápido que doce ponencias sueltas con diapositivas y rótulos.</li><li><strong>Extras bajo petición:</strong> por ejemplo horas de rodaje adicionales, una segunda cámara, entrevistas, subtítulos o versiones verticales para redes sociales.</li></ul>
 <h2>Tres ejemplos de cálculo</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Evento</strong></th><th><strong>Paquete</strong></th><th><strong>Precio más IVA</strong></th></tr></thead><tbody><tr><th scope="row">Conferencia de un día entero con fotos</th><td>Día completo + 40 fotos</td><td>{{PRICE:8h}} + {{PRICE:photos}} = {{PRICE:8h+p}}</td></tr><tr><th scope="row">Recepción de tarde con discursos y networking</th><td>Medio día</td><td>{{PRICE:4h}}</td></tr><tr><th scope="row">Clip corto para redes sociales de un evento de empresa</th><td>Compacto</td><td>{{PRICE:2h}}</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Evento</strong></th><th><strong>Paquete</strong></th><th><strong>Precio más IVA</strong></th></tr></thead><tbody><tr><th scope="row">Conferencia de un día entero con fotos</th><td>Día completo + 40 fotos</td><td>{{PRICE:8h}} + {{PRICE:photos}} = {{PRICE:8h+p}}</td></tr><tr><th scope="row">Recepción de tarde-noche con discursos y networking</th><td>Medio día</td><td>{{PRICE:4h}}</td></tr><tr><th scope="row">Clip corto para redes sociales de un evento de empresa</th><td>Compacto</td><td>{{PRICE:2h}}</td></tr></tbody></table></div>
 <h2>¿Qué paquete encaja con su evento?</h2>
-<ul><li><strong>¿Solo necesita unas cuantas impresiones para redes sociales?</strong> Compacto.</li><li><strong>¿Evento de tarde con discursos, bufé y networking?</strong> Medio día.</li><li><strong>¿Conferencia o evento de un día con programa?</strong> Día completo, con fotos si hace falta.</li></ul>
+<ul><li><strong>¿Solo necesita unas cuantas impresiones para redes sociales?</strong> Compacto.</li><li><strong>¿Evento de tarde-noche con discursos, bufé y networking?</strong> Medio día.</li><li><strong>¿Conferencia o evento de un día con programa?</strong> Día completo, con fotos si hace falta.</li></ul>
 <h2>Ejemplos de nuestro trabajo</h2>
 <p>Así son los resultados: una fiesta de verano de empresa (<a href="https://vimeo.com/1053796329" target="_blank" rel="noopener">vídeo en Vimeo</a>), una feria profesional con montaje el mismo día (<a href="https://vimeo.com/866799621" target="_blank" rel="noopener">vídeo en Vimeo</a>) y la inauguración de un hotel (<a href="https://vimeo.com/1010291924" target="_blank" rel="noopener">vídeo en Vimeo</a>).</p>
 <h2>Preguntas frecuentes</h2>
 <h3>¿Hay costes ocultos?</h3>
-<p>No. Lo que incluye el paquete está en la tabla de arriba. Los extras, como más horas de rodaje, fotos o una segunda cámara, los indicamos antes en el presupuesto: no paga nada que no se haya acordado.</p>
+<p>No. Lo que incluye el paquete está en la tabla de arriba. Todo lo demás, por ejemplo horas de rodaje adicionales, una segunda cámara o gastos de desplazamiento, se lo indicamos antes en el presupuesto. Solo paga lo acordado.</p>
 <h3>¿Podemos reservar varios días?</h3>
 <p>Sí. Para conferencias de varios días preparamos un presupuesto individual.</p>
 """,
@@ -499,4 +499,4 @@ PAGES["/ratgeber/eventfilm-kosten/"] = {
 
 FILMS.update({'793651980': 'How we work: Light ’em up! – acentos de luz', '793651930': 'How we work: Focus Fix – corregir el enfoque', '793652229': 'How we work: Transitions – transiciones en el montaje', '793652156': 'How we work: Logo clean up – limpiar logotipos'})
 
-FILMS["562393646"] = "Película industrial: Ceratizit – making-of del show"
+FILMS["562393646"] = "Vídeo industrial: Ceratizit – making-of del show"

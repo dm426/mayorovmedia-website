@@ -31,7 +31,7 @@ SLUGS = {
 
 UI = {
     "home": "Home", "projects": "Projects", "guides": "Guides", "more": "Read more", "faq": "FAQ",
-    "vimeo_note": "Clicking a video loads it from Vimeo.", "play": "Play video", "book_btn": "Book a package",
+    "vimeo_note": "Clicking a video loads it from Vimeo.", "play": "Play video", "book_btn": "Check availability",
     "rating": "<strong>Google: 5.0 out of 5 stars from 15 reviews</strong> (as of 18 December 2026) · Facebook: 5.0 from 7 reviews",
     "case": "Case study", "guide": "Guide",
     "projects_title": "Projects: Event & Corporate Video Frankfurt | Mayorov Media",
@@ -44,11 +44,11 @@ UI = {
                "and works in Frankfurt with partners such as business photographer Jens Braune.</aside>"),
     "cta": {
         "event": ("Planning a conference or corporate event in Frankfurt or the Rhine-Main region?",
-                  "Choose your package online or send us the date and programme. Packages from {{PRICE:2h}} (2 hours) · first cut within 48 hours · photos on request.",
-                  "Book a package", "@book", "Request a quote"),
+                  "Send us a non-binding request with the date and programme – we check availability and send you a quote. Packages from {{PRICE:2h}} plus VAT (2 hours of filming) · first video cut within 48 hours after the event · photos on request.",
+                  "Check availability", "@book", "Request a quote"),
         "firma": ("Want to show your company with the people who really work there?",
                   "We plan the shooting day with you so that your business keeps running. Tell us briefly what you have in mind.",
-                  "Arrange a first call", "#kontakt", ""),
+                  "Tell us about your project", "#kontakt", ""),
     },
 }
 
@@ -56,7 +56,7 @@ QUOTES = {
     "vladimir": ("In our experience, Mayorov Media is very professional and delivers top quality. Highly recommended.", "Vladimir D., Google review (translated from German)"),
     "nikita": ("I have worked with Mayorov Media several times and am very satisfied. Exciting projects, creative execution, reliable communication – always a pleasure!", "Nikita V., Google review (translated from German)"),
     "yuliya": ("Very professional with great results! An individual approach and imaginative solutions!", "Yuliya M., Google review (translated from German)"),
-    "karina": ("Really great photographs, quick delivery and communication!", "Karina S. (KI Park e.V.), Google review"),
+    "karina": ("Really great photographs, quick delivery and communication!", "Karina S. (KI Park e.V.), Google review (original in English)"),
     "niclas": ("Working with Daniel Mayorov and his team went extremely well. I have produced recruiting videos with Mayorov Media several times for companies all over Germany. The productions were always well planned and professionally carried out.", "Niclas B., Google review (translated from German)"),
     "anja": ("Daniel Mayorov looked after my videos really well from start to finish! From the shoot to smaller jobs such as editing and sound – great!", "Anja H., Google review (translated from German)"),
 }
@@ -95,21 +95,21 @@ PAGES = {}
 
 PAGES["/eventfilm-frankfurt/"] = {
     "kicker": "Service", "h1": "Event Video Frankfurt",
-    "title": "Event Video Frankfurt – First Cut in 48 h | Mayorov Media",
-    "desc": "Event videos for conferences, corporate events and celebrations in Frankfurt and Rhine-Main. Fixed packages from {{PRICE:2h}}, first cut within 48 hours.",
+    "title": "Event Video Frankfurt – First Video Cut in 48 h | Mayorov Media",
+    "desc": "Event videos for conferences, corporate events and celebrations in Frankfurt and Rhine-Main. Fixed packages from {{PRICE:2h}} plus VAT, first video cut within 48 hours after the event.",
     "faq": [],
-    "html": r"""<p class="intro">Are you planning an event in Frankfurt or the Rhine-Main region and want a film afterwards that shows what it was like? We film conferences, company parties, anniversaries and evening events and deliver the first cut within 48 hours – at a fixed price.</p>
+    "html": r"""<p class="intro">Are you planning an event in Frankfurt or the Rhine-Main region and want a film afterwards that shows what it was like? We film conferences, company parties, anniversaries and evening events and deliver the first video cut within 48 hours after the event – at a fixed price.</p>
 <h2>What you get out of it</h2>
-<ul><li><strong>Fast:</strong> First cut after 48 hours, while people are still talking about the event. On request even on the same day.</li><li><strong>Predictable:</strong> Three packages with a fixed price instead of timesheets.</li><li><strong>Based in Frankfurt:</strong> We are close by and know almost every event venue in the region.</li></ul>
+<ul><li><strong>Fast:</strong> First video cut within 48 hours after the event, while people are still talking about it. An edit on the same day is possible on request – please ask us early.</li><li><strong>Predictable:</strong> Three packages with a fixed price based on filming time instead of timesheets.</li><li><strong>Based in Frankfurt:</strong> We are close by and know many event venues in the region from previous productions.</li></ul>
 <h2>What we film</h2>
-<ul><li>Speeches, keynotes and programme items</li><li>Atmosphere, guests and networking</li><li>Short statements from guests, speakers or management</li><li>Details: venue, branding, catering, sponsors</li><li>Sports events, for example a cup final in the stadium</li></ul>
+<ul><li>Speeches, keynotes and programme items</li><li>Atmosphere, guests and networking</li><li>Short interviews with guests, speakers or management (on request)</li><li>Details: venue, branding, catering, sponsors</li><li>Sports events, for example a cup final in the stadium</li></ul>
 <h2>How it works</h2>
-<ul><li><strong>1. Short briefing call:</strong> goal, schedule, key people.</li><li><strong>2. Event day:</strong> We arrive before the guests and film unobtrusively.</li><li><strong>3. First cut after 48 hours:</strong> as a link to watch.</li><li><strong>4. Fine-tuning:</strong> revision rounds depending on the package, then the final formats (including vertical for social media).</li></ul>
+<ul><li><strong>1. Non-binding request:</strong> Your request is non-binding: we check availability and send you a quote; the order is only placed once you confirm the quote.</li><li><strong>2. Short briefing call:</strong> goal, schedule, key people.</li><li><strong>3. Event day:</strong> We arrive before the guests and film unobtrusively.</li><li><strong>4. First video cut within 48 hours after the event:</strong> as a link to watch.</li><li><strong>5. Fine-tuning:</strong> revision rounds depending on the package, then the agreed formats (vertical for social media on request).</li></ul>
 <h2>Packages</h2>
-<p>Packages from {{PRICE:2h}} (2 hours) to {{PRICE:8h}} (8 hours), all prices plus VAT. All details and sample calculations are in our <a href="{{P:/ratgeber/eventfilm-kosten/}}">guide “How much does an event video cost?”</a>.</p>
-<h3>Reference films</h3>
+<p>Packages from {{PRICE:2h}} (2 hours of filming) to {{PRICE:8h}} (8 hours of filming), all prices plus VAT. If your event runs longer, additional hours are available on request. All details and sample calculations are in our <a href="{{P:/ratgeber/eventfilm-kosten/}}">guide “How much does an event video cost?”</a> and on our <a href="{{ROOT}}en/prices/">prices page</a>.</p>
+<h3>Reference videos</h3>
 <div class="vgrid">{{VID:885716472}}{{VID:1053796329}}{{VID:1010291924}}{{VID:987127540}}{{VID:718310627}}{{VID:850891077}}</div>
-<p>Faster than 48 hours is possible too: at the Investment Management Exhibition 2023 in Frankfurt the film was finished on the same day – see the <a href="{{P:/projekte/eventfilm-same-day-edit-frankfurt/}}">case study “Same-day event video”</a>.</p>
+<p>On request it can be even faster: at the Investment Management Exhibition 2023 in Frankfurt the film was finished on the same day – see the <a href="{{P:/projekte/eventfilm-same-day-edit-frankfurt/}}">case study “Same-day event video”</a>.</p>
 <p>{{RATING}}</p>
 {{Q:vladimir}}
 {{Q:nikita}}
@@ -119,28 +119,28 @@ PAGES["/eventfilm-frankfurt/"] = {
 PAGES["/konferenz-video-frankfurt/"] = {
     "kicker": "Service", "h1": "Conference Filming & Recording",
     "title": "Conference Filming & Recording Frankfurt | Mayorov Media",
-    "desc": "Record talks, panels and keynotes with several cameras – slides in the picture, sound from the venue desk. Fixed prices, first cut in 48 h.",
-    "faq": [["Do we need several cameras?", "One is often enough for a highlight film. For complete talks, two to three cameras and slides directly in the picture are much better."],
+    "desc": "Filming conferences in Frankfurt: highlight video at package prices; complete recordings of talks with several cameras, slides in the picture and sound from the venue desk on individual quote.",
+    "faq": [["Do we need several cameras?", "One is often enough for a highlight video. For complete talks, two to three cameras and slides directly in the picture are much better."],
             ["What do you need from our venue technicians?", "A fixed position for the wide shot, a slide output (HDMI or SDI) and an audio signal from the venue desk."],
             ["What if a speaker does not want to be filmed?", "Then we stop recording for that item or show only the slides."]],
-    "html": r"""<p class="intro">Talks, panels and keynotes are the capital of a conference – if they are recorded well. We work with up to three cameras, bring the slides into the picture directly from the presentation computer and take the sound from the venue desk. The result is talk videos you can publish without lengthy post-production.</p>
+    "html": r"""<p class="intro">Talks, panels and keynotes are the capital of a conference – if they are recorded well. Depending on the goal, we work with one camera for the highlight video or with up to three cameras, live vision mixing and slides straight from the presentation computer for a complete recording; the sound comes from the venue desk. The result is talk videos you can publish without lengthy post-production.</p>
 <h2>What you get out of it</h2>
-<ul><li><strong>Readable slides:</strong> straight from the presentation computer instead of filmed off the screen.</li><li><strong>Clean sound:</strong> from the venue desk, not from the room.</li><li><strong>Reusable:</strong> complete talks, a highlight film and speaker clips from one shoot.</li></ul>
+<ul><li><strong>Readable slides:</strong> straight from the presentation computer instead of filmed off the screen.</li><li><strong>Clean sound:</strong> from the venue desk, not from the room.</li><li><strong>Reusable:</strong> one shooting day can produce complete talks, a highlight video and speaker clips – we define what you need in the quote.</li></ul>
 <h2>What we record</h2>
-<ul><li>Keynotes and talks with slides</li><li>Panels and discussions with several people</li><li>Questions from the audience</li><li>Interviews with speakers on the sidelines of the conference</li><li>Highlight film and speaker clips for LinkedIn</li></ul>
+<ul><li>Keynotes and talks with slides</li><li>Panels and discussions with several people</li><li>Questions from the audience</li><li>Short interviews with speakers on the sidelines of the conference (on request)</li><li>Highlight video and speaker clips for LinkedIn</li></ul>
 <h2>How it works</h2>
-<ul><li><strong>1. Briefing call:</strong> programme, goal, venue technology (checklist in our <a href="{{P:/ratgeber/konferenz-filmen-checkliste/}}">guide “Filming a conference: checklist”</a>).</li><li><strong>2. Coordination with the venue technicians:</strong> camera positions, slide output, audio signal.</li><li><strong>3. Conference day:</strong> set-up before the programme starts, recording with live vision mixing.</li><li><strong>4. Delivery:</strong> first cut after 48 hours, then the final formats.</li></ul>
+<ul><li><strong>1. Briefing call:</strong> programme, goal, venue technology (checklist in our <a href="{{P:/ratgeber/konferenz-filmen-checkliste/}}">guide “Filming a conference: checklist”</a>).</li><li><strong>2. Coordination with the venue technicians:</strong> camera positions, slide output, audio signal.</li><li><strong>3. Conference day:</strong> set-up before the programme starts, filming – with live vision mixing for complete recordings.</li><li><strong>4. Delivery:</strong> first video cut of the highlight video within 48 hours after the event; the delivery time for complete recordings of talks is set out in the quote.</li></ul>
 <h2>Packages</h2>
-<p>From {{PRICE:8h}} plus VAT (full day). For a multi-camera recording with live vision mixing we prepare an individual quote. Details in our <a href="{{P:/ratgeber/eventfilm-kosten/}}">guide “How much does an event video cost?”</a>.</p>
-<h3>Reference films</h3>
+<p><strong>Highlight video of your conference:</strong> with our event packages – 2, 4 or 8 hours of filming from {{PRICE:2h}} plus VAT; for a full conference day, for example, the full-day package for {{PRICE:8h}}. <strong>Complete recording of all talks, individual talks, several cameras with live vision mixing, parallel stages or livestream:</strong> individual quote. Details in our <a href="{{P:/ratgeber/eventfilm-kosten/}}">guide “How much does an event video cost?”</a>.</p>
+<h3>Reference videos</h3>
 <div class="vgrid">{{VID:1095708301}}{{VID:866799621}}{{VID:915282007}}{{VID:893516099}}{{VID:774902431}}{{VID:1163336941}}</div>
-<p>For specialist congresses with speaker statements: “Eigenkapitalforum with interviews” shows how talks and short interviews come together in one film.</p>
+<p>For specialist congresses with short interviews: “Eigenkapitalforum with interviews” shows how talks and short interviews come together in one film.</p>
 <p>{{RATING}}</p>
 {{Q:yuliya}}
 {{Q:vladimir}}
 <h2>Frequently asked questions</h2>
 <h3>Do we need several cameras?</h3>
-<p>One is often enough for a highlight film. For complete talks, two to three cameras and slides directly in the picture are much better.</p>
+<p>One is often enough for a highlight video. For complete talks, two to three cameras and slides directly in the picture are much better.</p>
 <h3>What do you need from our venue technicians?</h3>
 <p>A fixed position for the wide shot, a slide output (HDMI or SDI) and an audio signal from the venue desk.</p>
 <h3>What if a speaker does not want to be filmed?</h3>
@@ -152,7 +152,7 @@ PAGES["/eventfotograf-frankfurt/"] = {
     "kicker": "Service", "h1": "Event Photographer Frankfurt",
     "title": "Event Photographer Frankfurt | Mayorov Media",
     "desc": "Event photography for conferences and corporate events in Frankfurt: stage, audience, networking, details – delivered sorted and edited.",
-    "faq": [["May we use the photos freely?", "Yes, for your own communication including press and social media."],
+    "faq": [["How may we use the photos?", "Usage rights are included for social media, your website, internal communication and promoting your next event. Paid media, TV/cinema or passing material on to third parties are agreed in the quote."],
             ["What about guests who do not want to be photographed?", "We look out for markers and leave those people out."]],
     "html": r"""<p class="intro">Good event photos show not only who was on stage but also how the audience reacted. We photograph the stage, guests, networking and details and deliver the edited pictures as a download gallery – ready for press, website and sponsors.</p>
 <h2>What you get out of it</h2>
@@ -160,17 +160,17 @@ PAGES["/eventfotograf-frankfurt/"] = {
 <h2>What we photograph</h2>
 <ul><li>Speakers, panels and award ceremonies</li><li>Audience and reactions</li><li>Networking and breaks</li><li>Sponsors, stands and branding</li><li>Venue and details</li></ul>
 <h2>How it works</h2>
-<ul><li><strong>1. Briefing call:</strong> programme and a list of must-have pictures (who absolutely has to be in the picture?).</li><li><strong>2. Event day:</strong> photos throughout the whole programme.</li><li><strong>3. Editing:</strong> selection, colour, cropping.</li><li><strong>4. Delivery:</strong> download gallery with all pictures in web and print quality.</li></ul>
+<ul><li><strong>1. Briefing call:</strong> programme and a list of must-have pictures (who absolutely has to be in the picture?).</li><li><strong>2. Event day:</strong> photos during the booked time.</li><li><strong>3. Editing:</strong> selection, colour, cropping.</li><li><strong>4. Delivery:</strong> the edited photos in web and print quality as a download gallery, the day after the event at the latest.</li></ul>
 <h2>Prices</h2>
-<p>40 edited photos are available with every video package for {{PRICE:photos}} plus VAT.</p>
-<h3>Reference films</h3>
+<p>We offer event photos as an add-on to our video packages: 40 edited photos for {{PRICE:photos}} plus VAT, delivered the day after the event at the latest. You only need photos without a video, or more than 40 pictures? We will prepare an individual quote.</p>
+<h3>Behind the scenes</h3>
 <div class="vgrid">{{VID:846428069}}</div>
 <p>{{RATING}}</p>
 {{Q:karina}}
 {{Q:yuliya}}
 <h2>Frequently asked questions</h2>
-<h3>May we use the photos freely?</h3>
-<p>Yes, for your own communication including press and social media.</p>
+<h3>How may we use the photos?</h3>
+<p>Usage rights are included for social media, your website, internal communication and promoting your next event. Paid media, TV/cinema or passing material on to third parties are agreed in the quote.</p>
 <h3>What about guests who do not want to be photographed?</h3>
 <p>We look out for markers and leave those people out.</p>
 """,
@@ -183,16 +183,16 @@ PAGES["/imagefilm-frankfurt/"] = {
     "faq": [["Do our employees have to act?", "No. We show real activities and have conversations instead of making people learn lines by heart."]],
     "html": r"""<p class="intro">A corporate video works when it shows the people who really work for you. We plan the shooting day together with you, put your team at ease in front of the camera and film in a way that lets your business keep running.</p>
 <h2>What you get out of it</h2>
-<ul><li><strong>Real instead of staged:</strong> your employees, your rooms, your processes.</li><li><strong>No downtime:</strong> a shooting schedule with fixed time slots per area.</li><li><strong>More than one film:</strong> one shooting day produces the main film plus short clips and photos for social media and job adverts.</li></ul>
+<ul><li><strong>Real instead of staged:</strong> your employees, your rooms, your processes.</li><li><strong>No downtime:</strong> a shooting schedule with fixed time slots per area.</li><li><strong>More than one video:</strong> besides the main video, one shooting day can also produce short clips and photos for social media and job adverts – we define what you need in the quote.</li></ul>
 <h2>What companies book us for</h2>
 <ul><li>Corporate video for website and trade fairs</li><li>Recruiting video for job adverts and careers page</li><li>Interviews with management and employees</li><li>Anniversary films</li><li>Short clips for LinkedIn and Instagram</li></ul>
 <h2>How it works</h2>
 <ul><li><strong>1. Concept:</strong> message, target group, locations, people.</li><li><strong>2. Shooting schedule:</strong> time slots per area, contact persons, volunteers in front of the camera.</li><li><strong>3. Shooting day:</strong> interviews, work scenes, cutaway shots.</li><li><strong>4. Editing and revisions:</strong> first cut, feedback, final formats.</li></ul>
 <h2>Prices</h2>
-<p>We calculate corporate and recruiting videos individually. Tell us briefly what you have in mind – you will receive a fixed-price quote.</p>
-<h3>Reference films</h3>
+<p>We calculate corporate and recruiting videos individually. <a href="{{ROOT}}en/booking/?leistung=imagefilm">Tell us about your project</a> – you will receive an individual quote with a fixed price and delivery time.</p>
+<h3>Reference videos</h3>
 <div class="vgrid">{{VID:954359975}}{{VID:1064687077}}{{VID:937465825}}{{VID:769673585}}{{VID:769671330}}</div>
-<p>Recruiting videos are also available in vertical format for Instagram and TikTok, e.g. Geiger warehouse logistics (<a href="https://vimeo.com/954360110" target="_blank" rel="noopener">film on Vimeo</a>).</p>
+<p>On request, recruiting videos are also available in vertical format for Instagram and TikTok, e.g. Geiger warehouse logistics (<a href="https://vimeo.com/954360110" target="_blank" rel="noopener">film on Vimeo</a>).</p>
 <p>{{RATING}}</p>
 {{Q:niclas}}
 {{Q:anja}}
@@ -211,7 +211,7 @@ PAGES["/projekte/konferenz-aufzeichnung-medizin-gipfel/"] = {
 <p class="glance"><strong>At a glance:</strong> 2 days · 3 cameras · live vision mixing on site · slides straight from the presentation computer</p>
 <dl class="facts"><dt>Event</dt><dd>Heart Failure and CKD Management Summit</dd><dt>Service</dt><dd>3 cameras, vision mixer, recording</dd><dt>Result</dt><dd>Recordings of the talks</dd></dl>
 {{FIG:konferenz-buehne-led-waende.jpg|Before the programme starts: test patterns on both LED walls, stage with lectern and panel armchairs.}}
-<h3>More of our conference films</h3>
+<h3>Conference videos from other projects</h3>
 <div class="vgrid">{{VID:915282007}}</div>
 <p>There is no published recording of the summit; this article is a technical look at the multi-camera set-up.</p>
 <h2>The brief</h2>
@@ -272,7 +272,7 @@ PAGES["/projekte/recruitingfilm-geiger/"] = {
 <p class="glance"><strong>At a glance:</strong> several locations within the company · real employees instead of actors · large lights and gimbal</p>
 <dl class="facts"><dt>Client</dt><dd>Alois Geiger Söhne, Aschaffenburg<span class="facts-sub">Wholesaler of timber, wood flooring and floor coverings, for more than 165 years, six locations</span></dd><dt>Scope</dt><dd>Locations: office, warehouse, workshop, break room, vehicle fleet</dd><dt>Crew</dt><dd>Direction, camera, lighting, sound, gimbal, editing, colour grading</dd></dl>
 {{FIG:imagefilm-dreh-buero.jpg|Scene in the office: large, soft light sources make the room bright and friendly.}}
-<h3>The film from this project</h3>
+<h3>The video from this project</h3>
 <div class="vgrid">{{VID:954359975}}{{VID:954360110}}</div>
 <h3>Another film for Geiger</h3>
 <div class="vgrid">{{VID:1019813680}}</div>
@@ -305,7 +305,7 @@ PAGES["/projekte/interviewfilm-frankfurt-mainufer/"] = {
 <p class="glance"><strong>At a glance:</strong> two locations · outdoor shots by the Main · seated interview with side lighting · part of a 6-minute science film</p>
 <dl class="facts"><dt>Location</dt><dd>Banks of the Main and interior, Frankfurt</dd><dt>Date</dt><dd>Film published on 14 December 2020</dd><dt>Brief</dt><dd>Frankfurt part of the science film “Magic Targets for Paul Ehrlich’s Magic Bullets” (fbb biomed)</dd><dt>Format</dt><dd>Outdoor scene plus seated interview, complete film 6:09 minutes</dd></dl>
 {{FIG:interviewfilm-sitzinterview.jpg|Still from the finished film: the seated interview with side lighting.}}
-<h3>The film from this project</h3>
+<h3>The video from this project</h3>
 <div class="vgrid">{{VID:490733983}}</div>
 <p>Mayorov Media filmed the Frankfurt part of this science film.</p>
 <h2>The brief</h2>
@@ -331,7 +331,7 @@ PAGES["/projekte/ausstellungseroeffnung-museum-frankfurt/"] = {
 <p class="glance"><strong>At a glance:</strong> exhibition filmed in advance · opening covered without extra lighting</p>
 <dl class="facts"><dt>Location</dt><dd>Museum für Kommunikation Frankfurt</dd><dt>Exhibition</dt><dd>“STREIT. Eine Annäherung”</dd><dt>Delivery</dt><dd>Exhibition teaser (1:33)</dd></dl>
 {{FIG:ausstellungseroeffnung-foyer.jpg|Full foyer at the opening: filming speeches without extra lighting.}}
-<h3>The film from this project</h3>
+<h3>The video from this project</h3>
 <div class="vgrid">{{VID:777942527}}</div>
 <h3>Another film for the museum</h3>
 <div class="vgrid">{{VID:480902768}}</div>
@@ -353,8 +353,8 @@ PAGES["/einblicke/eventtag-hinter-den-kulissen/"] = {
     "desc": "Packing, set-up, filming, editing while the event is still running: an honest look behind the scenes of an event day with Mayorov Media.",
     "faq": [],
     "html": r"""<p class="intro">An event day does not begin with the first talk but the evening before, with a fully loaded equipment trolley. A look at what clients do not normally see.</p>
-<p class="glance"><strong>At a glance:</strong> four steps · editing desk right at the venue on request · first cut within 48 hours</p>
-<dl class="facts"><dt>For whom</dt><dd>Organisers who want to know what happens on the event day</dd><dt>Delivery time</dt><dd>First cut within 48 hours, photos on request</dd><dt>Revisions</dt><dd>none, 2 or 3 rounds depending on the package</dd></dl>
+<p class="glance"><strong>At a glance:</strong> four steps · editing desk right at the venue on request · first video cut within 48 hours</p>
+<dl class="facts"><dt>For whom</dt><dd>Organisers who want to know what happens on the event day</dd><dt>Delivery time</dt><dd>First video cut within 48 hours after the event, booked photos the day after the event at the latest</dd><dt>Revisions</dt><dd>none, 2 or 3 rounds depending on the package</dd></dl>
 {{FIG:eventtag-transportwagen-equipment.jpg|The evening before: everything goes onto one trolley.}}
 <h3>Our team at work</h3>
 <div class="vgrid">{{VID:562393646}}{{VID:783682791}}{{VID:846428069}}</div>
@@ -365,23 +365,23 @@ PAGES["/einblicke/eventtag-hinter-den-kulissen/"] = {
 <p>We arrive before the guests, collect our accreditation, talk to the venue technicians and set up the fixed cameras. During the programme we work on the move: in the hall, on the floor, at interviews outside the building.</p>
 <div class="figs">{{FIG:eventtag-interview-im-freien.jpg|Interview outdoors – sound and camera are set up properly here too.}}{{FIG:eventtag-schnittplatz-location.jpg|Editing desk right at the venue for quick clips.}}</div>
 <h2>While the event is still running: editing</h2>
-<p>If the client needs material very quickly, for example for social media the same evening, we set up an editing desk right at the venue. The first clips are created while the event is still going on.</p>
+<p>If the client needs material very quickly, for example for social media the same evening, we set up an editing desk right at the venue on request. The first clips are created while the event is still going on.</p>
 <p>One example is the <a href="{{P:/projekte/eventfilm-same-day-edit-frankfurt/}}">case study “Same-day event video”</a>: at the Investment Management Exhibition 2023 the film was finished on the same day.</p>
 {{FIG:ablauf-erstgespraech-bis-lieferung.png|Our process from the first call to delivery (labels in German).}}
 <h2>Afterwards: delivery</h2>
-<p>The edited photos – if booked – arrive the day after the event at the latest, the first video cut within 48 hours. How many revision rounds are included depends on the package: none with the 2-hour package, two with the half day, three with the full day.</p>
+<p>The edited photos – if booked – arrive the day after the event at the latest, the first video cut within 48 hours after the event. How many revision rounds are included depends on the package: none with the 2-hour package, two with the half day, three with the full day.</p>
 """,
 }
 
 PAGES["/projekte/eventfilm-same-day-edit-frankfurt/"] = {
     "kicker": "Same-day edit", "h1": "Same-day event video: Investment Management Exhibition 2023",
-    "title": "Same-Day Edit: Event Video on the Same Day | Mayorov Media",
+    "title": "Same-Day Edit: Event Video Edited on the Event Day | Mayorov Media",
     "desc": "Project report: event video for the Investment Management Exhibition 2023 in Frankfurt – filmed, edited and delivered on the same day.",
     "faq": [],
     "html": r"""<p class="intro">An event video has the greatest impact while the event is still running: it can be shared in the evening and shown the next morning. For that, the edit has to be finished the same day.</p>
 <p class="glance"><strong>At a glance:</strong> trade exhibition of the investment industry · film 2:35 minutes · filming and editing on the same day · we have covered the IME since 2022</p>
 <dl class="facts"><dt>Event</dt><dd>Investment Management Exhibition (IME) 2023, motto “#buildingbridges”</dd><dt>Date and place</dt><dd>14–15 September 2023, Frankfurt am Main</dd><dt>Service</dt><dd>Event video with editing and delivery on the same day · client since 2022</dd><dt>Result</dt><dd>Event video, 2:35 minutes</dd></dl>
-<h3>The film from this project</h3>
+<h3>The video from this project</h3>
 <div class="vgrid">{{VID:866799621}}</div>
 <h3>Our film of IME 2022</h3>
 <div class="vgrid">{{VID:751280973}}</div>
@@ -396,7 +396,7 @@ PAGES["/projekte/eventfilm-same-day-edit-frankfurt/"] = {
 <h2>The result</h2>
 <p>An event video of 2:35 minutes, delivered on the same day. The organiser had already booked us in 2022 and came back in 2023 – for us the best kind of feedback.</p>
 <h2>Tip for organisers</h2>
-<p>If you need the film on the same day, say so when you book – not on the event day. Decide who approves it and send logo, colours and programme in advance. Then a finished film in the evening is realistic.</p>
+<p>An edit on the same day is possible on request; we state the effort and price in the quote beforehand. If you need the video on the same day, mention it in your request – not on the event day. Decide who approves it and send logo, colours and programme in advance. Then a finished film in the evening is realistic.</p>
 """,
 }
 
@@ -405,7 +405,7 @@ PAGES["/ratgeber/interview-video-unternehmen/"] = {
     "title": "Corporate Interview Video: How It Works | Mayorov Media",
     "desc": "How an interview shoot works, how long it takes and how interviewees prepare – with a sketch of our interview set-up.",
     "faq": [["Do the interviewees get the questions in advance?", "Yes, as bullet points. Answers prepared word for word almost always sound read out on camera."],
-            ["Can we see the interview before it is published?", "Yes. You receive a first cut and can ask for changes. The half-day and full-day packages include two and three revision rounds respectively, the compact package none."]],
+            ["Can we see the interview before it is published?", "Yes. You receive a first cut and can ask for changes. How many revision rounds are included is stated in your quote."]],
     "html": r"""<p class="intro">Interviews are the heart of almost every corporate film: management, experts and employees tell the story in their own words. For this to work on camera, two things are needed: a calm, professional set-up and interviewees who know what to expect.</p>
 <h2>How an interview shoot works</h2>
 <ul><li><strong>Briefing call (15–30 minutes, by phone):</strong> We clarify the goal of the film, the interviewees and the topics. We send the questions in advance as bullet points, not as a finished text.</li><li><strong>Set-up:</strong> We set up camera, lights and sound before the interviewees arrive.</li><li><strong>Interview (15–30 minutes per person):</strong> A relaxed conversation, not an interrogation. Slips of the tongue are no problem, we cut them out.</li><li><strong>Cutaway shots (30–60 minutes):</strong> The person at work, at their desk, talking to colleagues – so that the film does not consist only of “talking heads”.</li></ul>
@@ -420,7 +420,7 @@ PAGES["/ratgeber/interview-video-unternehmen/"] = {
 <h3>Do the interviewees get the questions in advance?</h3>
 <p>Yes, as bullet points. Answers prepared word for word almost always sound read out on camera.</p>
 <h3>Can we see the interview before it is published?</h3>
-<p>Yes. You receive a first cut and can ask for changes. The half-day and full-day packages include two and three revision rounds respectively, the compact package none.</p>
+<p>Yes. You receive a first cut and can ask for changes. How many revision rounds are included is stated in your quote.</p>
 """,
 }
 
@@ -428,21 +428,21 @@ PAGES["/ratgeber/konferenz-filmen-checkliste/"] = {
     "kicker": "Conference & checklist", "h1": "Filming a conference: the checklist for organisers",
     "title": "Filming a Conference: Checklist | Mayorov Media",
     "desc": "What organisers should clarify before the shoot: programme, camera positions, slides, sound, consent, delivery formats – with timeline and cost.",
-    "faq": [["Do we need several cameras for a conference?", "One camera is often enough for a highlight film. If complete talks are to be published, two to three cameras and slides directly in the picture are much better."],
+    "faq": [["Do we need several cameras for a conference?", "One camera is often enough for a highlight video. If complete talks are to be published, two to three cameras and slides directly in the picture are much better."],
             ["What if a speaker does not want to be filmed?", "Then we stop recording for that item or show only the slides. This should be noted in the programme beforehand."]],
     "html": r"""<p class="intro">Most problems with conference videos do not arise on the event day but because a question was not asked beforehand. We go through this checklist with every client in the briefing call – you can also use it if you work with another team.</p>
 <h2>The timeline</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>When</strong></th><th><strong>What</strong></th></tr></thead><tbody><tr><th scope="row">6 weeks before</th><td>Define the goal (highlight film, complete talks, livestream, social media), request a team, clarify the budget</td></tr><tr><th scope="row">4 weeks before</th><td>Add a notice about photo and video recordings to the registration</td></tr><tr><th scope="row">2 weeks before</th><td>Send the programme with times and speaker names to the team; put the team in touch with the venue technicians</td></tr><tr><th scope="row">1 week before</th><td>Agree camera positions, slide output and audio signal with the venue technicians; decide on interview partners</td></tr><tr><th scope="row">Day before / morning</th><td>Set-up, test picture, sound check; short alignment with the host</td></tr><tr><th scope="row">Afterwards</th><td>Approval of the first cut, distribution of the formats to press, sponsors, social media</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>When</strong></th><th><strong>What</strong></th></tr></thead><tbody><tr><th scope="row">6 weeks before</th><td>Define the goal (highlight video, complete talks, livestream, social media), request a team, clarify the budget</td></tr><tr><th scope="row">4 weeks before</th><td>Add a notice about photo and video recordings to the registration</td></tr><tr><th scope="row">2 weeks before</th><td>Send the programme with times and speaker names to the team; put the team in touch with the venue technicians</td></tr><tr><th scope="row">1 week before</th><td>Agree camera positions, slide output and audio signal with the venue technicians; decide on interview partners</td></tr><tr><th scope="row">Day before / morning</th><td>Set-up, test picture, sound check; short alignment with the host</td></tr><tr><th scope="row">Afterwards</th><td>Approval of the first cut, distribution of the formats to press, sponsors, social media</td></tr></tbody></table></div>
 <h2>The checklist</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Topic</strong></th><th><strong>What to clarify</strong></th></tr></thead><tbody><tr><th scope="row">Goal</th><td>What will the material be used for? Who will watch it?</td></tr><tr><th scope="row">Programme</th><td>Schedule with times, names of the speakers, who is particularly important (keynote, sponsor, board)?</td></tr><tr><th scope="row">Camera positions</th><td>Fixed place for the wide shot with a clear view, power nearby</td></tr><tr><th scope="row">Slides</th><td>Is there an HDMI or SDI output at the venue’s control desk?</td></tr><tr><th scope="row">Sound</th><td>Do we get a signal from the venue desk? Are there handheld microphones for audience questions?</td></tr><tr><th scope="row">Light</th><td>Is the stage lit? Are LED walls very bright?</td></tr><tr><th scope="row">Interviews</th><td>With whom, when, where? A quiet room for 30 minutes is enough.</td></tr><tr><th scope="row">Delivery</th><td>Which formats (16:9, 9:16, subtitles), by when, to whom?</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Topic</strong></th><th><strong>What to clarify</strong></th></tr></thead><tbody><tr><th scope="row">Goal</th><td>What will the material be used for? Who will watch it?</td></tr><tr><th scope="row">Programme</th><td>Schedule with times, names of the speakers, who is particularly important (keynote, sponsor, board)?</td></tr><tr><th scope="row">Camera positions</th><td>Fixed place for the camera that shows the whole room, with a clear view and power nearby</td></tr><tr><th scope="row">Slides</th><td>Is there an HDMI or SDI output at the venue’s control desk?</td></tr><tr><th scope="row">Sound</th><td>Do we get a signal from the venue desk? Are there handheld microphones for audience questions?</td></tr><tr><th scope="row">Light</th><td>Is the stage lit? Are LED walls very bright?</td></tr><tr><th scope="row">Interviews</th><td>With whom, when, where? A quiet room for 30 minutes is enough.</td></tr><tr><th scope="row">Delivery</th><td>Which formats (16:9, 9:16, subtitles), by when, to whom?</td></tr></tbody></table></div>
 <p>What a set-up with three cameras and a control desk looks like in practice is shown in the sketch in the <a href="{{P:/projekte/konferenz-aufzeichnung-medizin-gipfel/}}">case study “Medical summit with three cameras”</a>.</p>
 <h2>Consent and data protection</h2>
 <p>At events in Germany, photo and video recordings are governed by the German Art Copyright Act (Kunsturhebergesetz) and the GDPR. What works well: a clear notice at registration and at the entrance, a camera-free area and a way for guests to mark themselves if they do not want to be in the picture. Organisers should clarify the exact wording with their legal advisers – we help with notice texts.</p>
 <h2>How much does it cost to record a conference?</h2>
-<p>Packages from {{PRICE:2h}} (2 hours) to {{PRICE:8h}} (8 hours) plus VAT; for a full-day conference the full-day package is the right fit. All details and sample calculations are in our <a href="{{P:/ratgeber/eventfilm-kosten/}}">guide “How much does an event video cost?”</a>.</p>
+<p>For a highlight video of your conference, use our event packages: 2, 4 or 8 hours of filming from {{PRICE:2h}} plus VAT; for a full conference day, for example, the full-day package for {{PRICE:8h}}. Complete recordings of all talks, individual talks, several cameras with live vision mixing, parallel stages or livestream are quoted individually. All details and sample calculations are in our <a href="{{P:/ratgeber/eventfilm-kosten/}}">guide “How much does an event video cost?”</a>.</p>
 <h2>Frequently asked questions</h2>
 <h3>Do we need several cameras for a conference?</h3>
-<p>One camera is often enough for a highlight film. If complete talks are to be published, two to three cameras and slides directly in the picture are much better.</p>
+<p>One camera is often enough for a highlight video. If complete talks are to be published, two to three cameras and slides directly in the picture are much better.</p>
 <h3>What if a speaker does not want to be filmed?</h3>
 <p>Then we stop recording for that item or show only the slides. This should be noted in the programme beforehand.</p>
 """,
@@ -451,51 +451,51 @@ PAGES["/ratgeber/konferenz-filmen-checkliste/"] = {
 PAGES["/ratgeber/eventvideo-verwendungen/"] = {
     "kicker": "Event footage & reuse", "h1": "What do you get from one shooting day? Six uses for your event footage",
     "title": "Event Video: 6 Uses for One Shooting Day | Mayorov Media",
-    "desc": "Highlight film, speaker clips, press photos, sponsor report, teaser, documentation: how organisers get months of material from one shooting day.",
-    "faq": [["Do we also get vertical format?", "Yes, if we know beforehand. Then we make sure during filming that the important things fit into the centre of the frame."]],
+    "desc": "Highlight video, speaker clips, press photos, sponsor report, teaser, documentation: how organisers get months of material from one shooting day.",
+    "faq": [["Do we also get vertical format?", "Vertical format is available on request if we know beforehand – whether it is included in the package or charged as an extra is stated in your quote. We then make sure during filming that the important things fit into the centre of the frame."]],
     "html": r"""<p class="intro">Many organisers book an event video and end up using exactly one film. Yet one shooting day holds material for months – if you think about it beforehand.</p>
 {{FIG:drehtag-sechs-verwendungen.png|One shooting day, six uses (labels in German).}}
-<h2>1. Highlight film</h2>
-<p>60 seconds to a good 2 minutes for website, newsletter and next year’s invitation. It shows atmosphere, people and the most important moments. Example: Gauditours summer party (2:08, <a href="https://vimeo.com/1053796329" target="_blank" rel="noopener">film on Vimeo</a>).</p>
+<h2>1. Highlight video</h2>
+<p>Usually one to three minutes, depending on the event – for website, newsletter and next year’s invitation. It shows atmosphere, people and the most important moments. Example: Gauditours summer party (2:08, <a href="https://vimeo.com/1053796329" target="_blank" rel="noopener">film on Vimeo</a>).</p>
 <h2>2. Speaker clips</h2>
-<p>30 to 60 seconds per speaker with the strongest sentence of the talk. Ideal for LinkedIn – and speakers like to share their own clip, which multiplies the reach of the event. How speaker statements are built into an event video is shown in “Eigenkapitalforum with interviews” (<a href="https://vimeo.com/1163336941" target="_blank" rel="noopener">film on Vimeo</a>).</p>
+<p>30 to 60 seconds per speaker with the strongest sentence of the talk. Ideal for LinkedIn – and speakers like to share their own clip, which multiplies the reach of the event. How short interviews with speakers are built into an event video is shown in “Eigenkapitalforum with interviews” (<a href="https://vimeo.com/1163336941" target="_blank" rel="noopener">film on Vimeo</a>).</p>
 <h2>3. Photos for press and website</h2>
 <p>Stage, audience, networking, details such as name badges or catering. Sorted by programme item so that press and social media find the right picture straight away.</p>
 <h2>4. Sponsor report</h2>
-<p>Pictures in which the sponsors’ logos and stands are visible. This documents the agreed presence – and makes renewal next year easier.</p>
+<p>Pictures in which the sponsors’ logos and stands are visible. This documents the agreed presence – and makes renewal next year easier. Passing material on to sponsors as third parties is agreed in the quote.</p>
 <h2>5. Teaser for the next event</h2>
-<p>This year’s material promotes next year’s event. A 15-second vertical teaser is suitable for ads and stories.</p>
+<p>This year’s material promotes next year’s event. A 15-second vertical teaser is suitable for stories; vertical format and use in paid ads are agreed in the quote.</p>
 <h2>6. Internal documentation</h2>
 <p>Often the most important purpose for closed events: talks for employees who could not attend, or as evidence for funding bodies.</p>
 <h2>What this means for planning</h2>
 <p>For this to work, we agree in advance which uses are planned. A speaker clip for LinkedIn, for example, needs a vertical format and a short, clear sentence – we then pay attention to that during filming.</p>
 <h2>Frequently asked questions</h2>
 <h3>Do we also get vertical format?</h3>
-<p>Yes, if we know beforehand. Then we make sure during filming that the important things fit into the centre of the frame.</p>
+<p>Vertical format is available on request if we know beforehand – whether it is included in the package or charged as an extra is stated in your quote. We then make sure during filming that the important things fit into the centre of the frame.</p>
 """,
 }
 
 PAGES["/ratgeber/eventfilm-kosten/"] = {
     "kicker": "Costs & packages", "h1": "How much does an event video cost? Packages, prices and what affects the price",
     "title": "How Much Does an Event Video Cost? | Mayorov Media",
-    "desc": "Event video from {{PRICE:2h}}: what our packages include, which factors determine the price and how to find the right package for your event.",
-    "faq": [["Are there hidden costs?", "No. What the package includes is in the table above. Extras such as additional filming hours, photos or a second camera are stated in the quote beforehand – you pay nothing that has not been agreed."],
+    "desc": "Event video from {{PRICE:2h}} plus VAT: what our packages include, which factors determine the price and how to find the right package for your event.",
+    "faq": [["Are there hidden costs?", "No. What the package includes is in the table above. Anything beyond that – for example additional filming hours, a second camera or travel costs – is stated in the quote beforehand. You only pay what has been agreed."],
             ["Can we book several days?", "Yes. For conferences lasting several days we prepare an individual quote."]],
     "html": r"""<p class="intro">“What does it cost?” is the first question from almost every organiser – and the answer “it depends” helps no one. That is why we work with fixed packages and say openly what is in them.</p>
 <h2>Our three packages</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th></th><th><strong>Compact</strong></th><th><strong>Half day</strong></th><th><strong>Full day</strong></th></tr></thead><tbody><tr><th scope="row">Price</th><td>{{PRICE:2h}}</td><td>{{PRICE:4h}}</td><td>{{PRICE:8h}}</td></tr><tr><th scope="row">Filming time</th><td>2 hours</td><td>4 hours</td><td>8 hours</td></tr><tr><th scope="row">Quality</th><td>Full HD</td><td>4K</td><td>4K</td></tr><tr><th scope="row">Post-production</th><td>included</td><td>included</td><td>included</td></tr><tr><th scope="row">Revision rounds</th><td>none</td><td>2</td><td>3</td></tr><tr><th scope="row">Music</th><td>licensed</td><td>licensed</td><td>licensed</td></tr><tr><th scope="row">Typical use</th><td>Short clip, a few impressions</td><td>Evening event with statements and networking</td><td>Conference, town hall, team event</td></tr></tbody></table></div>
-<p>All prices plus VAT. You can add 40 edited photos to any package for {{PRICE:photos}}. The first video cut arrives within 48 hours.</p>
+<div class="tblwrap"><table class="tbl"><thead><tr><th></th><th><strong>Compact</strong></th><th><strong>Half-day coverage</strong></th><th><strong>Full-day event coverage</strong></th></tr></thead><tbody><tr><th scope="row">Price</th><td>{{PRICE:2h}}</td><td>{{PRICE:4h}}</td><td>{{PRICE:8h}}</td></tr><tr><th scope="row">Filming time</th><td>2 hours</td><td>4 hours</td><td>8 hours</td></tr><tr><th scope="row">Quality</th><td>Full HD</td><td>4K</td><td>4K</td></tr><tr><th scope="row">Post-production</th><td>included</td><td>included</td><td>included</td></tr><tr><th scope="row">Revision rounds</th><td>none</td><td>2</td><td>3</td></tr><tr><th scope="row">Music</th><td>licensed</td><td>licensed</td><td>licensed</td></tr><tr><th scope="row">Typical use</th><td>Short clip, a few impressions</td><td>Evening event with speeches and networking</td><td>Conference, town hall, team event</td></tr></tbody></table></div>
+<p>All prices plus VAT. You can add 40 edited photos to any package for {{PRICE:photos}}; they arrive the day after the event at the latest. The first video cut arrives within 48 hours after the event. If your event runs longer than the booked filming time, additional hours are available on request.</p>
 <h2>What determines the price of an event video</h2>
-<ul><li><strong>Filming time:</strong> The biggest factor. An evening reception needs less time than a full-day conference.</li><li><strong>Number of cameras:</strong> Complete recordings of talks or livestreams need more equipment and staff than a highlight film.</li><li><strong>Amount of post-production:</strong> A highlight film is edited faster than twelve individual talks with slides and name captions.</li><li><strong>Extras:</strong> photos, interviews, drone footage, subtitles, vertical versions for social media.</li></ul>
+<ul><li><strong>Filming time:</strong> The biggest factor. An evening reception needs less time than a full-day conference.</li><li><strong>Number of cameras:</strong> Complete recordings of talks or livestreams need more equipment and staff than a highlight video.</li><li><strong>Amount of post-production:</strong> A highlight video is edited faster than twelve individual talks with slides and name captions.</li><li><strong>Extras on request:</strong> for example additional filming hours, a second camera, interviews, subtitles or vertical versions for social media.</li></ul>
 <h2>Three sample calculations</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Event</strong></th><th><strong>Package</strong></th><th><strong>Price plus VAT</strong></th></tr></thead><tbody><tr><th scope="row">Full-day conference with photos</th><td>Full day + 40 photos</td><td>{{PRICE:8h}} + {{PRICE:photos}} = {{PRICE:8h+p}}</td></tr><tr><th scope="row">Evening reception with speeches and networking</th><td>Half day</td><td>{{PRICE:4h}}</td></tr><tr><th scope="row">Short social media clip of a corporate event</th><td>Compact</td><td>{{PRICE:2h}}</td></tr></tbody></table></div>
+<div class="tblwrap"><table class="tbl"><thead><tr><th><strong>Event</strong></th><th><strong>Package</strong></th><th><strong>Price plus VAT</strong></th></tr></thead><tbody><tr><th scope="row">Full-day conference with photos</th><td>Full-day event coverage + 40 photos</td><td>{{PRICE:8h}} + {{PRICE:photos}} = {{PRICE:8h+p}}</td></tr><tr><th scope="row">Evening reception with speeches and networking</th><td>Half-day coverage</td><td>{{PRICE:4h}}</td></tr><tr><th scope="row">Short social media clip of a corporate event</th><td>Compact</td><td>{{PRICE:2h}}</td></tr></tbody></table></div>
 <h2>Which package suits your event?</h2>
-<ul><li><strong>You only need a few impressions for social media?</strong> Compact.</li><li><strong>Evening event with speeches, buffet and networking?</strong> Half day.</li><li><strong>Conference or all-day event with a programme?</strong> Full day – with photos if needed.</li></ul>
+<ul><li><strong>You only need a few impressions for social media?</strong> Compact.</li><li><strong>Evening event with speeches, buffet and networking?</strong> Half-day coverage.</li><li><strong>Conference or all-day event with a programme?</strong> Full-day event coverage – with photos if needed.</li></ul>
 <h2>Examples from our work</h2>
 <p>This is what the results look like: a company summer party (<a href="https://vimeo.com/1053796329" target="_blank" rel="noopener">film on Vimeo</a>), a trade exhibition with a same-day edit (<a href="https://vimeo.com/866799621" target="_blank" rel="noopener">film on Vimeo</a>) and a hotel opening (<a href="https://vimeo.com/1010291924" target="_blank" rel="noopener">film on Vimeo</a>).</p>
 <h2>Frequently asked questions</h2>
 <h3>Are there hidden costs?</h3>
-<p>No. What the package includes is in the table above. Extras such as additional filming hours, photos or a second camera are stated in the quote beforehand – you pay nothing that has not been agreed.</p>
+<p>No. What the package includes is in the table above. Anything beyond that – for example additional filming hours, a second camera or travel costs – is stated in the quote beforehand. You only pay what has been agreed.</p>
 <h3>Can we book several days?</h3>
 <p>Yes. For conferences lasting several days we prepare an individual quote.</p>
 """,

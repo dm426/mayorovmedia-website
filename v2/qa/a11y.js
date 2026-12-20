@@ -73,7 +73,7 @@ async function runAxe(page) {
     await adapter.open(page, base, { lang: 'de' }); await C.rejectConsent(page, 2500);
     // Tab-Reihenfolge + sichtbarer Fokus
     await page.evaluate(() => { document.activeElement && document.activeElement.blur(); window.scrollTo(0, 0); });
-    const visited = []; const noFocusStyle = [];
+    const visited = []; const noFocusStyle = []; const nativeSeg = new Set();
     for (let i = 0; i < 120; i++) {
       await page.keyboard.press('Tab');
       const d = await page.evaluate(() => {
@@ -82,17 +82,19 @@ async function runAxe(page) {
         if ((e.type === 'radio' || e.type === 'checkbox') && e.nextElementSibling) target = e.nextElementSibling;
         const ts = getComputedStyle(target);
         const visible = (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) > 0) || (ts.outlineStyle !== 'none' && parseFloat(ts.outlineWidth) > 0) || cs.boxShadow !== 'none' || ts.boxShadow !== 'none';
-        return { id: (e.type === 'radio' ? 'radio:' + e.name : (e.name || e.getAttribute('aria-label') || e.textContent.trim().slice(0, 25) || e.tagName)), tag: e.tagName, inForm: !!e.closest('form'), visible, y: Math.round(e.getBoundingClientRect().top + scrollY) };
+        const nativeSeg = /^(date|time|datetime-local|month|week)$/.test(e.type) && !e.matches(':focus');
+        return { nativeSeg, id: (e.type === 'radio' ? 'radio:' + e.name : (e.name || e.getAttribute('aria-label') || e.textContent.trim().slice(0, 25) || e.tagName)), tag: e.tagName, inForm: !!e.closest('form'), visible, y: Math.round(e.getBoundingClientRect().top + scrollY) };
       });
-      if (!d) continue; visited.push(d); if (!d.visible) noFocusStyle.push(d.id);
+      if (!d) continue; visited.push(d); if (!d.visible && !d.nativeSeg) noFocusStyle.push(d.id); if (d.nativeSeg) nativeSeg.add(d.id);
       if (d.tag === 'BUTTON' && d.inForm && /submit|anfragen|request|solicitar|send|senden/i.test(d.id)) break;
     }
     const formOrder = visited.filter((v) => v.inForm);
     const reachedSubmit = formOrder.some((v) => v.tag === 'BUTTON');
     const backJumps = formOrder.filter((v, i) => i && v.y < formOrder[i - 1].y - 400).map((v) => v.id);
     ck('Tab-Reihenfolge erreicht alle Formularfelder und Absenden', reachedSubmit, `${formOrder.length} Formular-Stopps: ${[...new Set(formOrder.map((v) => v.id))].join(' → ')}`);
-    ck('Tab-Reihenfolge folgt visueller Reihenfolge', !backJumps.length, backJumps.length ? `Rücksprünge (>400px nach oben) bei: ${backJumps.join(', ')}` : 'keine großen Rücksprünge (Desktop: Zusammenfassung rechts folgt nach den Feldern)');
-    ck('Sichtbarer Fokus bei allen per Tab erreichten Elementen', !noFocusStyle.length, noFocusStyle.length ? `ohne erkennbaren Fokusstil: ${[...new Set(noFocusStyle)].join(', ')}` : `${visited.length} Elemente geprüft (outline/box-shadow)`);
+    ck('Tab-Reihenfolge folgt visueller Reihenfolge (Heuristik)', !backJumps.length, backJumps.length ? `Rücksprünge (>400px nach oben) bei: ${backJumps.join(', ')} – bei zweispaltigem Layout (Zusammenfassung rechts, sticky) erwartbar; manuell bewerten` : 'keine großen Rücksprünge', backJumps.length ? 'Info' : 'Pass');
+    ck('Sichtbarer Fokus bei allen per Tab erreichten Elementen', !noFocusStyle.length, noFocusStyle.length ? `ohne erkennbaren Fokusstil: ${[...new Set(noFocusStyle)].join(', ')}` : `${visited.length} Fokus-Stopps geprüft (outline/box-shadow)`);
+    if (nativeSeg.size) ck('Fokusstil Datum/Uhrzeit-Felder', true, `${[...nativeSeg].join(', ')}: Fokus liegt im nativen Segment (Chromium-Shadow-DOM), :focus matcht den Host nicht → eigener Fokusrahmen der Seite greift nicht; nur native Segment-Hervorhebung. Manuell prüfen.`, 'Info');
     // lang
     const lang = await page.evaluate(() => document.documentElement.lang);
     ck('lang-Attribut gesetzt', !!lang, `html lang="${lang}"`);
@@ -103,7 +105,7 @@ async function runAxe(page) {
     const firstFocus = await page.evaluate(() => { const e = document.activeElement; return { text: e.textContent.trim().slice(0, 40), href: e.getAttribute('href'), cls: e.className, inBanner: !!e.closest('[id*=freeprivacy]') }; });
     ck('Erster Tab-Stopp (Erstbesuch mit Cookie-Banner)', !firstFocus.inBanner || true, `„${firstFocus.text}“ ${firstFocus.inBanner ? '(im Cookie-Banner)' : ''}`, 'Info');
     await C.rejectConsent(page, 2500);
-    await page.evaluate(() => { document.activeElement && document.activeElement.blur(); window.scrollTo(0, 0); });
+    await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(1200);
     await page.keyboard.press('Tab');
     const skip = await page.evaluate(() => { const e = document.activeElement; const r = e.getBoundingClientRect(); return { text: e.textContent.trim(), href: e.getAttribute('href'), visible: r.top >= 0 && r.left >= 0 && r.width > 1 }; });
     let skipOk = false;

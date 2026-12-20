@@ -118,6 +118,7 @@ BK = {
   "test_ok": "Testmodus: Es wurde nichts versendet.",
   "nojs": "Für das Anfrageformular wird JavaScript benötigt. Sie erreichen uns auch per E-Mail oder Telefon:",
   "call_h": "Lieber erst kurz sprechen?", "call_p": "Rufen Sie uns einfach an.", "call_btn": "Anrufen:",
+  "cost_note": "Alle Preise netto zzgl. 19 % MwSt. Fahrtkosten außerhalb von Frankfurt/Rhein-Main und Zusatzleistungen ohne Preis nennen wir Ihnen vorab im Angebot.",
   "aside_h": "Ihre Auswahl", "aside_empty": "Noch nichts gewählt.",
  },
  "en": {
@@ -162,7 +163,7 @@ BK = {
    "photos": ("40 edited photos", "Delivered by the day after the event at the latest."),
    "hours": ("Additional hours", "If your event runs longer than the filming time."),
    "camera": ("Additional camera operator", "For example for parallel sessions."),
-   "interviews": ("Short interviews / sound bites", "Short statements from guests, speakers or management."),
+   "interviews": ("Short interviews / sound bites", "Short interviews with guests, speakers or management (on request)."),
    "subtitles": ("Subtitles", "For videos that play without sound."),
    "vertical": ("Vertical version for social media", "Additional 9:16 version, e.g. for Instagram or LinkedIn."),
    "drone": ("Drone footage", "Where permitted and useful."),
@@ -224,6 +225,7 @@ BK = {
   "test_ok": "Test mode: nothing was sent.",
   "nojs": "The request form needs JavaScript. You can also reach us by email or phone:",
   "call_h": "Prefer a quick call first?", "call_p": "Simply give us a call.", "call_btn": "Call:",
+  "cost_note": "All prices are net, plus 19% VAT. Travel costs outside Frankfurt/Rhine-Main and extras without a listed price are stated in your quote in advance.",
   "aside_h": "Your selection", "aside_empty": "Nothing selected yet.",
  },
  "es": {
@@ -268,7 +270,7 @@ BK = {
    "photos": ("40 fotos editadas", "Entrega, como muy tarde, al día siguiente del evento."),
    "hours": ("Horas adicionales", "Si su evento dura más que el tiempo de grabación."),
    "camera": ("Operador de cámara adicional", "Por ejemplo, para sesiones paralelas."),
-   "interviews": ("Entrevistas breves / declaraciones", "Breves testimonios de invitados, ponentes o dirección."),
+   "interviews": ("Entrevistas breves / frases destacadas", "Breves testimonios de invitados, ponentes o dirección."),
    "subtitles": ("Subtítulos", "Para vídeos que se reproducen sin sonido."),
    "vertical": ("Formato vertical para redes sociales", "Versión adicional 9:16, p. ej. para Instagram o LinkedIn."),
    "drone": ("Tomas con dron", "Donde esté permitido y tenga sentido."),
@@ -330,6 +332,7 @@ BK = {
   "test_ok": "Modo de prueba: no se ha enviado nada.",
   "nojs": "El formulario de solicitud necesita JavaScript. También puede contactarnos por correo o teléfono:",
   "call_h": "¿Prefiere hablar antes?", "call_p": "Simplemente llámenos.", "call_btn": "Llamar:",
+  "cost_note": "Todos los precios son netos, más el 19 % de IVA. Los gastos de desplazamiento fuera de Fráncfort/Rin-Meno y los extras sin precio indicado figuran de antemano en el presupuesto.",
   "aside_h": "Su selección", "aside_empty": "Aún no ha elegido nada.",
  },
 }

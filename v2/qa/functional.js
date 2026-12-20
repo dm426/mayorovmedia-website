@@ -37,7 +37,7 @@ let browser;
 const results = [];
 
 async function session(tcId, fn, opts = {}) {
-  const ctxOpts = { locale: opts.locale || 'de-DE', viewport: opts.viewport || { width: 1280, height: 900 }, deviceScaleFactor: 1, ...(opts.device || {}) };
+  const ctxOpts = { locale: opts.locale || 'de-DE', viewport: opts.viewport || { width: 1280, height: 900 }, ...(opts.device || {}), deviceScaleFactor: 1 };
   delete ctxOpts.defaultBrowserType;
   const context = await browser.newContext(ctxOpts);
   const log = { tc: tcId, errors: [], dialogs: [] };

@@ -1,0 +1,309 @@
+{
+  "meta": {
+    "suite": "privacy",
+    "base": "https://mayorovmedia.com",
+    "label": "v1",
+    "date": "2026-12-20T00:37:46.537Z",
+    "note": "Nur lesend. Kein Formularversand. GA-collect-Hits nach „Akzeptieren“ abgebrochen (nicht an Google gesendet)."
+  },
+  "scenarios": {
+    "firstVisit": {
+      "thirdPartyHosts": [
+        "www.freeprivacypolicy.com"
+      ],
+      "requests": 51,
+      "bannerVisible": true,
+      "cookies": [
+        {
+          "name": "cookie_consent_level",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        }
+      ],
+      "storage": {
+        "local": [],
+        "session": []
+      },
+      "thirdPartyRequests": [
+        "GET https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js"
+      ]
+    },
+    "afterReject": {
+      "clicked": ".cc-nb-reject",
+      "newThirdParty": [
+        "www.freeprivacypolicy.com"
+      ],
+      "cookies": [
+        {
+          "name": "cookie_consent_level",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_consent_token",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_accepted",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        }
+      ],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    },
+    "languageSwitch": {
+      "url": "https://mayorovmedia.com/en/",
+      "newThirdParty": [
+        "www.freeprivacypolicy.com"
+      ],
+      "cookies": [
+        {
+          "name": "cookie_consent_level",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_consent_token",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_accepted",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        }
+      ],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    },
+    "videoClick": {
+      "beforeClickThirdParty": [],
+      "afterClickThirdParty": [
+        "player.vimeo.com",
+        "challenges.cloudflare.com",
+        "brunhild.challenges.cloudflare.com"
+      ],
+      "cookies": [
+        {
+          "name": "__cf_ob",
+          "domain": "player.vimeo.com",
+          "expires": "Session",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_level",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_consent_token",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_accepted",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cf_clearance",
+          "domain": ".vimeo.com",
+          "expires": "2027-12-20",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": true
+        },
+        {
+          "name": "__cf_bm",
+          "domain": ".vimeo.com",
+          "expires": "2026-12-20",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": true
+        }
+      ],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    },
+    "bookingFill": {
+      "requestsWhileTyping": [],
+      "formApiAttempts": 0,
+      "cookies": [
+        {
+          "name": "__cf_ob",
+          "domain": "player.vimeo.com",
+          "expires": "Session",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_level",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_consent_token",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_accepted",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cf_clearance",
+          "domain": ".vimeo.com",
+          "expires": "2027-12-20",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": true
+        },
+        {
+          "name": "__cf_bm",
+          "domain": ".vimeo.com",
+          "expires": "2026-12-20",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": true
+        }
+      ],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    },
+    "afterAccept": {
+      "clicked": ".cc-nb-okagree",
+      "newThirdParty": [
+        "www.googletagmanager.com",
+        "www.google.com",
+        "analytics.google.com",
+        "stats.g.doubleclick.net",
+        "www.freeprivacypolicy.com"
+      ],
+      "gaCollectAttemptsAborted": 7,
+      "thirdPartyRequests": [
+        "GET https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5",
+        "[ABGEBROCHEN] POST https://www.google.com/measurement/conversion?random=1797727059377&cv=11&tid=G-H5TB2QVDC5&fst=1797727059377&fmt=8&en=first_visit&gtm=45je6cg",
+        "[ABGEBROCHEN] POST https://analytics.google.com/g/collect?v=2&tid=G-H5TB2QVDC5&gtm=45je6cg1v9204752647za208zd9204752647xf1&_p=1797727059184&_gaz=1&gcs=G1--&gcd",
+        "[ABGEBROCHEN] POST https://stats.g.doubleclick.net/g/collect?v=2&tid=G-H5TB2QVDC5&cid=237429206.1797727059&gtm=45je6cg1v9204752647za208zd9204752647xf1&rcb=7&ai",
+        "[ABGEBROCHEN] GET https://www.google.com/measurement/conversion?random=1797727059377&cv=11&tid=G-H5TB2QVDC5&fst=1797727059377&fmt=3&en=first_visit&gtm=45je6cg",
+        "[ABGEBROCHEN] POST https://www.google.com/g/collect?v=2&tid=G-H5TB2QVDC5&gtm=45je6cg1v9204752647za208zd9204752647xf1&_p=1797727059184&_gaz=1&gcs=G1--&gcd=13l3l",
+        "GET https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js",
+        "GET https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5",
+        "[ABGEBROCHEN] POST https://analytics.google.com/g/collect?v=2&tid=G-H5TB2QVDC5&gtm=45je6cg1h1v9204752647za208zd9204752647xf1&_p=1797727063492&gcs=G1--&gcd=13l3",
+        "[ABGEBROCHEN] POST https://www.google.com/g/collect?v=2&tid=G-H5TB2QVDC5&gtm=45je6cg1h1v9204752647za208zd9204752647xf1&_p=1797727063492&gcs=G1--&gcd=13l3l3R3l5"
+      ],
+      "cookies": [
+        {
+          "name": "cookie_consent_user_consent_token",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_user_accepted",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "cookie_consent_level",
+          "domain": "mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Strict",
+          "httpOnly": false
+        },
+        {
+          "name": "_gcl_au",
+          "domain": ".mayorovmedia.com",
+          "expires": "2027-03-20",
+          "secure": false,
+          "sameSite": "Lax",
+          "httpOnly": false
+        },
+        {
+          "name": "_ga",
+          "domain": ".mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Lax",
+          "httpOnly": false
+        },
+        {
+          "name": "_ga_H5TB2QVDC5",
+          "domain": ".mayorovmedia.com",
+          "expires": "2028-01-24",
+          "secure": false,
+          "sameSite": "Lax",
+          "httpOnly": false
+        }
+      ],
+      "storage": {
+        "local": [
+          "_gcl_ls"
+        ],
+        "session": []
+      }
+    }
+  },
+  "findings": [
+    "Vor jeder Einwilligung kontaktierte Drittanbieter: www.freeprivacypolicy.com"
+  ]
+}

@@ -5,12 +5,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REVIEWS = json.load(open(os.path.join(HERE, "reviews.json"), encoding="utf-8"))
 
 VIDEOS = [
-    {"id": "1053796329", "de": "Eventfilm Sommerfest Gauditours", "en": "Event film: Gauditours summer party"},
-    {"id": "987127540", "de": "Eventfilm Brand USA Independence Day Celebration", "en": "Event film: Brand USA Independence Day Celebration"},
-    {"id": "1010291924", "de": "Eventfilm CommerzReal Hoteleröffnung", "en": "Event film: CommerzReal hotel opening"},
-    {"id": "1019813680", "h": "c2aaeb342a", "de": "Eventfilm Geiger Firmenfeier", "en": "Event film: Geiger company party"},
-    {"id": "718310627", "de": "Eventfilm Pokalfinale Fußballbund", "en": "Event film: football cup final"},
-    {"id": "751280973", "de": "Eventfilm Investment Management Exhibition im Steigenberger Frankfurt", "en": "Event film: Investment Management Exhibition, Steigenberger Frankfurt"},
+    {"id": "1053796329", "de": "Eventfilm Sommerfest Gauditours", "en": "Event video: Gauditours summer party"},
+    {"id": "987127540", "de": "Eventfilm Brand USA Independence Day Celebration", "en": "Event video: Brand USA Independence Day Celebration"},
+    {"id": "1010291924", "de": "Eventfilm CommerzReal Hoteleröffnung", "en": "Event video: CommerzReal hotel opening"},
+    {"id": "1019813680", "h": "c2aaeb342a", "de": "Eventfilm Geiger Firmenfeier", "en": "Event video: Geiger company party"},
+    {"id": "718310627", "de": "Eventfilm Pokalfinale Fußballbund", "en": "Event video: football cup final"},
+    {"id": "751280973", "de": "Eventfilm Investment Management Exhibition im Steigenberger Frankfurt", "en": "Event video: Investment Management Exhibition, Steigenberger Frankfurt"},
     {"id": "885716472", "de": "CVENT in Spark – Kundenevent", "en": "CVENT at Spark – customer event"},
 ]
 
@@ -21,7 +21,7 @@ GALLERY = [
     ("lesung-katerina-gordeeva.jpg", "Eventfotografie Katerina Gordeeva, öffentliche Lesung", "Event photography: public reading with Katerina Gordeeva"),
     ("lesung-publikum.jpg", "Eventfotografie öffentliche Lesung, Publikum", "Event photography: public reading, audience"),
     ("brand-usa-sommerfest-rooftop.jpg", "Eventfotografie Brand USA Sommerfest im GAIA Frankfurt Rooftop Bar", "Event photography: Brand USA summer party at GAIA rooftop bar, Frankfurt"),
-    ("recruitingfilm-geiger.jpg", "Videoproduktion Recruitingfilm für Geiger", "Video production: recruiting film for Geiger"),
+    ("recruitingfilm-geiger.jpg", "Hinter den Kulissen: Dreh des Recruitingfilms für Geiger", "Behind the scenes: shooting a recruiting video for Geiger"),
     ("investmentkonferenz-steigenberger.jpg", "Eventfotografie im Steigenberger, Investmentkonferenz", "Event photography: investment conference at Steigenberger"),
     ("commerzbank-meetup-techquartier.jpg", "Eventfotografie Commerzbank MeetUp Frankfurt TechQuartier", "Event photography: Commerzbank meetup at TechQuartier Frankfurt"),
     ("food-ingredients-messe.jpg", "Eventfotografie Food Ingredients Messe, Produkte", "Event photography: Food Ingredients trade fair, products"),
@@ -37,114 +37,114 @@ LOGOS = [("Webex", "webex.webp"), ("IBU International Biathlon Union", "ibu-inte
 
 T = {
  "de": {
-  "title": "Eventfilm Frankfurt in 48 Stunden | Mayorov Media",
-  "desc": "Die smarte Event-Videoproduktion in Frankfurt. Ergebnisse in 48 Stunden, Foto- und Videopakete zu festen Preisen und transparenten Leistungen. Ein Team mit viel Erfahrung im Rhein-Main-Gebiet.",
+  "title": "Eventfilm Frankfurt – erster Videoschnitt innerhalb von 48 Stunden | Mayorov Media",
+  "desc": "Event-Videoproduktion in Frankfurt: erster Videoschnitt innerhalb von 48 Stunden nach dem Event, Foto- und Videopakete zu festen Preisen und transparenten Leistungen. Ein Team mit viel Erfahrung im Rhein-Main-Gebiet.",
   "nav_label": "Hauptnavigation", "nav_service": "Service", "nav_films": "Filme", "nav_prices": "Preise", "nav_reviews": "Stimmen", "nav_contact": "Kontakt",
   "imprint": "Impressum", "privacy": "Datenschutz", "cookies": "Cookie-Einstellungen",
-  "btn_contact": "Kontakt", "btn_book": "Paket buchen", "play": "Video abspielen", "stars": "5 von 5 Sternen",
-  "h1": "Unkompliziert Eventfilme buchen.",
-  "kicker": "In 48 Stunden zum Eventfilm!",
+  "btn_contact": "Kontakt", "btn_book": "Projekt anfragen", "play": "Video abspielen", "stars": "5 von 5 Sternen",
+  "h1": "Eventfilme in Frankfurt – unkompliziert angefragt.",
+  "kicker": "Erster Videoschnitt innerhalb von 48 Stunden.",
   "sub": "Messen – Konferenzen – Firmenfeiern",
-  "lead": "Garantierte Ergebnisse in 48 Stunden. Einfach in der Kommunikation, effizient in der Umsetzung, Foto- und Videopakete zu festen Preisen mit transparenten Leistungen. Ein Team mit viel Erfahrung im Rhein-Main-Gebiet. Auch an Ihrer Location haben wir schon mal gedreht!",
+  "lead": "Erster Videoschnitt innerhalb von 48 Stunden nach dem Event, gebuchte Fotos spätestens am Tag nach dem Event. Einfach in der Kommunikation, effizient in der Umsetzung, Foto- und Videopakete zu festen Preisen mit transparenten Leistungen. Ein Team mit viel Erfahrung im Rhein-Main-Gebiet – viele Eventlocations kennen wir bereits aus früheren Produktionen.",
   "lead2": "Gutes Handwerk statt Künstlerattitüde.",
-  "track_h": "Unser Track Record",
+  "track_h": "Unsere Erfahrung",
   "track_big": "10 Jahre, 400+ Events.",
-  "track_p": "Offiziell gelisteter Dienstleister der Messe Frankfurt. Zu unseren Kunden zählen Commerzbank, Fresenius, Lufthansa, Webex, Worldbank, GIZ. Trailer für Ausstellungen des Museums für Kommunikation laufen im Kino. Wir sind Zulieferer für TV.",
+  "track_p": "Offiziell gelisteter Dienstleister der Messe Frankfurt. Zu unseren Kunden zählen Commerzbank, Fresenius, Lufthansa, Webex, Worldbank, GIZ. Für das Museum für Kommunikation Frankfurt haben wir Ausstellungstrailer geschnitten, für den Hessischen Rundfunk an der Doku-Reihe „Mittendrin – Flughafen Frankfurt“ mitgearbeitet.",
   "logos_label": "Kunden",
   "service_h": "Unser Service",
   "service_intro": "Sie organisieren eine Messe? Sie halten eine Konferenz oder ein Teamevent? Es gibt etwas zu feiern?",
   "service_points": [
-   "Bei Events jagt heutzutage das eine das nächste und niemand schaut sich Bilder von vor zwei Wochen an. Selbstverständlich bekommen Sie die Ergebnisse schnell geliefert – <strong>Fotos spätestens am Folgetag der Veranstaltung, einen ersten Videoschnitt maximal 48 Stunden nach dem Event</strong>.",
+   "Bei Events jagt heutzutage das eine das nächste und niemand schaut sich Bilder von vor zwei Wochen an. Selbstverständlich bekommen Sie die Ergebnisse schnell geliefert – <strong>gebuchte Fotos spätestens am Tag nach dem Event, einen ersten Videoschnitt innerhalb von 48 Stunden nach dem Event</strong>.",
    "Wie groß das Team ist, richtet sich nach Ihrem Projekt. Das Equipment ist kompakt – dadurch versperren wir keine Wege, sind <strong>unauffällig und schnell bei jedem Highlight</strong>.",
-   "<strong>Wir kennen fast jede Eventlocation der Region</strong>, haben dort bereits produziert. Das bedeutet für Sie: Sie müssen uns keine Fotos der Location schicken und keine Vorab-Besichtigung organisieren.",
-   "Wir sind extrem einfach in der Preisgestaltung – <strong>uns interessiert lediglich die Eventdauer</strong>, daraus können wir gut ableiten, wie viel wir produzieren werden und nachbearbeiten müssen.",
-   "Auch hinsichtlich der Nutzungsrechte gibt es nichts zu bereden – <strong>nutzen Sie es, wie Sie wollen</strong>. Gern geschehen!"],
+   "<strong>Viele Eventlocations in Frankfurt und im Rhein-Main-Gebiet kennen wir aus früheren Produktionen.</strong> Das bedeutet für Sie: Eine Vorab-Besichtigung ist meist nicht nötig, und Sie müssen uns in der Regel keine Fotos der Location schicken.",
+   "Unsere Preise sind einfach: <strong>Der Paketpreis richtet sich nach der Drehzeit vor Ort – 2, 4 oder 8 Stunden.</strong> Daraus leiten wir ab, wie viel wir drehen und nachbearbeiten. Dauert Ihr Event länger, sind zusätzliche Stunden auf Anfrage möglich.",
+   "<strong>Die Nutzungsrechte sind inklusive</strong> – für Social Media, Website, interne Kommunikation und die Bewerbung der nächsten Veranstaltung. Paid Media, TV/Kino oder Weitergabe an Dritte klären wir im Angebot."],
   "films_h": "Eventfilme",
   "films_note": "Ein Klick auf ein Video lädt es von Vimeo.",
   "value_h": "Unser Mehrwert",
   "value_points": [
-   "Mit Fotos und Videos die coolen Momente einer Veranstaltung festhalten und sie später mit anderen teilen. Damit können Sie die Folgeveranstaltung bewerben oder denen, die dabei waren, eine Erinnerung schenken – Firmenevents profitieren davon, wenn ihre Mitarbeiter im Nachgang Content zum Teilen haben – das ist <strong>kostenlose Werbung und Branding für Ihr Unternehmen</strong>.",
-   "Social-Media-Algorithmus-Boost: Fotos und Videos sind <strong>perfekt, um Ihre Veranstaltung auf Social Media zu pushen</strong>. Sie sind interaktiver Content, ziehen Aufmerksamkeit auf sich, sorgen für Likes und Shares und bringen, wenn unterhaltsam gemacht, vielleicht sogar neue Follower.",
+   "Mit Fotos und Videos halten Sie die besten Momente Ihrer Veranstaltung fest und können sie später teilen. Damit können Sie die Folgeveranstaltung bewerben oder denen, die dabei waren, eine Erinnerung schenken. Firmenevents profitieren davon, wenn die Mitarbeitenden im Nachgang Inhalte zum Teilen haben – das bringt <strong>zusätzliche Reichweite für Ihr Unternehmen</strong>.",
+   "Mehr Sichtbarkeit in sozialen Netzwerken: Fotos und Videos eignen sich <strong>ideal, um Ihre Veranstaltung bekannt zu machen</strong>. Sie sind interaktiver Content, ziehen Aufmerksamkeit auf sich, sorgen für Likes und Shares und bringen, wenn unterhaltsam gemacht, vielleicht sogar neue Follower.",
    "Bilder und Videos fangen die Stimmung und Atmosphäre der Veranstaltung ein. Sie zeigen, wie viel Spaß die Leute hatten und <strong>machen andere neugierig, selbst dabei zu sein</strong>.",
    "Indem wir die Veranstaltung für Sie dokumentieren, haben Sie auch einen ganz praktischen Mehrwert: Hinterher können Sie schauen, was gut lief und was verbessert werden könnte. Fotos und Videos geben wertvolle Hinweise über beliebte Programmpunkte, überlastete oder unterbeworbene Aktivitäten, Dekoration und Service. <strong>So können Sie zukünftige Events noch besser machen!</strong>"],
   "gallery_h": "Eindrücke",
   "prices_h": "Unsere Preise",
-  "prices_intro": "Feste Pakete für Event-Videografie. Entscheidend ist nur die Dauer Ihres Events.",
+  "prices_intro": "Feste Pakete für Eventfilme. Der Preis richtet sich nach der Drehzeit vor Ort: 2, 4 oder 8 Stunden. Dauert Ihr Event länger, sind zusätzliche Stunden auf Anfrage möglich.",
   "packages": [
    {"name": "Paket Kompakt", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "2 Std. anfragen",
     "desc": "Kurzer Event-Clip, wenn Sie nur ein paar allgemeine Eindrücke sammeln wollen und das Event-Programm sich wiederholt.",
-    "features": ["2 Std. Dreh", "Full-HD-Qualität", "Postproduktion", "Keine Korrekturen", "Lizenzierte Musik"]},
+    "features": ["2 Std. Dreh", "Full-HD-Qualität", "Postproduktion", "Keine Korrekturrunde", "Lizenzierte Musik"]},
    {"name": "Paket Halbtag", "price": "1.490", "price_raw": "1490", "cal": "eventbegleitung-4h", "btn": "4 Std. anfragen",
-    "desc": "Ein typisches Abendevent: schöne Location, ein paar Statements, Buffet und Networking. Wir kümmern uns um alles.",
+    "desc": "Ein typisches Abendevent: schöne Location, Begrüßung und Reden, Buffet und Networking. Wir kümmern uns um alles.",
     "features": ["4 Std. Dreh", "4K-Qualität", "Postproduktion", "2 Korrekturrunden", "Lizenzierte Musik"]},
    {"name": "Paket Ganztag", "price": "1.990", "price_raw": "1990", "cal": "eventbegleitung-8h", "btn": "8 Std. anfragen",
     "desc": "Konferenz, Townhall-Meeting, Teamevent. Zeigen Sie Ihr ausgefallenes Programm, Geschäftsführung und Gäste.",
     "features": ["8 Std. Dreh", "4K-Qualität", "Postproduktion", "3 Korrekturrunden", "Lizenzierte Musik"]}],
-  "prices_note": "Sie können 40 Fotos zu jedem Paket für {{PRICE:photos}} extra hinzufügen. Alle Preise zzgl. MwSt.",
+  "prices_note": "Zu jedem Paket können Sie 40 bearbeitete Fotos für {{PRICE:photos}} dazubuchen – Lieferung spätestens am Tag nach dem Event. Alle Preise zzgl. MwSt.",
   "reviews_h": "Unsere Kunden sagen", "reviews_sub": "5,0 aus 15 Bewertungen bei Google", "reviews_all": "Alle Bewertungen auf Google ansehen",
-  "closing_1": "Wir fangen die besten Augenblicke Ihrer Veranstaltung ein – professionell, unkompliziert, in 48 Stunden geliefert.",
+  "closing_1": "Wir fangen die besten Augenblicke Ihrer Veranstaltung ein – professionell, unkompliziert, mit erstem Videoschnitt innerhalb von 48 Stunden nach dem Event.",
   "closing_q": "Was bringt’s Ihnen?",
   "closing_points": ["Mehr Reichweite &amp; Interaktion auf Social Media.", "Erinnerungen, die Sie und Ihre Gäste teilen können.", "Einsichten, wie Sie Ihr nächstes Event noch besser machen."],
   "closing_2": "Content, der für Sie arbeitet. Sind Sie bereit, Ihr Event unvergesslich zu machen?",
-  "contact_h": "Unkompliziert Eventfilme buchen.",
+  "contact_h": "Schreiben Sie uns.",
   "f_name": "Name", "f_email": "E-Mail", "f_phone": "Telefonnummer", "f_msg": "Nachricht", "f_send": "Absenden",
   "f_consent": 'Ich habe die <a href="HREF">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage verarbeitet werden.',
-  "f_done": "Danke! Ihre Nachricht ist unterwegs. Wir melden uns schnell bei Ihnen.",
+  "f_done": "Danke! Ihre Nachricht ist unterwegs. Wir melden uns per E-Mail bei Ihnen.",
  },
  "en": {
-  "title": "Event Film & Photography in Frankfurt – Delivered in 48 Hours | Mayorov Media",
+  "title": "Event Video & Photography in Frankfurt – First Video Cut within 48 Hours | Mayorov Media",
   "desc": "Local event video and photo team in Frankfurt, Germany. Fixed-price packages, photos the day after the event, a first video cut within 48 hours. 10 years, 400+ events.",
   "nav_label": "Main navigation", "nav_service": "Service", "nav_films": "Films", "nav_prices": "Prices", "nav_reviews": "Reviews", "nav_contact": "Contact",
   "imprint": "Legal notice (DE)", "privacy": "Privacy (DE)", "cookies": "Cookie settings",
-  "btn_contact": "Contact", "btn_book": "Book a package", "play": "Play video", "stars": "5 out of 5 stars",
-  "h1": "Event films in Frankfurt, booked without the hassle.",
-  "kicker": "Your event film in 48 hours!",
+  "btn_contact": "Contact", "btn_book": "Check availability", "play": "Play video", "stars": "5 out of 5 stars",
+  "h1": "Event videos in Frankfurt – without the hassle.",
+  "kicker": "First video cut within 48 hours.",
   "sub": "Trade fairs – Conferences – Corporate events",
-  "lead": "Guaranteed results within 48 hours. Easy to talk to, efficient on site, photo and video packages at fixed prices with clear deliverables. A team with years of experience in the Frankfurt Rhine-Main area. Chances are we have already filmed at your venue!",
-  "lead2": "Solid craftsmanship instead of artistic attitude.",
+  "lead": "First video cut within 48 hours of the event, booked photos by the day after the event at the latest. Easy to work with, efficient on site, photo and video packages at fixed prices with clear deliverables. A team with years of experience in the Frankfurt Rhine-Main area – we already know many event venues from previous productions.",
+  "lead2": "Reliable, professional video production.",
   "track_h": "Our track record",
   "track_big": "10 years, 400+ events.",
-  "track_p": "Officially listed service provider of Messe Frankfurt. Our clients include Commerzbank, Fresenius, Lufthansa, Webex, World Bank and GIZ. Our trailers for exhibitions of the Museum für Kommunikation run in cinemas. We also supply footage for TV.",
+  "track_p": "Officially listed service provider of Messe Frankfurt. Our clients include Commerzbank, Fresenius, Lufthansa, Webex, World Bank and GIZ. We edited exhibition trailers for the Museum für Kommunikation Frankfurt and worked on the documentary series “Mittendrin – Flughafen Frankfurt” for German public broadcaster Hessischer Rundfunk.",
   "logos_label": "Clients",
   "service_h": "Our service",
   "service_intro": "Organising a trade fair? Hosting a conference or a team event? Something to celebrate?",
   "service_points": [
-   "Events move fast, and nobody looks at pictures from two weeks ago. So you get your results quickly – <strong>photos by the day after the event at the latest, and a first video cut no more than 48 hours after the event</strong>.",
+   "Events move fast, and nobody looks at pictures from two weeks ago. So you get your results quickly – <strong>booked photos by the day after the event at the latest, and a first video cut within 48 hours of the event</strong>.",
    "The size of the team depends on your project. Our equipment is compact – we don't block any aisles, <strong>stay unobtrusive and are quick to reach every highlight</strong>.",
-   "<strong>We know almost every event venue in the region</strong> and have produced there before. For you that means: no need to send venue photos or arrange a site visit in advance.",
-   "Our pricing is extremely simple – <strong>all we need to know is how long your event runs</strong>. From that we know how much we will produce and edit.",
-   "Usage rights are just as simple – <strong>use the material however you like</strong>. You're welcome!"],
-  "films_h": "Event films",
+   "<strong>We know many event venues in Frankfurt and the Rhine-Main area from previous productions.</strong> For you that means: a site visit is usually not necessary, and you normally do not need to send us venue photos.",
+   "Our pricing is simple: <strong>the package price depends on the filming time on site – 2, 4 or 8 hours.</strong> From that we know how much we will film and edit. If your event runs longer, additional hours are available on request.",
+   "<strong>Usage rights are included</strong> – for social media, your website, internal communication and promoting your next event. Paid media, TV/cinema or passing material on to third parties are clarified in the quote."],
+  "films_h": "Event videos",
   "films_note": "Clicking a video loads it from Vimeo.",
   "value_h": "What you get out of it",
   "value_points": [
-   "Capture the best moments of your event in photos and video and share them afterwards. Promote the next edition or give attendees something to remember – corporate events benefit when staff have content to share. That is <strong>free advertising and branding for your company</strong>.",
+   "Capture the best moments of your event in photos and video and share them afterwards. Promote the next edition or give attendees something to remember – corporate events benefit when staff have content to share. That means <strong>extra reach for your company</strong>.",
    "A boost on social media: photos and videos are <strong>ideal for pushing your event online</strong>. They attract attention, generate likes and shares and, if they are entertaining, may even bring new followers.",
    "Pictures and video capture the mood and atmosphere of your event. They show how much people enjoyed it and <strong>make others curious to be there next time</strong>.",
    "Documenting your event also has a very practical benefit: afterwards you can see what went well and what could be improved. Photos and videos tell you a lot about popular sessions, crowded or under-promoted activities, decoration and service – <strong>so your next event gets even better</strong>."],
   "gallery_h": "Impressions",
   "prices_h": "Our prices",
-  "prices_intro": "Fixed packages for event videography. All that matters is how long your event runs.",
+  "prices_intro": "Fixed event video packages, priced by filming time on site: 2, 4 or 8 hours. If your event runs longer, additional hours are available on request.",
   "packages": [
-   {"name": "Compact package", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "Request 2 hours",
+   {"name": "Compact (2 hours)", "price": "890", "price_raw": "890", "cal": "eventbegleitung-2h", "btn": "Request 2 hours",
     "desc": "A short event clip – for when you just want a few general impressions and the programme repeats.",
-    "features": ["2 hours of filming", "Full HD quality", "Post-production", "No revision rounds", "Licensed music"]},
-   {"name": "Half-day package", "price": "1,490", "price_raw": "1490", "cal": "eventbegleitung-4h", "btn": "Request 4 hours",
-    "desc": "A typical evening event: a beautiful venue, a few statements, buffet and networking. We take care of everything.",
+    "features": ["2 hours of filming", "Full HD quality", "Post-production", "No revision round", "Licensed music"]},
+   {"name": "Half-day coverage (4 hours)", "price": "1,490", "price_raw": "1490", "cal": "eventbegleitung-4h", "btn": "Request 4 hours",
+    "desc": "A typical evening event: a beautiful venue, welcome and speeches, buffet and networking. We take care of everything.",
     "features": ["4 hours of filming", "4K quality", "Post-production", "2 revision rounds", "Licensed music"]},
-   {"name": "Full-day package", "price": "1,990", "price_raw": "1990", "cal": "eventbegleitung-8h", "btn": "Request 8 hours",
+   {"name": "Full-day event coverage (8 hours)", "price": "1,990", "price_raw": "1990", "cal": "eventbegleitung-8h", "btn": "Request 8 hours",
     "desc": "Conference, town hall meeting, team event. Show your programme, your management and your guests.",
     "features": ["8 hours of filming", "4K quality", "Post-production", "3 revision rounds", "Licensed music"]}],
-  "prices_note": "Add 40 photos to any package for an extra {{PRICE:photos}}. All prices plus VAT.",
+  "prices_note": "Add 40 edited photos to any package for {{PRICE:photos}} – delivered by the day after the event at the latest. All prices plus VAT.",
   "reviews_h": "What our clients say", "reviews_sub": "5.0 from 15 reviews on Google", "reviews_all": "See all reviews on Google",
-  "closing_1": "We capture the best moments of your event – professional, uncomplicated, delivered within 48 hours.",
+  "closing_1": "We capture the best moments of your event – professional, uncomplicated, with a first video cut within 48 hours of the event.",
   "closing_q": "What's in it for you?",
   "closing_points": ["More reach &amp; interaction on social media.", "Memories you and your guests can share.", "Insights that make your next event even better."],
   "closing_2": "Content that works for you. Ready to make your event unforgettable?",
-  "contact_h": "Book your event film.",
+  "contact_h": "Get in touch.",
   "f_name": "Name", "f_email": "Email", "f_phone": "Phone", "f_msg": "Message", "f_send": "Send",
   "f_consent": 'I have read the <a href="HREF">privacy policy</a> (in German) and agree that my details are processed to answer my enquiry.',
-  "f_done": "Thank you! Your message is on its way. We will get back to you quickly.",
+  "f_done": "Thank you! Your message is on its way. We will get back to you by email.",
  },
 }
 
@@ -179,7 +179,7 @@ LEGAL = {
 <p>Nur mit Ihrer Einwilligung nutzen wir Google Analytics 4, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, um die Nutzung dieser Website auszuwerten. Dabei können Cookies gesetzt und Nutzungsdaten (z. B. gekürzte IP-Adresse, besuchte Seiten, Gerät, ungefährer Standort) an Google übertragen werden, auch in die USA. Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG, die Sie jederzeit widerrufen können. Google ist unter dem EU-US Data Privacy Framework zertifiziert. Werbe-Tracking (z. B. Google Ads) setzen wir nicht ein.</p>
 {{FORMULAR}}
 <h2>7. Vimeo und YouTube</h2>
-<p>Videos auf dieser Website stammen von Vimeo (Vimeo.com, Inc., USA). Ein Video wird erst geladen, wenn Sie es anklicken. Erst dann wird eine Verbindung zu Vimeo hergestellt und Ihre IP-Adresse übertragen; die Einbindung erfolgt mit der Einstellung „Do Not Track“. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
+<p>Die meisten Videos auf dieser Website stammen von Vimeo (Vimeo.com, Inc., USA). Einige kurze Clips liegen auf unserem eigenen Webserver; dafür wird keine Verbindung zu Dritten aufgebaut. Ein Vimeo-Video wird erst geladen, wenn Sie es anklicken. Erst dann wird eine Verbindung zu Vimeo hergestellt und Ihre IP-Adresse übertragen; die Einbindung erfolgt mit der Einstellung „Do Not Track“. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
 <p>Einzelne Videos stammen von YouTube (Google Ireland Limited, Irland). Auch sie werden erst geladen, wenn Sie sie anklicken; die Einbindung erfolgt im erweiterten Datenschutzmodus über youtube-nocookie.com. Erst mit dem Klick wird eine Verbindung zu YouTube hergestellt und Ihre IP-Adresse übertragen. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
 <h2>8. Ihre Rechte</h2>
 <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen die Verarbeitung (Art. 15–21 DSGVO). Eine erteilte Einwilligung können Sie jederzeit widerrufen. Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
@@ -210,29 +210,29 @@ POSTS = [
 <ul><li><strong>Tiefe vor Größe:</strong> Wichtig ist, dass die Person nicht direkt vor der Wand sitzen muss.</li><li><strong>Fenster zur Seite:</strong> Ein Fenster im Rücken macht das Gesicht dunkel, ein seitliches Fenster kann als Lichtquelle helfen.</li><li><strong>Jalousien oder Vorhänge:</strong> Wechseln draußen Sonne und Wolken, verändert sich sonst das Bild mitten im Satz.</li><li><strong>Deckenlicht schaltbar:</strong> Licht von oben wirft Schatten unter die Augen. Gut, wenn man es ausschalten kann.</li><li><strong>Zeit für den Aufbau:</strong> Das Licht sollte stehen, bevor Ihre Gesprächspartner den Raum betreten.</li></ul>
 <p>Der letzte Punkt hilft auch den Menschen vor der Kamera: Wer in einen fertigen Aufbau kommt, kann sich auf das Gespräch konzentrieren.</p>
 <h2>Kurz gesagt</h2>
-<p>Gutes Interview-Licht fällt nicht auf. Man sieht nur ein Gesicht, dem man gern zuhört. Mehr über Imagefilme, Recruitingvideos und Interviewfilme lesen Sie auf der Seite <a href="{{ROOT}}imagefilm-frankfurt/">Imagefilm Frankfurt</a>. Die Pakete mit festen Preisen finden Sie <a href="{{ROOT}}#preise">auf der Startseite</a>.</p>"""},
+<p>Gutes Interview-Licht fällt nicht auf. Man sieht nur ein Gesicht, dem man gern zuhört. Mehr über Imagefilme, Recruitingvideos und Interviewfilme lesen Sie auf der Seite <a href="{{ROOT}}imagefilm-frankfurt/">Imagefilm Frankfurt</a>. Diese Filme kalkulieren wir individuell – <a href="{{ROOT}}buchen/?leistung=imagefilm">Projekt anfragen</a>.</p>"""},
  {"slug": "gimbal-stativ-handkamera", "date": "2026-12-15", "date_h": "15.12.2026",
   "title": "Gimbal, Stativ, Handkamera: Welches Werkzeug wofür?",
   "teaser": "Stativ für Reden, Handkamera fürs Gedränge, Gimbal für Bewegung: Wann wir bei Events in Frankfurt welches Werkzeug einsetzen und warum.",
   "image": "kamera-handkamera-eroeffnung.jpg", "image_alt": "Kamera aus der Hand mit ausgeklapptem Monitor bei einer Ausstellungseröffnung",
   "html": """<p>Wie ruhig oder lebendig ein Eventfilm wirkt, entscheidet sich nicht erst im Schnitt. Es entscheidet sich schon bei der Frage, worauf die Kamera steht – oder ob sie überhaupt steht. Stativ, Handkamera und Gimbal sind keine Geschmacksfrage, sondern Werkzeuge für unterschiedliche Situationen. Hier erklären wir, wann wir welches einsetzen.</p>
 <h2>Das Stativ: wenn jedes Wort zählt</h2>
-<p>Sobald jemand spricht – eine Keynote, ein Grußwort, ein Interview –, steht die Kamera bei uns auf dem Stativ. Der Grund ist einfach: Ein ruhiges Bild sehen Zuschauer auch über viele Minuten gern an, ein wackelndes nicht. Auf dem Stativ können wir mit langer Brennweite nah an den Redner heran, ohne ihm auf der Bühne im Weg zu stehen, und Schwenks bleiben weich.</p>
+<p>Sobald jemand spricht – eine Keynote, ein Grußwort, ein Interview –, steht die Kamera bei uns auf dem Stativ. Der Grund ist einfach: Ein ruhiges Bild sehen Zuschauer auch über viele Minuten gern an, ein wackelndes nicht. Auf dem Stativ können wir mit dem Zoom nah an den Redner heran, ohne ihm auf der Bühne im Weg zu stehen, und Schwenks bleiben weich.</p>
 <figure><img src="{{ROOT}}assets/img/gallery/kamera-stativ-konferenz-saalrand.jpg" alt="Kameramann mit Kamera auf Stativ am Rand eines Konferenzsaals, im Vordergrund ein Regiemonitor" loading="lazy" width="1200" height="800"><figcaption>Medizin-Gipfel: Kamera auf dem Stativ am Saalrand, im Vordergrund der Regiemonitor.</figcaption></figure>
 <p>Bei Konferenzen planen wir die Stativpositionen deshalb vorab mit der Saaltechnik: eine Kamera für die Gesamtansicht von hinten, eine Position mit Blick aufs Rednerpult. Wie ein solcher Aufbau mit mehreren Kameras aussieht, zeigt unser <a href="{{ROOT}}projekte/konferenz-aufzeichnung-medizin-gipfel/">Fallbeispiel „Medizin-Gipfel mit drei Kameras“</a>.</p>
 <p>Auch bei ruhigen Motiven arbeiten wir gern vom Stativ: Exponate, Räume, Details. Ein langsamer Schwenk über eine Ausstellungswand wirkt nur dann hochwertig, wenn er gleichmäßig ist.</p>
 <figure><img src="{{ROOT}}assets/img/gallery/kamera-stativ-ausstellung.jpg" alt="Kamera auf Stativ vor Ausstellungswänden in einem Museum" loading="lazy" width="1200" height="800"><figcaption>Vor der Eröffnung: Raumaufnahmen in der Ausstellung, solange noch keine Gäste da sind.</figcaption></figure>
 <h2>Die Handkamera: mitten im Geschehen</h2>
 <p>Wenn sich die Gäste bewegen, bewegen wir uns mit. Beim Empfang, im Foyer, beim Rundgang ist ein Stativ eher Hindernis als Hilfe: Es braucht Platz, und bis es steht, ist der Moment vorbei. Mit einer kompakten Kamera in der Hand kommen wir durch Menschengruppen, wechseln schnell die Perspektive und fangen Begegnungen ein, die nicht wiederkommen.</p>
-<p>Eine Handkamera darf leicht atmen – das gibt dem Bild Nähe und Lebendigkeit. Wichtig ist, dass es Absicht ist und nicht Zufall: ruhige Hände, kurze Einstellungen, eher kurze Brennweite. Bei Ausstellungseröffnungen, Empfängen und Firmenfeiern kommt sie deshalb oft zum Einsatz. Ein Beispiel ist die <a href="{{ROOT}}projekte/ausstellungseroeffnung-museum-frankfurt/">Ausstellungseröffnung im Museum</a>.</p>
+<p>Eine Handkamera darf leicht atmen – das gibt dem Bild Nähe und Lebendigkeit. Wichtig ist, dass es Absicht ist und nicht Zufall: ruhige Hände, kurze Einstellungen, eher weiter Bildausschnitt. Bei Ausstellungseröffnungen, Empfängen und Firmenfeiern kommt sie deshalb oft zum Einsatz. Ein Beispiel ist die <a href="{{ROOT}}projekte/ausstellungseroeffnung-museum-frankfurt/">Ausstellungseröffnung im Museum</a>.</p>
 <h2>Der Gimbal: Bewegung ohne Wackeln</h2>
 <p>Ein Gimbal stabilisiert die Kamera elektronisch. Damit sind fließende Fahrten möglich: durch eine Halle gehen, eine Person begleiten, um ein Objekt herum. Für Image- und Recruitingfilme ist das ideal, etwa wenn wir Arbeitsplätze zeigen. Beim <a href="{{ROOT}}projekte/recruitingfilm-geiger/">Recruitingfilm für Geiger</a> haben wir den Gimbal zum Beispiel am Fuhrpark eingesetzt.</p>
 <p>Auf Events setzen wir ihn gezielt ein, nicht dauerhaft. Er braucht etwas Vorbereitung, und in vollen Räumen ist eine lange Fahrt selten möglich. Schon eine einzelne Gimbal-Fahrt, etwa beim Gang in den Saal oder über die Gäste hinweg, kann dem Film Tempo geben.</p>
 <h2>Die Mischung macht den Film</h2>
 <p>Ein guter Eventfilm lebt vom Wechsel: ruhige Stativbilder für Inhalte, Handkamera für Atmosphäre, einzelne Fahrten für Übergänge. Welches Werkzeug wann zum Einsatz kommt, entscheiden wir nach Ablauf und Situation vor Ort. Für Sie als Veranstalter heißt das: Sie müssen sich darum nicht kümmern. Hilfreich ist nur ein Ablaufplan, damit wir wissen, wann gesprochen und wann gefeiert wird.</p>
-<p>Mehr dazu, wie wir Events in Frankfurt und Rhein-Main filmen, lesen Sie auf der Seite <a href="{{ROOT}}eventfilm-frankfurt/">Eventfilm Frankfurt</a>. Die Pakete mit festen Preisen finden Sie <a href="{{ROOT}}#preise">auf der Startseite</a>, buchen können Sie direkt <a href="{{ROOT}}buchen/">online</a>.</p>"""},
+<p>Mehr dazu, wie wir Events in Frankfurt und Rhein-Main filmen, lesen Sie auf der Seite <a href="{{ROOT}}eventfilm-frankfurt/">Eventfilm Frankfurt</a>. Die Pakete mit festen Preisen finden Sie auf der Seite <a href="{{ROOT}}preise/">Preise</a>, unverbindlich anfragen können Sie direkt <a href="{{ROOT}}buchen/?leistung=eventfilm">online</a>.</p>"""},
  {"slug": "how-we-work-postproduktion", "date": "2026-12-08", "date_h": "08.12.2026",
-  "title": "How we work: Vier Handgriffe aus unserer Postproduktion",
+  "title": "So arbeiten wir: Vier Handgriffe aus unserer Postproduktion",
   "teaser": "Lichtakzente, Schärfe, Übergänge, Logos: Vier kurze Clips zeigen, was nach dem Dreh am Schnittplatz mit Ihrem Eventfilm passiert.",
   "image": "how-we-work-postproduktion.jpg", "image_alt": "Standbild aus dem Clip „How we work: Light ’em up!“",
   "html": """<p>Ein Eventfilm entsteht nur zur Hälfte am Drehtag. Die andere Hälfte passiert danach am Schnittplatz. Was dort geschieht, sieht der Kunde normalerweise nicht. Deshalb haben wir vier kurze Clips gemacht, jeder unter 40 Sekunden lang.</p>
@@ -247,23 +247,23 @@ POSTS = [
 <h2>4. Logo clean up – Logos bereinigen</h2>
 <p>Manchmal ist im Bild ein Logo zu sehen, das dort nicht hingehört. Der Clip zeigt, wie wir solche Stellen bereinigen.</p>
 <h2>Was das für Ihren Film bedeutet</h2>
-<p>Diese Arbeit steckt in jedem unserer <a href="{{ROOT}}#preise">Pakete</a>: Die Postproduktion ist immer inklusive, der erste Schnitt kommt innerhalb von 48 Stunden. Wie ein Drehtag davor abläuft, lesen Sie unter <a href="{{ROOT}}einblicke/eventtag-hinter-den-kulissen/">So läuft ein Eventtag bei uns</a>.</p>"""},
+<p>Diese Arbeit steckt in jedem unserer <a href="{{ROOT}}preise/">Pakete</a>: Die Postproduktion ist immer inklusive, der erste Videoschnitt kommt innerhalb von 48 Stunden nach dem Event. Wie ein Drehtag davor abläuft, lesen Sie unter <a href="{{ROOT}}einblicke/eventtag-hinter-den-kulissen/">So läuft ein Eventtag bei uns</a>.</p>"""},
  {"slug": "eventfilm-in-48-stunden-ablauf", "date": "2026-12-07", "date_h": "07.12.2026",
-  "title": "Eventfilm in 48 Stunden: So läuft die Zusammenarbeit ab",
-  "teaser": "Von der Buchung bis zum fertigen Film: Was Sie vor, während und nach Ihrem Event in Frankfurt von uns erwarten können.",
+  "title": "Erster Eventfilm-Schnitt innerhalb von 48 Stunden: So läuft die Zusammenarbeit ab",
+  "teaser": "Von der Anfrage bis zum fertigen Film: Was Sie vor, während und nach Ihrem Event in Frankfurt von uns erwarten können.",
   "image": "konferenz-uebersetzerkabine.jpg", "image_alt": "Eventfotografie bei einer Konferenz in Frankfurt",
-  "html": """<p>Bei Events jagt heute das eine das nächste. Bilder, die erst zwei Wochen später kommen, schaut sich niemand mehr an. Deshalb ist unser Ablauf auf Tempo gebaut: Fotos spätestens am Folgetag der Veranstaltung, ein erster Videoschnitt nach höchstens 48 Stunden. So läuft das in der Praxis.</p>
-<h2>1. Buchung: Es zählt nur die Dauer</h2>
-<p>Für ein Angebot brauchen wir kein langes Briefing. Entscheidend ist, wie lange Ihr Event dauert. Daraus leiten wir ab, wie viel wir drehen und nachbearbeiten. Es gibt drei feste Pakete: 2 Stunden ({{PRICE:2h}}), 4 Stunden ({{PRICE:4h}}) und 8 Stunden ({{PRICE:8h}}), jeweils zuzüglich MwSt. Zu jedem Paket können Sie 40 Fotos für {{PRICE:photos}} dazubuchen. Ihr Paket buchen Sie direkt <a href="{{ROOT}}buchen/">online</a> oder Sie schreiben uns kurz über das <a href="{{ROOT}}#kontakt">Kontaktformular</a>.</p>
+  "html": """<p>Bei Events jagt heute das eine das nächste. Bilder, die erst zwei Wochen später kommen, schaut sich niemand mehr an. Deshalb ist unser Ablauf auf Tempo gebaut: gebuchte Fotos spätestens am Tag nach dem Event, ein erster Videoschnitt innerhalb von 48 Stunden nach dem Event. So läuft das in der Praxis.</p>
+<h2>1. Anfrage: Es zählt vor allem die Drehzeit</h2>
+<p>Für ein Angebot brauchen wir kein langes Briefing. Entscheidend ist, wie lange wir vor Ort drehen sollen. Daraus leiten wir ab, wie viel wir drehen und nachbearbeiten. Es gibt drei feste Pakete: 2 Stunden ({{PRICE:2h}}), 4 Stunden ({{PRICE:4h}}) und 8 Stunden ({{PRICE:8h}}) Drehzeit, jeweils zuzüglich MwSt.; dauert Ihr Event länger, sind zusätzliche Stunden auf Anfrage möglich. Zu jedem Paket können Sie 40 bearbeitete Fotos für {{PRICE:photos}} dazubuchen. Ihr Projekt fragen Sie unverbindlich <a href="{{ROOT}}buchen/?leistung=eventfilm">online</a> an oder Sie schreiben uns kurz über das <a href="{{ROOT}}kontakt/">Kontaktformular</a>. Wir prüfen die Verfügbarkeit und schicken Ihnen ein Angebot; der Auftrag kommt erst zustande, wenn Sie das Angebot bestätigen.</p>
 <h2>2. Vor dem Event: keine Besichtigung nötig</h2>
-<p>Wir kennen fast jede Eventlocation im Rhein-Main-Gebiet und haben dort schon produziert. Sie müssen uns deshalb keine Fotos der Location schicken und keine Vorab-Besichtigung organisieren. Hilfreich sind nur der Ablaufplan und ein Hinweis, welche Programmpunkte oder Personen auf keinen Fall fehlen dürfen.</p>
-<h2>3. Am Eventtag: kleines Team, kompaktes Equipment</h2>
+<p>Viele Eventlocations im Rhein-Main-Gebiet kennen wir aus früheren Produktionen. Eine Vorab-Besichtigung ist deshalb meist nicht nötig, und Sie müssen uns in der Regel keine Fotos der Location schicken. Hilfreich sind nur der Ablaufplan und ein Hinweis, welche Programmpunkte oder Personen auf keinen Fall fehlen dürfen.</p>
+<h2>3. Am Eventtag: das passende Team, kompaktes Equipment</h2>
 <p>Wie groß das Team ist, richtet sich nach Ihrem Projekt. Das Equipment ist kompakt. Dadurch versperren wir keine Wege, bleiben unauffällig und sind schnell bei jedem Highlight.</p>
-<h2>4. Nach dem Event: Fotos am Tag danach, Film nach 48 Stunden</h2>
-<p>Die Fotos bekommen Sie spätestens am Tag nach dem Event. Den ersten Videoschnitt liefern wir innerhalb von 48 Stunden. Je nach Paket sind zwei oder drei Korrekturrunden enthalten, die Musik ist lizenziert.</p>
-<h2>5. Nutzung: ohne Einschränkungen</h2>
-<p>Bei den Nutzungsrechten gibt es nichts zu verhandeln. Sie können Fotos und Film so einsetzen, wie Sie möchten: auf Social Media, auf der Website, intern oder für die Bewerbung der nächsten Veranstaltung.</p>
+<h2>4. Nach dem Event: Fotos am Tag nach dem Event, erster Videoschnitt innerhalb von 48 Stunden</h2>
+<p>Gebuchte Fotos bekommen Sie spätestens am Tag nach dem Event. Den ersten Videoschnitt liefern wir innerhalb von 48 Stunden nach dem Event. Im Halbtags- und Ganztagspaket sind zwei bzw. drei Korrekturrunden enthalten, das Kompakt-Paket kommt ohne Korrekturrunde aus. Die Musik ist lizenziert.</p>
+<h2>5. Nutzung: Rechte inklusive</h2>
+<p>Die Nutzungsrechte sind inklusive – für Social Media, Website, interne Kommunikation und die Bewerbung der nächsten Veranstaltung. Paid Media, TV/Kino oder Weitergabe an Dritte klären wir im Angebot.</p>
 <h2>Kurz gesagt</h2>
-<ul><li>Festpreis nach Eventdauer</li><li>Keine Vorab-Besichtigung</li><li>Fotos am Tag nach dem Event, Videoschnitt nach 48 Stunden</li><li>Freie Nutzung aller Inhalte</li></ul>
-<p><a class="btn" href="{{ROOT}}#preise">Pakete ansehen</a></p>"""},
+<ul><li>Festpreis nach Drehzeit: 2, 4 oder 8 Stunden</li><li>Vorab-Besichtigung meist nicht nötig</li><li>Fotos spätestens am Tag nach dem Event, erster Videoschnitt innerhalb von 48 Stunden nach dem Event</li><li>Nutzungsrechte für Social Media, Website, interne Kommunikation und die nächste Veranstaltung inklusive</li></ul>
+<p><a class="btn" href="{{ROOT}}preise/">Pakete ansehen</a></p>"""},
 ]

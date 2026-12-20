@@ -155,14 +155,14 @@ LOOK = {
                    ("Feste Paketpreise", "Drei Pakete mit 2, 4 oder 8 Stunden Drehzeit, netto zzgl. MwSt. Nutzungsrechte für Social Media, Website, interne Kommunikation und die Bewerbung der nächsten Veranstaltung sind inklusive."),
                    ("Wir kennen die Locations der Region", "In vielen Eventlocations in Frankfurt und Rhein-Main haben wir bereits produziert. Eine Besichtigung ist deshalb meist nicht nötig.")]},
     "en": {"side_h": "Event video from {{PRICE:2h}}", "side_points": ["First video cut within 48 hours", "Fixed price by filming time: 2, 4 or 8 h", "Add 40 photos for {{PRICE:photos}} net"], "side_vat": "net, plus 19% VAT",
-           "side_h_firma": "Request your project", "film_h": "The film from this project", "yt_note": "Clicking the video loads it from YouTube.",
+           "side_h_firma": "Tell us about your project", "film_h": "The film from this project", "yt_note": "Clicking the video loads it from YouTube.",
            "hero_p": "Photo and video packages at fixed prices for trade fairs, conferences and corporate events in the Rhine-Main area. You get the first cut within 48 hours.",
            "watch": "Watch an event video", "rec": "Recommended", "menu": "Menu", "close": "Close", "from": "Event video from {{PRICE:2h}} net", "all_films": "All projects",
            "more_service": "More about how we work", "to_submit": "Go to request",
            "why": [("First cut within 48 hours", "You get photos by the day after the event at the latest and the first video cut within 48 hours after the event."),
                    ("Fixed package prices", "Three packages with 2, 4 or 8 hours of filming, net plus VAT. Usage rights for social media, your website, internal communication and promoting your next event are included."),
                    ("We know the venues in the region", "We have already produced at many event venues in Frankfurt and the Rhine-Main area, so a site visit is usually not necessary.")]},
-    "es": {"side_h": "Vídeo de evento desde {{PRICE:2h}}", "side_points": ["Primer montaje en un máximo de 48 horas", "Precio fijo según el tiempo de grabación: 2, 4 u 8 h", "40 fotos por {{PRICE:photos}} más (sin IVA)"], "side_vat": "sin IVA, más 19 % de IVA",
+    "es": {"side_h": "Vídeo de evento desde {{PRICE:2h}}", "side_points": ["Primer montaje en un máximo de 48 horas", "Precio fijo según el tiempo de grabación: 2, 4 u 8 h", "40 fotos por {{PRICE:photos}} más IVA"], "side_vat": "más 19 % de IVA",
            "side_h_firma": "Solicite su proyecto", "film_h": "El vídeo del proyecto", "yt_note": "Al hacer clic, el vídeo se carga desde YouTube.",
            "hero_p": "Paquetes de foto y vídeo a precio fijo para ferias, conferencias y eventos de empresa en la región Rin-Meno. Recibe el primer montaje en 48 horas.",
            "watch": "Ver un vídeo de evento", "rec": "Recomendado", "menu": "Menú", "close": "Cerrar", "from": "Vídeo de evento desde {{PRICE:2h}} sin IVA", "all_films": "Todos los proyectos",
@@ -595,7 +595,11 @@ def rq_cfg(lang):
     keep = {k: v for k, v in b.items() if isinstance(v, (str, list, dict)) and k not in ("title", "desc", "intro", "terms", "consent")}
     keep["pkg_custom"] = b["pkg_custom"][0]
     return {"offer": js_config(), "t": keep, "names": names, "de": {"services": {k: v[0] for k, v in BK["de"]["services"].items()},
-            "extras": {k: v[0] for k, v in BK["de"]["extras"].items()}, "conf_scopes": BK["de"]["conf_scopes"], "ev_areas": BK["de"]["ev_areas"]}}
+            "extras": {k: v[0] for k, v in BK["de"]["extras"].items()}, "conf_scopes": BK["de"]["conf_scopes"], "ev_areas": BK["de"]["ev_areas"],
+            "ev_types": dict(zip(EV_TYPE_KEYS, BK["de"]["ev_types"]))}}
+
+
+EV_TYPE_KEYS = ["konferenz", "firmenevent", "messe", "abend", "ohne_event", "anderes"]
 
 
 def booking(lang):
@@ -651,7 +655,7 @@ def booking(lang):
         price = f'+ {money(x["net"], lang)}' if x["net"] else b["on_request"]
         ex += (f'<label class="opt wide-opt" data-for="{" ".join(x["for"])}"><input type="checkbox" name="extras" value="{x["key"]}">'
                f'<span class="opt-in"><strong>{nm}</strong><span class="opt-price{"" if x["net"] else " muted"}">{price}</span><span class="opt-d">{d}</span></span></label>')
-    types = "".join(f'<option value="{e(x)}">{e(x)}</option>' for x in b["ev_types"])
+    types = "".join(f'<option value="{k}">{e(x)}</option>' for k, x in zip(EV_TYPE_KEYS, b["ev_types"]))
     types = f'<option value="">–</option>{types}'
     areas = "".join(f'<label class="chk"><input type="radio" name="ev_area" value="{k}"> <span>{v}</span></label>' for k, v in b["ev_areas"].items())
     body = f"""<p class="crumb"><a href="{(root + PATHS[lang]['home']) or './'}">{u['home']}</a></p>
@@ -711,7 +715,7 @@ def booking(lang):
   </div>
   <p class="form-msg" role="status" aria-live="polite" hidden></p>
 </form>
-<aside class="rq-aside" aria-labelledby="rq-aside-h"><h2 id="rq-aside-h">{b['aside_h']}</h2><div data-out="aside"><p class="muted">{b['aside_empty']}</p></div>
+<aside class="rq-aside" aria-labelledby="rq-aside-h"><h2 id="rq-aside-h">{b['aside_h']}</h2><div data-out="aside"><p class="muted">{b['aside_empty']}</p></div><p class="note left rq-cost">{b['cost_note']}</p>
   <p class="aside-call">{b['call_h']} <a href="tel:{PHONE}">{PHONE_H}</a></p></aside>
 </div>
 <script type="application/json" id="mm-rq">{json.dumps(rq_cfg(lang), ensure_ascii=False)}</script>
@@ -748,7 +752,7 @@ def faq_page(lang):
 # ---------- Leistungsseiten, Fallbeispiele, Ratgeber (pages.py) ----------
 UI_DE = {
     "home": "Startseite", "projects": "Projekte", "guides": "Ratgeber", "more": "Weiterlesen", "faq": "Häufige Fragen",
-    "vimeo_note": "Ein Klick auf ein Video lädt es von Vimeo.", "play": "Video abspielen", "book_btn": "Paket buchen",
+    "vimeo_note": "Ein Klick auf ein Video lädt es von Vimeo.", "play": "Video abspielen", "book_btn": "Projekt anfragen",
     "rating": "", "case": "Fallbeispiel", "guide": "Ratgeber",
     "projects_title": "Projekte: Eventfilm & Imagefilm Frankfurt | Mayorov Media",
     "projects_intro": "Fallbeispiele aus unserer Arbeit in Frankfurt und Rhein-Main: Konferenzaufzeichnung, Recruitingfilm, Interviewfilm und Eventfilm am selben Tag.",
@@ -761,10 +765,10 @@ UI_DE = {
     "cta": {
     "event": ("Sie planen eine Konferenz oder ein Firmenevent in Frankfurt oder Rhein-Main?",
               "Wählen Sie Ihr Paket und schicken Sie uns Datum und Programm – unverbindlich. Pakete ab {{PRICE:2h}} netto (2 Std. Drehzeit) · erster Videoschnitt innerhalb von 48 Stunden · Fotos auf Wunsch.",
-              "Paket buchen", "@book", "Angebot anfragen"),
+              "Verfügbarkeit prüfen", "@book", "Angebot anfragen"),
     "firma": ("Sie möchten Ihr Unternehmen mit echten Menschen zeigen?",
               "Wir planen den Drehtag mit Ihnen so, dass Ihr Betrieb weiterläuft. Schreiben Sie uns kurz, was Sie vorhaben.",
-              "Erstgespräch vereinbaren", "#kontakt", ""),
+              "Projekt anfragen", "#kontakt", ""),
 },
 }
 AUTHOR = UI_DE["author"]
@@ -772,7 +776,7 @@ AUTHOR = UI_DE["author"]
 HOME_EXTRA = {
     "de": {"stats_label": 'Kennzahlen', "stats": [('10', 'Jahre Erfahrung'), ('400+', 'Events begleitet'), ('48 h', 'bis zum ersten Schnitt'), ('5,0 ★', 'bei Google')], "services_h": "Leistungen", "see_cases": "Fallbeispiele ansehen", "see_guides": "Ratgeber lesen",
            "team_h": "So arbeiten wir", "post_h": "Postproduktion", "post_p": "Die Hälfte eines Films entsteht am Schnittplatz. Vier kurze Clips zeigen Handgriffe aus unserer Nachbearbeitung.", "team_link": "So läuft ein Eventtag bei uns",
-           "team_p": "Hinter jedem Film steht ein eingespieltes Team für Kamera, Ton, Licht, Bildregie und Schnitt. Drei kurze Einblicke zeigen, wie es bei uns am Set zugeht."},
+           "team_p": "Je nach Projekt stellen wir das passende Team für Kamera, Ton, Licht, Bildregie und Schnitt zusammen. Drei kurze Einblicke zeigen, wie es bei uns am Set zugeht."},
     "en": {"stats_label": 'Key figures', "stats": [('10', 'years of experience'), ('400+', 'events covered'), ('48 h', 'to the first cut'), ('5.0 ★', 'on Google')], "services_h": "Services", "see_cases": "See case studies", "see_guides": "Read the guides",
            "team_h": "How we work", "post_h": "Post-production", "post_p": "Half of a film is made at the editing desk. Four short clips show techniques from our post-production.", "team_link": "What an event day looks like for us",
            "team_p": "Behind every film there is a well-rehearsed team for camera, sound, lighting, live vision mixing and editing. Three short clips show what it looks like on set."},
@@ -938,6 +942,17 @@ def tighten(body, lang, root, de_path):
     return intro + "".join(out)
 
 
+# V2: CTA-Texte je Leistung, wo der allgemeine Eventfilm-Text nicht passt (C-013, C-040)
+CTA_SVC = {
+    "de": {"fotografie": ("Sie brauchen Fotos von Ihrem Event?", "Zu jedem Eventfilm-Paket gibt es 40 bearbeitete Fotos für {{PRICE:photos}} netto. Nur Fotografie oder mehr Bilder? Beschreiben Sie Ihr Event – Sie erhalten ein individuelles Angebot."),
+           "konferenz": ("Sie planen eine Konferenz oder einen Kongress?", "Highlightfilm als Eventfilm-Paket ab {{PRICE:2h}} netto. Vollständige Aufzeichnung, mehrere Bühnen oder Livestream kalkulieren wir individuell – schicken Sie uns Programm und Datum, unverbindlich.")},
+    "en": {"fotografie": ("Need photos of your event?", "Every event video package can include 40 edited photos for {{PRICE:photos}} net. Photography only or more images? Describe your event and you will receive an individual quote."),
+           "konferenz": ("Planning a conference or congress?", "Highlight video as an event video package from {{PRICE:2h}} net. Full recording, several stages or livestream are quoted individually – send us the programme and date, without obligation.")},
+    "es": {"fotografie": ("¿Necesita fotos de su evento?", "Con cualquier paquete de vídeo de evento puede añadir 40 fotos editadas por {{PRICE:photos}} sin IVA. ¿Solo fotografía o más imágenes? Describa su evento y recibirá un presupuesto individual."),
+           "konferenz": ("¿Organiza un congreso o una conferencia?", "Vídeo resumen como paquete de vídeo de evento desde {{PRICE:2h}} sin IVA. La grabación completa, varios escenarios o el directo se presupuestan de forma individual: envíenos el programa y la fecha, sin compromiso.")},
+}
+
+
 def content_page(p0, lang="de"):
     p = loc_page(p0, lang)
     de_path = p0["path"]
@@ -988,6 +1003,8 @@ def content_page(p0, lang="de"):
             items += f'<li><a href="{root}{lpath(lang, h).lstrip("/")}">{e(t)}</a></li>'
         more = f'<h2>{ui(lang, "more")}</h2><ul class="more">{items}</ul>'
     c = ui(lang, "cta")[p["cta"] or "event"]
+    if svc in CTA_SVC.get(lang, {}):
+        c = CTA_SVC[lang][svc] + tuple(c[2:])
     second = ""   # V2: ein primärer CTA, Telefon als nicht konkurrierende Alternative
     cta_box = (f'<div class="cta-box"><p class="big">{c[0]}</p><p>{c[1]}</p><div class="cta"><a class="btn" href="{book_href}" data-cta="leistung_box">{NAV[lang]["cta"]}</a>{second}'
                f'<a class="btn ghost" href="tel:{PHONE}">{PHONE_H}</a></div><p class="note">{mail_link()} · <a href="{root}{PATHS[lang]["faq"]}">{ui(lang, "faq")}</a></p></div>')
