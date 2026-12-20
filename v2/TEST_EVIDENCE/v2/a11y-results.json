@@ -1,0 +1,553 @@
+{
+  "meta": {
+    "suite": "a11y",
+    "base": "http://127.0.0.1:8102",
+    "label": "v2",
+    "date": "2026-12-20T11:41:17.522Z",
+    "axe": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa"
+    ],
+    "pages": 14,
+    "states": 3,
+    "violationsRules": 1,
+    "checks": {
+      "Pass": 6,
+      "Info": 2
+    }
+  },
+  "byRule": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "tags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "pages": [
+        "/",
+        "/en/",
+        "/es/",
+        "/ [Lightbox offen]",
+        "/ [Mobil 390: Menü offen]"
+      ],
+      "nodes": 15
+    }
+  ],
+  "pages": [
+    {
+      "page": "/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".row2:nth-child(1) > label:nth-child(2) > span > em",
+            ".row2:nth-child(2) > label:nth-child(2) > span > em",
+            ".row2:nth-child(3) > label:nth-child(2) > span > em"
+          ],
+          "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.29 (foreground color: #8d8d94, background color: #ffffff, font size: 9.7pt (12.92px), font weight: normal). Expected contrast r"
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "tags": [
+            "wcag2a",
+            "wcag412"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".rev:nth-child(1) > .stars[aria-label=\"5 von 5 Sternen\"]",
+            ".rev:nth-child(2) > .stars[aria-label=\"5 von 5 Sternen\"]",
+            ".rev:nth-child(3) > .stars[aria-label=\"5 von 5 Sternen\"]"
+          ],
+          "summary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 32,
+          "targets": [
+            ".rec-line",
+            "h1",
+            ".lead",
+            "a[data-cta=\"hero_paket\"]",
+            "a[data-cta=\"hero_referenzen\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ],
+      "bannerExtra": []
+    },
+    {
+      "page": "/buchen/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [],
+      "bannerExtra": []
+    },
+    {
+      "page": "/en/booking/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [],
+      "bannerExtra": []
+    },
+    {
+      "page": "/es/reservar/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [],
+      "bannerExtra": []
+    },
+    {
+      "page": "/eventfilm-frankfurt/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 15,
+          "targets": [
+            "button[data-vimeo=\"885716472\"] > .vt",
+            "button[data-vimeo=\"1053796329\"] > .vt",
+            "button[data-vimeo=\"1010291924\"] > .vt",
+            "button[data-vimeo=\"987127540\"] > .vt",
+            "button[data-vimeo=\"718310627\"] > .vt"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ],
+      "bannerExtra": []
+    },
+    {
+      "page": "/eventfotograf-frankfurt/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 1,
+          "targets": [
+            ".vt"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ],
+      "bannerExtra": []
+    },
+    {
+      "page": "/konferenz-video-frankfurt/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 6,
+          "targets": [
+            "button[data-vimeo=\"1095708301\"] > .vt",
+            "button[data-vimeo=\"866799621\"] > .vt",
+            "button[data-vimeo=\"915282007\"] > .vt",
+            "button[data-vimeo=\"893516099\"] > .vt",
+            "button[data-vimeo=\"774902431\"] > .vt"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ],
+      "bannerExtra": []
+    },
+    {
+      "page": "/imagefilm-frankfurt/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 5,
+          "targets": [
+            "button[data-vimeo=\"954359975\"] > .vt",
+            "button[data-vimeo=\"1064687077\"] > .vt",
+            "button[data-vimeo=\"937465825\"] > .vt",
+            "button[data-vimeo=\"769673585\"] > .vt",
+            "button[data-vimeo=\"769671330\"] > .vt"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ],
+      "bannerExtra": []
+    },
+    {
+      "page": "/projekte/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 21,
+          "targets": [
+            ".feat > .proj-txt > .proj-kick",
+            ".feat > .proj-txt > h2",
+            ".feat > .proj-txt > .proj-go",
+            ".rv.proj-card[data-cat=\"image\"]:nth-child(2) > .proj-txt > .proj-kick",
+            ".rv.proj-card[data-cat=\"image\"]:nth-child(2) > .proj-txt > h2"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ],
+      "bannerExtra": []
+    },
+    {
+      "page": "/faq/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [],
+      "bannerExtra": []
+    },
+    {
+      "page": "/en/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".row2:nth-child(1) > label:nth-child(2) > span > em",
+            ".row2:nth-child(2) > label:nth-child(2) > span > em",
+            ".row2:nth-child(3) > label:nth-child(2) > span > em"
+          ],
+          "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.29 (foreground color: #8d8d94, background color: #ffffff, font size: 9.7pt (12.92px), font weight: normal). Expected contrast r"
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "tags": [
+            "wcag2a",
+            "wcag412"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".rev:nth-child(1) > .stars[aria-label=\"5 out of 5 stars\"]",
+            ".rev:nth-child(2) > .stars[aria-label=\"5 out of 5 stars\"]",
+            ".rev:nth-child(3) > .stars[aria-label=\"5 out of 5 stars\"]"
+          ],
+          "summary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 32,
+          "targets": [
+            ".rec-line",
+            "h1",
+            ".lead",
+            "a[data-cta=\"hero_paket\"]",
+            "a[data-cta=\"hero_referenzen\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ],
+      "bannerExtra": []
+    },
+    {
+      "page": "/es/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".row2:nth-child(1) > label:nth-child(2) > span > em",
+            ".row2:nth-child(2) > label:nth-child(2) > span > em",
+            ".row2:nth-child(3) > label:nth-child(2) > span > em"
+          ],
+          "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.29 (foreground color: #8d8d94, background color: #ffffff, font size: 9.7pt (12.92px), font weight: normal). Expected contrast r"
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "tags": [
+            "wcag2a",
+            "wcag412"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".rev:nth-child(1) > .stars[aria-label=\"5 de 5 estrellas\"]",
+            ".rev:nth-child(2) > .stars[aria-label=\"5 de 5 estrellas\"]",
+            ".rev:nth-child(3) > .stars[aria-label=\"5 de 5 estrellas\"]"
+          ],
+          "summary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 32,
+          "targets": [
+            ".rec-line",
+            "h1",
+            ".lead",
+            "a[data-cta=\"hero_paket\"]",
+            "a[data-cta=\"hero_referenzen\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ],
+      "bannerExtra": []
+    },
+    {
+      "page": "/datenschutz/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [],
+      "bannerExtra": []
+    },
+    {
+      "page": "/impressum/",
+      "state": "nach Cookie-Ablehnung",
+      "violations": [],
+      "incomplete": [],
+      "bannerExtra": []
+    },
+    {
+      "page": "/buchen/",
+      "state": "Buchung: Auswahl + leeres Absenden",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "page": "/",
+      "state": "Lightbox offen",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".row2:nth-child(1) > label:nth-child(2) > span > em",
+            ".row2:nth-child(2) > label:nth-child(2) > span > em",
+            ".row2:nth-child(3) > label:nth-child(2) > span > em"
+          ],
+          "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.29 (foreground color: #8d8d94, background color: #ffffff, font size: 9.7pt (12.92px), font weight: normal). Expected contrast r"
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "tags": [
+            "wcag2a",
+            "wcag412"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".rev:nth-child(1) > .stars[aria-label=\"5 von 5 Sternen\"]",
+            ".rev:nth-child(2) > .stars[aria-label=\"5 von 5 Sternen\"]",
+            ".rev:nth-child(3) > .stars[aria-label=\"5 von 5 Sternen\"]"
+          ],
+          "summary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 43,
+          "targets": [
+            "a[href$=\"leistungen/\"]",
+            "#nav > a[href$=\"preise/\"]",
+            "#nav > a[href$=\"projekte/\"]",
+            "#nav > a[href$=\"ueber-uns/\"]",
+            "#nav > a[href$=\"faq/\"]"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        }
+      ]
+    },
+    {
+      "page": "/",
+      "state": "Mobil 390: Menü offen",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".row2:nth-child(1) > label:nth-child(2) > span > em",
+            ".row2:nth-child(2) > label:nth-child(2) > span > em",
+            ".row2:nth-child(3) > label:nth-child(2) > span > em"
+          ],
+          "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.29 (foreground color: #8d8d94, background color: #ffffff, font size: 9.7pt (12.92px), font weight: normal). Expected contrast r"
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "help": "Elements must only use permitted ARIA attributes",
+          "tags": [
+            "wcag2a",
+            "wcag412"
+          ],
+          "nodes": 3,
+          "targets": [
+            ".rev:nth-child(1) > .stars[aria-label=\"5 von 5 Sternen\"]",
+            ".rev:nth-child(2) > .stars[aria-label=\"5 von 5 Sternen\"]",
+            ".rev:nth-child(3) > .stars[aria-label=\"5 von 5 Sternen\"]"
+          ],
+          "summary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "tags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": 20,
+          "targets": [
+            ".rec-line",
+            "button[data-vimeo=\"1053796329\"] > .vt",
+            "button[data-vimeo=\"987127540\"] > .vt",
+            "button[data-vimeo=\"1010291924\"] > .vt",
+            "button[data-vimeo=\"1019813680\"] > .vt"
+          ],
+          "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "Tab-Reihenfolge erreicht alle Formularfelder und Absenden",
+      "status": "Pass",
+      "detail": "6 Formular-Stopps: radio:service → Weiter"
+    },
+    {
+      "name": "Tab-Reihenfolge folgt visueller Reihenfolge (Heuristik)",
+      "status": "Info",
+      "detail": "Rücksprünge (>400px nach oben) bei: radio:service, radio:service – bei zweispaltigem Layout (Zusammenfassung rechts, sticky) erwartbar; manuell bewerten"
+    },
+    {
+      "name": "Sichtbarer Fokus bei allen per Tab erreichten Elementen",
+      "status": "Pass",
+      "detail": "118 Fokus-Stopps geprüft (outline/box-shadow)"
+    },
+    {
+      "name": "lang-Attribut gesetzt",
+      "status": "Pass",
+      "detail": "html lang=\"de\""
+    },
+    {
+      "name": "Erster Tab-Stopp (Erstbesuch mit Cookie-Banner)",
+      "status": "Info",
+      "detail": "„Zum Inhalt“ "
+    },
+    {
+      "name": "Skip-Link vorhanden, sichtbar bei Fokus und funktionsfähig",
+      "status": "Pass",
+      "detail": "„Zum Inhalt“ → #main; sichtbar=true; nächster Tab landet im Ziel=true"
+    },
+    {
+      "name": "prefers-reduced-motion: keine Hintergrund-/Vorschauvideos, keine Endlos-Animationen, keine Scroll-Einblendungen",
+      "status": "Pass",
+      "detail": "laufende Videos: 0 (1 video-Elemente), Endlos-Animationen: keine, .rv-Einblendungen: 0, scroll-behavior=auto"
+    },
+    {
+      "name": "200 % Zoom (640 CSS-px): kein horizontales Scrollen",
+      "status": "Pass",
+      "detail": "14 Seiten ohne Overflow"
+    }
+  ]
+}

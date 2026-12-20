@@ -178,6 +178,13 @@ TEST_BAR = {"de": '<p class="v2-test" data-nosnippet>Testversion V2 – nicht ö
             "es": '<p class="v2-test" data-nosnippet>Versión de prueba V2: no pública. Los formularios no envían nada.</p>\n'}
 
 
+# V2 Sicherheit: CSP als Meta-Tag (GitHub Pages erlaubt keine eigenen Header; frame-ancestors/HSTS gehen so nicht)
+CSP = ("default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; "
+       "img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; "
+       "connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; "
+       "frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com")
+
+
 def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/img/share.jpg", og_type="website"):
     canon = SITE + path
     alt = ""
@@ -194,6 +201,8 @@ def head(lang, title, desc, root, path, alts=None, extra="", og_image="/assets/i
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta name="robots" content="{ROBOTS}">
+<meta http-equiv="Content-Security-Policy" content="{CSP}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="{canon}">
 {alt}<meta property="og:type" content="{og_type}">
 <meta property="og:locale" content="{loc}">

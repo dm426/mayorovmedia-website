@@ -69,6 +69,9 @@ module.exports = {
 
   async fillEvent(page, d = {}) {
     const applied = [], unsupported = [];
+    // Wie ein echter Nutzer: ohne gewählte Leistung zuerst Eventfilm + Halbtag (V1 hatte 4h vorausgewählt)
+    if (!(await service(page))) { await this.choosePackage(page, '4h'); applied.push('default:eventfilm+4h'); }
+    else if (['eventfilm', 'fotovideo'].includes(await service(page)) && !(await page.locator(`${F} input[name="package"]:checked`).count())) { await this.choosePackage(page, '4h'); applied.push('default:4h'); }
     await goto(page, 4);
     const fill = async (name, v) => { await page.fill(`${F} [name="${name}"]`, v); };
     if (d.type !== undefined) {

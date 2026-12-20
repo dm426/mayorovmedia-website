@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "suite": "privacy",
+    "base": "http://127.0.0.1:8102",
+    "label": "v2",
+    "date": "2026-12-20T11:48:09.820Z",
+    "note": "Nur lesend. Kein Formularversand. GA-collect-Hits nach „Akzeptieren“ abgebrochen (nicht an Google gesendet)."
+  },
+  "scenarios": {
+    "firstVisit": {
+      "thirdPartyHosts": [],
+      "requests": 50,
+      "bannerVisible": false,
+      "cookies": [],
+      "storage": {
+        "local": [],
+        "session": []
+      },
+      "thirdPartyRequests": []
+    },
+    "afterReject": {
+      "clicked": null,
+      "newThirdParty": [],
+      "cookies": [],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    },
+    "languageSwitch": {
+      "url": "http://127.0.0.1:8102/en/",
+      "newThirdParty": [],
+      "cookies": [],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    },
+    "videoClick": {
+      "beforeClickThirdParty": [],
+      "afterClickThirdParty": [
+        "player.vimeo.com",
+        "challenges.cloudflare.com",
+        "brunhild.challenges.cloudflare.com"
+      ],
+      "cookies": [
+        {
+          "name": "__cf_ob",
+          "domain": "player.vimeo.com",
+          "expires": "Session",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": false
+        },
+        {
+          "name": "cf_clearance",
+          "domain": ".vimeo.com",
+          "expires": "2027-12-20",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": true
+        },
+        {
+          "name": "__cf_bm",
+          "domain": ".vimeo.com",
+          "expires": "2026-12-20",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": true
+        }
+      ],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    },
+    "bookingFill": {
+      "requestsWhileTyping": [],
+      "formApiAttempts": 0,
+      "cookies": [
+        {
+          "name": "__cf_ob",
+          "domain": "player.vimeo.com",
+          "expires": "Session",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": false
+        },
+        {
+          "name": "cf_clearance",
+          "domain": ".vimeo.com",
+          "expires": "2027-12-20",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": true
+        },
+        {
+          "name": "__cf_bm",
+          "domain": ".vimeo.com",
+          "expires": "2026-12-20",
+          "secure": true,
+          "sameSite": "None",
+          "httpOnly": true
+        }
+      ],
+      "storage": {
+        "local": [],
+        "session": [
+          "mm_rq"
+        ]
+      }
+    },
+    "afterAccept": {
+      "clicked": "button:has-text(\"Alle akzeptieren\")",
+      "newThirdParty": [],
+      "gaCollectAttemptsAborted": 0,
+      "thirdPartyRequests": [],
+      "cookies": [],
+      "storage": {
+        "local": [
+          "mm_consent"
+        ],
+        "session": []
+      }
+    }
+  },
+  "findings": []
+}
