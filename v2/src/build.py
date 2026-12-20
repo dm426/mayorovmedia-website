@@ -1310,9 +1310,67 @@ def main():
     # Seit der Domain-Umstellung am 08.12.2026 immer: ohne diese Datei verliert GitHub Pages die eigene Domain.
     if not TEST:
         write("CNAME", DOMAIN + "\n")
+    responsive_images()
     price_audit()
     print("gebaut:", len(urls), "Seiten | Umgebung:", ENV, "| Formular:", "Web3Forms" if W3F_KEY else ("Testmodus (sendet nichts)" if TEST else "Mailprogramm"), "| CNAME:", "nein" if TEST else DOMAIN)
     return urls
+
+
+IMG_W = (640, 1024, 1600)
+IMG_CACHE = os.path.join(V2, ".imgcache")
+
+
+def responsive_images():
+    """V2 (Performance, BUG V1-013): große JPEGs bekommen WebP-Varianten 640/1024/1600 px + srcset/sizes.
+    Varianten werden in v2/.imgcache zwischengespeichert (nicht im Git) und nach dist kopiert. Original bleibt als src (Fallback)."""
+    try:
+        from PIL import Image
+    except ImportError:
+        print("Hinweis: Pillow fehlt – keine responsiven Bildvarianten"); return
+    os.makedirs(IMG_CACHE, exist_ok=True)
+    made, tags = {}, 0
+    rx = re.compile(r'<img src="([^"]+?\.jpe?g)"([^>]*?)\swidth="(\d+)" height="(\d+)"([^>]*)>')
+    for dp, _, fs in os.walk(OUT):
+        for fn in fs:
+            if not fn.endswith(".html"):
+                continue
+            fp = os.path.join(dp, fn)
+            h = open(fp, encoding="utf-8").read()
+
+            def rep(m):
+                nonlocal tags
+                src, a, w, hh, b = m.groups()
+                if int(w) < 1200 or "srcset" in a + b or src.startswith("http"):
+                    return m.group(0)
+                disk = os.path.normpath(os.path.join(dp, src))
+                if not os.path.exists(disk):
+                    return m.group(0)
+                if disk not in made:
+                    im = None
+                    out = []
+                    for tw in IMG_W:
+                        rel = os.path.relpath(disk, OUT)
+                        cache = os.path.join(IMG_CACHE, rel.replace(os.sep, "_")[:-4] + f"-{tw}.webp")
+                        if not os.path.exists(cache) or os.path.getmtime(cache) < os.path.getmtime(disk):
+                            im = im or Image.open(disk).convert("RGB")
+                            if im.width < tw:
+                                continue
+                            im.resize((tw, round(im.height * tw / im.width)), Image.LANCZOS).save(cache, "WEBP", quality=74, method=5)
+                        shutil.copyfile(cache, disk[:-4] + f"-{tw}.webp")
+                        out.append(tw)
+                    made[disk] = out
+                ws = made[disk]
+                if not ws:
+                    return m.group(0)
+                base = src[:src.rfind(".")]
+                srcset = ", ".join(f"{base}-{tw}.webp {tw}w" for tw in ws)
+                sizes = "(min-width: 1240px) 1200px, 100vw"
+                tags += 1
+                return f'<img src="{src}" srcset="{srcset}" sizes="{sizes}"{a} width="{w}" height="{hh}"{b}>'
+            h2 = rx.sub(rep, h)
+            if h2 != h:
+                open(fp, "w", encoding="utf-8").write(h2)
+    print(f"Bilder: {len(made)} große JPEGs mit WebP-Varianten, {tags} <img> mit srcset")
 
 
 def price_audit():

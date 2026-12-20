@@ -1,0 +1,10 @@
+{
+  "tc": "TC-27",
+  "errors": [],
+  "dialogs": [],
+  "formApi": [],
+  "trackers": [],
+  "blockedOther": [],
+  "formApiSeenByBrowser": 0,
+  "screenshot": "functional/TC-27.jpg"
+}

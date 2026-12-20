@@ -208,6 +208,11 @@ module.exports = {
     page._mmLoadedAt = Date.now();
   },
 
+  // Nutzlast-/Feldnamen für TC-11 (V2: deutsche Mailfelder, Ort steht im zusammengesetzten Feld „Einsatzort“)
+  payloadKeys: { Name: 'Name', Firma: 'Firma', Ort: 'Einsatzort', Nachricht: 'Nachricht' },
+  inputKeys: { Name: 'first', Firma: 'company', Ort: 'ev_city', Nachricht: 'message' },
+  payloadEmbedded: ['Ort'],
+
   serviceEntryPoints: [
     { from: '/', linkMatch: /buchen\/\?leistung=eventfilm&paket=2h/, expect: { package: '2h' }, note: 'Paketkarte Kompakt auf Startseite' },
     { from: '/', linkMatch: /buchen\/\?leistung=eventfilm&paket=8h/, expect: { package: '8h' }, note: 'Paketkarte Ganztag auf Startseite' },

@@ -216,9 +216,17 @@ TESTS['TC-11'] = async () => {
     const lens = await page.evaluate(() => Object.fromEntries([...document.querySelectorAll('input[maxlength],textarea[maxlength]')].map((e) => [e.name, +e.getAttribute('maxlength')])));
     await adapter.submit(page); await waitPayload(log);
     const f = (log.formApi[0] || {}).fields || {};
+    // Feldnamen je Version: adapter.payloadKeys (Nutzlast), adapter.inputKeys (Formularfeld für maxlength); adapter.payloadEmbedded: Wert steht in einem zusammengesetzten Feld
+    const PK = adapter.payloadKeys || {}, IK = adapter.inputKeys || {}, EMB = adapter.payloadEmbedded || [];
+    for (const [k, v] of Object.entries(IK)) if (lens[v] !== undefined) lens[k] = lens[v];
     const exp = { Name: name.slice(0, lens.Name || 1e9), Firma: company, Ort: location.slice(0, lens.Ort || 1e9), Nachricht: message.replace(/\r?\n/g, '\r\n').slice(0, 1e9) };
     const cmp = {};
-    for (const k of Object.keys(exp)) { const got = f[k] === undefined ? undefined : String(f[k]).replace(/\r\n/g, '\n'); const want = exp[k].replace(/\r\n/g, '\n'); cmp[k] = got === undefined ? 'fehlt' : got === want ? 'identisch' : (want.startsWith(got) ? `gekürzt auf ${got.length} (maxlength ${lens[k]})` : 'abweichend'); }
+    for (const k of Object.keys(exp)) {
+      const raw = f[PK[k] || k];
+      const got = raw === undefined ? undefined : String(raw).replace(/\r\n/g, '\n'); const want = exp[k].replace(/\r\n/g, '\n');
+      if (got !== undefined && EMB.includes(k)) { cmp[k] = got.includes(want) ? 'identisch' : 'abweichend'; continue; } // want ist bereits auf maxlength gekürzt
+      cmp[k] = got === undefined ? 'fehlt' : got === want ? 'identisch' : (want.startsWith(got) ? `gekürzt auf ${got.length} (maxlength ${lens[k]})` : 'abweichend');
+    }
     return { sent: log.formApi.length, cmp, errs: log.errors, dialogs: log.dialogs, conf: (await adapter.getConfirmation(page)).visible, msgLen: message.length, lens };
   });
   const ok = ret.sent === 1 && ret.conf && !ret.errs.length && !ret.dialogs.length && Object.values(ret.cmp).every((v) => v === 'identisch' || v.startsWith('gekürzt'));
@@ -336,12 +344,14 @@ TESTS['TC-18'] = async () => {
     }
     // Bedienung: Pfeiltaste im Paket-Radio, Leertaste beim Foto-Zusatz
     let arrowOk = null, spaceOk = null;
-    const radio = page.locator('main input[type="radio"]:checked').first();
+    if (adapter.meta.capabilities.services) await adapter.choosePackage(page, '4h'); // Wizard: Paket-Schritt öffnen (Pakete stehen nicht auf Schritt 1)
+    const radio = page.locator('main input[type="radio"]:checked:visible').first();
     if (await radio.count()) {
       const s0 = await adapter.getSummary(page); await radio.focus(); await page.keyboard.press('ArrowRight'); await C.sleep(200);
       const s1 = await adapter.getSummary(page); arrowOk = s0.net !== s1.net;
     }
-    const cb = page.locator('main input[type="checkbox"]').first();
+    if (adapter.meta.capabilities.services) await adapter.togglePhotos(page, false); // Wizard: Zusatzleistungs-Schritt öffnen
+    const cb = page.locator('main input[type="checkbox"]:visible').first();
     if (await cb.count()) { const s0 = await adapter.getSummary(page); await cb.focus(); await page.keyboard.press('Space'); await C.sleep(200); const s1 = await adapter.getSummary(page); spaceOk = s0.net !== s1.net; }
     return { targets, missing: targets.filter((t) => !seen.has(t)), steps: order.length, arrowOk, spaceOk };
   });

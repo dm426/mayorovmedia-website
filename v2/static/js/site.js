@@ -202,7 +202,7 @@
     banner.innerHTML = '<div class="cc-in"><p class="cc-h" id="cc-h"></p><p class="cc-p"></p>' +
       '<div class="cc-prefs" hidden><label class="chk"><input type="checkbox" checked disabled> <span class="cc-nec"></span></label>' +
       '<label class="chk"><input type="checkbox" class="cc-stats"> <span class="cc-st"></span></label></div>' +
-      '<div class="cc-btns"><button type="button" class="btn small ghost cc-rej"></button><button type="button" class="btn small ghost cc-set"></button><button type="button" class="btn small ghost cc-acc"></button></div></div>';
+      '<div class="cc-btns"><button type="button" class="btn small ghost cc-rej" data-consent="reject"></button><button type="button" class="btn small ghost cc-set"></button><button type="button" class="btn small ghost cc-acc" data-consent="accept"></button></div></div>';
     document.body.appendChild(banner);
     var q = function (s) { return banner.querySelector(s); };
     q('.cc-h').textContent = ct.h || 'Cookies'; q('.cc-p').innerHTML = ct.p || '';
@@ -325,13 +325,14 @@
     };
     var val = function (n) { var el = rq.elements[n]; if (!el) return ''; if (el.length && !el.tagName) { for (var i = 0; i < el.length; i++) if (el[i].checked) return el[i].value; return ''; } if (el.type === 'checkbox') return el.checked ? el.value : ''; return (el.value || '').trim(); };
     var vals = function (n) { return $$('input[name="' + n + '"]:checked').map(function (x) { return x.value; }); };
-    var active = function (el) { for (var x = el; x && x !== rq; x = x.parentElement) if (x.hidden) return false; return true; };
+    // sichtbar innerhalb seines Schritts (der Schritt selbst darf verborgen sein → Endprüfung aller Schritte beim Absenden)
+    var active = function (el) { for (var x = el; x && x !== rq && !(x.classList && x.classList.contains('rq-step')); x = x.parentElement) if (x.hidden) return false; return true; };
 
     // Zustand aus allen Feldern (Werte sind sprachunabhängige Schlüssel → bleiben beim Sprachwechsel gültig)
     var state = function () {
       var s = {};
       $$('input, select, textarea').forEach(function (el) {
-        if (!el.name || el.name === 'website' || el.name === 'botcheck' || el.name === 'consent') return;
+        if (!el.name || el.name === 'website' || el.name === 'botcheck') return;
         if (el.type === 'radio') { if (el.checked) s[el.name] = el.value; }
         else if (el.type === 'checkbox') { if (el.name === 'extras' || el.name === 'conf_scope') { s[el.name] = s[el.name] || []; if (el.checked) s[el.name].push(el.value); } else s[el.name] = el.checked; }
         else s[el.name] = el.value;
@@ -585,7 +586,9 @@
         'Leistung': (D.services[s.service] || '') + ' [' + s.service + ']',
         'Paket': PK[s.package] ? C.names.packages_de[s.package] + ' [' + s.package + '], ' + PK[s.package].hours + ' Std. Drehzeit' : (s.package === 'custom' ? 'Individuelle Drehdauer [custom]' : '–'),
         'Zusatzleistungen': r.extras.map(function (k) { return D.extras[k] + ' [' + k + ']'; }).join(', ') + (SV[s.service] && SV[s.service].photos_included ? ' (40 Fotos im Paket enthalten)' : '') || '–',
-        'Preis laut Formular': r.priced ? (r.net + ' EUR netto / ' + r.gross.toFixed(2) + ' EUR brutto (19 % MwSt.) – bitte anhand der Paketkennung prüfen, Browserwert nicht verbindlich') : 'auf Anfrage',
+        'Summe netto laut Formular': r.priced ? r.net + ' EUR' : 'auf Anfrage',
+        'Summe brutto laut Formular': r.priced ? r.gross.toFixed(2) + ' EUR (inkl. 19 % MwSt.)' : '',
+        'Preishinweis': r.priced ? 'Im Browser berechnet, nicht verbindlich – Preis anhand der Paketkennung prüfen.' : '',
         'Offene Kostenpunkte': r.open.map(function (k) { return D.extras[k]; }).concat(r.travel ? ['Fahrt-/Reisekosten'] : []).concat(r.multi ? ['Mehrtägiges Event'] : []).join(', ') || '–',
         'Konferenz': s.service === 'konferenz' ? (s.conf_scope || []).map(function (k) { return D.conf_scopes[k]; }).join(', ') + ' · Bühnen: ' + (s.conf_stages || '–') + ' · Vorträge: ' + (s.conf_talks || '–') : '',
         'Foto-Umfang': s.service === 'fotografie' ? s.photo_scope : '',
