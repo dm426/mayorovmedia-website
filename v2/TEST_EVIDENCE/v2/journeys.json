@@ -1,0 +1,615 @@
+{
+  "meta": {
+    "base": "http://127.0.0.1:8102",
+    "label": "v2",
+    "date": "2026-12-20T11:59:49.401Z",
+    "env": "Chromium (Playwright), Testmodus – Übermittlungen abgefangen"
+  },
+  "summary": {
+    "Pass": 11,
+    "Fail": 3,
+    "Blocked": 2
+  },
+  "results": [
+    {
+      "id": "J-01",
+      "title": "Zweistündiger Eventfilm",
+      "entry": "/",
+      "goal": "Kompaktpaket anfragen",
+      "status": "Pass",
+      "interactions": 18,
+      "clicks": 9,
+      "inputs": 9,
+      "keys": 0,
+      "seconds": 9,
+      "sent": 1,
+      "checks": {
+        "startStep2": true,
+        "preis890": true,
+        "brutto": true,
+        "bestaetigt": true,
+        "paketInMail": true
+      },
+      "notes": "Start in Schritt 2; Danke – Ihre Anfrage ist bei uns eingegangen.",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Link Passendes Paket finden",
+        "Klick a[href*=\"paket=2h\"]",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-XHEX) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Kompakt [2h], 2 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "890 EUR",
+        "Summe brutto laut Formular": "1059.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-02-03",
+        "Zeit": "18:00–20:00 (2 Std.)",
+        "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt am Main",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-01.jpg"
+    },
+    {
+      "id": "J-02",
+      "title": "Ganztägiges Event",
+      "entry": "/",
+      "goal": "Ganztag (8 Std.) anfragen",
+      "status": "Fail",
+      "interactions": 17,
+      "clicks": 8,
+      "inputs": 9,
+      "keys": 0,
+      "seconds": 8,
+      "sent": 1,
+      "checks": {
+        "hinweisLaenger": true,
+        "preis1990": true,
+        "bestaetigt": true
+      },
+      "notes": "Dauerhinweis: „Dauer des Events: 11 Std. Ihr Event dauert länger als die 8 Std. Drehzeit des Pakets. Ob wir die ganze Zeit oder ausgewählte Programmpunkte filmen, klären wir mit Ihnen; Mehrstunden auf Anfrage.“",
+      "error": null,
+      "jsErrors": [
+        "InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled"
+      ],
+      "steps": [
+        "Klick a[href*=\"paket=8h\"]",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-OWG7) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Ganztag [8h], 8 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "1990 EUR",
+        "Summe brutto laut Formular": "2368.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-02-18",
+        "Zeit": "08:00–19:00 (11 Std.)",
+        "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt am Main",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-02.jpg"
+    },
+    {
+      "id": "J-03",
+      "title": "Nur Fotograf",
+      "entry": "/eventfotograf-frankfurt/",
+      "goal": "Reine Eventfotografie anfragen",
+      "status": "Pass",
+      "interactions": 17,
+      "clicks": 8,
+      "inputs": 9,
+      "keys": 0,
+      "seconds": 8,
+      "sent": 1,
+      "checks": {
+        "vorauswahlFoto": true,
+        "keinVideopaket": true,
+        "preisAufAnfrage": true,
+        "bestaetigt": true,
+        "umfangInMail": true
+      },
+      "notes": "",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Klick .page-side a.btn",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfotografie (MM-261220-NXD1) [TEST]",
+        "Leistung": "Eventfotografie [fotografie]",
+        "Paket": "–",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "auf Anfrage",
+        "Offene Kostenpunkte": "–",
+        "Foto-Umfang": "Abendveranstaltung, ca. 150 Gäste, Bühnenprogramm und Networking",
+        "Datum": "2027-01-19",
+        "Zeit": "19:00–?",
+        "Einsatzort": "Frankfurt / Rhein-Main · Offenbach am Main",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-03.jpg"
+    },
+    {
+      "id": "J-04",
+      "title": "Foto + Video",
+      "entry": "/leistungen/",
+      "goal": "Halbtag inkl. 40 Fotos",
+      "status": "Pass",
+      "interactions": 18,
+      "clicks": 11,
+      "inputs": 7,
+      "keys": 0,
+      "seconds": 9,
+      "sent": 1,
+      "checks": {
+        "netto1890": true,
+        "brutto": true,
+        "bestaetigt": true
+      },
+      "notes": "",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Link Projekt anfragenAnfragen",
+        "Auswahl service=fotovideo",
+        "Auswahl package=4h",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Foto + Video – Halbtag (MM-261220-8TRB) [TEST]",
+        "Leistung": "Foto + Video [fotovideo]",
+        "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+        "Zusatzleistungen": " (40 Fotos im Paket enthalten)",
+        "Summe netto laut Formular": "1890 EUR",
+        "Summe brutto laut Formular": "2249.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-02-08",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt am Main",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-04.jpg"
+    },
+    {
+      "id": "J-05",
+      "title": "Konferenz mit parallelen Bühnen",
+      "entry": "/konferenz-video-frankfurt/",
+      "goal": "Komplettaufzeichnung 3 Bühnen anfragen",
+      "status": "Pass",
+      "interactions": 23,
+      "clicks": 12,
+      "inputs": 11,
+      "keys": 0,
+      "seconds": 12,
+      "sent": 1,
+      "checks": {
+        "eventartVorbelegt": true,
+        "keinErfundenerPreis": true,
+        "buehnenInMail": true,
+        "bestaetigt": true
+      },
+      "notes": "",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Klick .page-side a.btn",
+        "Haken conf_scope=full",
+        "Haken conf_scope=highlight",
+        "Haken extras=livestream",
+        "Haken ev_multi",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Konferenzaufzeichnung (MM-261220-RISU) [TEST]",
+        "Leistung": "Konferenzaufzeichnung [konferenz]",
+        "Paket": "–",
+        "Zusatzleistungen": "Livestream [livestream]",
+        "Summe netto laut Formular": "auf Anfrage",
+        "Offene Kostenpunkte": "Livestream, Mehrtägiges Event",
+        "Konferenz": "Highlightfilm, Vollständige Aufzeichnung der Vorträge · Bühnen: 3 · Vorträge: 24",
+        "Datum": "2027-03-20 bis 2027-03-21 (mehrtägig)",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Kap Europa, Frankfurt am Main",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-05.jpg"
+    },
+    {
+      "id": "J-06",
+      "title": "Mehrtägiges Event",
+      "entry": "/preise/",
+      "goal": "Ganztag an 3 Tagen anfragen",
+      "status": "Pass",
+      "interactions": 17,
+      "clicks": 9,
+      "inputs": 8,
+      "keys": 0,
+      "seconds": 8,
+      "sent": 1,
+      "checks": {
+        "keinEintagesPreis": true,
+        "mehrtaegigInMail": true,
+        "bestaetigt": true
+      },
+      "notes": "",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Klick a[href*=\"paket=8h\"]",
+        "Haken ev_multi",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-QRNL) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Ganztag [8h], 8 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "auf Anfrage",
+        "Offene Kostenpunkte": "Mehrtägiges Event",
+        "Datum": "2027-02-28 bis 2027-03-02 (mehrtägig)",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Wiesbaden",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-06.jpg"
+    },
+    {
+      "id": "J-07",
+      "title": "Unbekannte Location",
+      "entry": "/buchen/",
+      "goal": "Anfrage ohne feste Location",
+      "status": "Pass",
+      "interactions": 17,
+      "clicks": 11,
+      "inputs": 6,
+      "keys": 0,
+      "seconds": 8,
+      "sent": 1,
+      "checks": {
+        "keinOrtPflicht": true,
+        "mailHinweis": true,
+        "bestaetigt": true
+      },
+      "notes": "",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Auswahl service=eventfilm",
+        "Auswahl package=4h",
+        "Auswahl ev_area=rm",
+        "Haken ev_loc_unknown",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-712U) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "1490 EUR",
+        "Summe brutto laut Formular": "1773.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-01-29",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Location steht noch nicht fest",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-07.jpg"
+    },
+    {
+      "id": "J-08",
+      "title": "Englischsprachiger Kunde",
+      "entry": "/en/",
+      "goal": "Half day request in English",
+      "status": "Pass",
+      "interactions": 18,
+      "clicks": 11,
+      "inputs": 7,
+      "keys": 0,
+      "seconds": 10,
+      "sent": 1,
+      "checks": {
+        "englisch": true,
+        "preisformat": true,
+        "mailDeutschFuerTeam": true,
+        "sprache": true
+      },
+      "notes": "Thank you – we have received your request.",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Klick .top a[data-cta=\"nav\"]",
+        "Auswahl service=eventfilm",
+        "Auswahl package=4h",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-WHAL) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "1490 EUR",
+        "Summe brutto laut Formular": "1773.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-02-13",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt",
+        "Sprache": "en"
+      },
+      "screenshot": "journeys/J-08.jpg"
+    },
+    {
+      "id": "J-09",
+      "title": "Spanischsprachiger Kunde",
+      "entry": "/es/",
+      "goal": "Solicitud día completo en español",
+      "status": "Fail",
+      "interactions": 19,
+      "clicks": 12,
+      "inputs": 7,
+      "keys": 0,
+      "seconds": 10,
+      "sent": 1,
+      "checks": {
+        "spanisch": true,
+        "preis": true,
+        "sprache": true
+      },
+      "notes": "Gracias: hemos recibido su solicitud.",
+      "error": null,
+      "jsErrors": [
+        "InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled"
+      ],
+      "steps": [
+        "Klick .top a[data-cta=\"nav\"]",
+        "Auswahl service=eventfilm",
+        "Auswahl package=8h",
+        "Haken extras=photos",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-8G9J) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Ganztag [8h], 8 Std. Drehzeit",
+        "Zusatzleistungen": "40 bearbeitete Fotos [photos]",
+        "Summe netto laut Formular": "2390 EUR",
+        "Summe brutto laut Formular": "2844.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-03-10",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Fráncfort",
+        "Sprache": "es"
+      },
+      "screenshot": "journeys/J-09.jpg"
+    },
+    {
+      "id": "J-10",
+      "title": "Außerhalb Einsatzgebiet",
+      "entry": "/buchen/?leistung=eventfilm&paket=4h",
+      "goal": "Event in Hamburg",
+      "status": "Pass",
+      "interactions": 14,
+      "clicks": 7,
+      "inputs": 7,
+      "keys": 0,
+      "seconds": 8,
+      "sent": 1,
+      "checks": {
+        "reisekostenHinweis": true,
+        "offenInSumme": true,
+        "offenInMail": true,
+        "bestaetigt": true
+      },
+      "notes": "Außerhalb von Frankfurt/Rhein-Main kalkulieren wir Fahrt- und ggf. Reisekosten individuell im Angebot.",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Auswahl ev_area=de",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-144Y) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "1490 EUR",
+        "Summe brutto laut Formular": "1773.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "Fahrt-/Reisekosten",
+        "Datum": "2027-02-23",
+        "Zeit": "–",
+        "Einsatzort": "Anderer Ort in Deutschland · Hamburg",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-10.jpg"
+    },
+    {
+      "id": "J-11",
+      "title": "Individuelles Imagefilmprojekt",
+      "entry": "/imagefilm-frankfurt/",
+      "goal": "Imagefilm ohne festen Termin anfragen",
+      "status": "Pass",
+      "interactions": 17,
+      "clicks": 8,
+      "inputs": 9,
+      "keys": 0,
+      "seconds": 8,
+      "sent": 1,
+      "checks": {
+        "vorauswahl": true,
+        "datumOptional": true,
+        "keinPreis": true,
+        "bestaetigt": true
+      },
+      "notes": "",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Klick .page-side a.btn",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Imagefilm / Recruitingvideo (MM-261220-GOHZ) [TEST]",
+        "Leistung": "Imagefilm / Recruitingvideo [imagefilm]",
+        "Paket": "–",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "auf Anfrage",
+        "Offene Kostenpunkte": "–",
+        "Projekt": "Imagefilm für Website und Messe, 2 Minuten, Interviews mit Geschäftsführung\nErgebnis: –\nZeitraum: Frühjahr 2027\nBudget: noch offen",
+        "Datum": "offen",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Eschborn",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-11.jpg"
+    },
+    {
+      "id": "J-12",
+      "title": "Interne Budgetfreigabe",
+      "entry": "/preise/",
+      "goal": "Preis netto/brutto für Freigabe weitergeben",
+      "status": "Pass",
+      "interactions": 4,
+      "clicks": 4,
+      "inputs": 0,
+      "keys": 0,
+      "seconds": 2,
+      "sent": 0,
+      "checks": {
+        "nettoUndBrutto": true,
+        "alleKombinationen": true,
+        "teilenLink": true,
+        "linkStelltAuswahlHer": true
+      },
+      "notes": "http://127.0.0.1:8102/buchen/?leistung=eventfilm&paket=4h&fotos=1",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Klick a[href*=\"paket=4h\"]",
+        "Haken extras=photos",
+        "Klick form.rq [data-act=\"share\"]"
+      ],
+      "payloadExcerpt": null,
+      "screenshot": "journeys/J-12.jpg"
+    },
+    {
+      "id": "J-13",
+      "title": "Nur Smartphone (iPhone 13, Emulation)",
+      "entry": "/",
+      "goal": "Kompakt per Handy anfragen",
+      "status": "Blocked",
+      "interactions": 0,
+      "clicks": 0,
+      "inputs": 0,
+      "keys": 0,
+      "seconds": 30,
+      "sent": 0,
+      "checks": {},
+      "notes": "",
+      "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.",
+      "jsErrors": [],
+      "steps": [],
+      "payloadExcerpt": null,
+      "screenshot": "journeys/J-13.jpg"
+    },
+    {
+      "id": "J-14",
+      "title": "Nur Tastatur",
+      "entry": "/buchen/",
+      "goal": "Komplette Anfrage ohne Maus",
+      "status": "Fail",
+      "interactions": 520,
+      "clicks": 0,
+      "inputs": 7,
+      "keys": 513,
+      "seconds": 9,
+      "sent": 0,
+      "checks": {
+        "gesendet": false,
+        "paket4h": false,
+        "fokusAufBestaetigung": false
+      },
+      "notes": "",
+      "error": null,
+      "jsErrors": [],
+      "steps": [],
+      "payloadExcerpt": null,
+      "screenshot": "journeys/J-14.jpg"
+    },
+    {
+      "id": "J-15",
+      "title": "Screenreader (strukturell)",
+      "entry": "/buchen/",
+      "goal": "Ansagen/Namen/Fehler zugänglich",
+      "status": "Blocked",
+      "interactions": 3,
+      "clicks": 3,
+      "inputs": 0,
+      "keys": 0,
+      "seconds": 1,
+      "sent": 0,
+      "checks": {},
+      "notes": "",
+      "error": "TypeError: Cannot read properties of undefined (reading 'snapshot')",
+      "jsErrors": [],
+      "steps": [
+        "Auswahl service=eventfilm"
+      ],
+      "payloadExcerpt": null,
+      "screenshot": "journeys/J-15.jpg"
+    },
+    {
+      "id": "J-16",
+      "title": "Langsame / instabile Verbindung",
+      "entry": "/buchen/?leistung=eventfilm&paket=2h",
+      "goal": "Anfrage trotz Verbindungsabbruch",
+      "status": "Pass",
+      "interactions": 15,
+      "clicks": 8,
+      "inputs": 7,
+      "keys": 0,
+      "seconds": 16,
+      "sent": 1,
+      "checks": {
+        "fehlermeldung": true,
+        "datenErhalten": true,
+        "erneutSendbar": true,
+        "zweiterVersuchOk": true
+      },
+      "notes": "Ladezeit gedrosselt 6.6 s; Meldung: „Die Anfrage konnte nicht gesendet werden (Verbindung). Ihre Angaben bleiben erhalten – bitte versuchen Sie es erneut oder rufen Sie uns an.“",
+      "error": null,
+      "jsErrors": [],
+      "steps": [
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-RJPR) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Kompakt [2h], 2 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "890 EUR",
+        "Summe brutto laut Formular": "1059.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-01-14",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt",
+        "Sprache": "de"
+      },
+      "screenshot": "journeys/J-16.jpg"
+    }
+  ]
+}

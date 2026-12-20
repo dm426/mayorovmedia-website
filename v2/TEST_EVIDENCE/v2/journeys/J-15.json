@@ -1,0 +1,22 @@
+{
+  "id": "J-15",
+  "title": "Screenreader (strukturell)",
+  "entry": "/buchen/",
+  "goal": "Ansagen/Namen/Fehler zugänglich",
+  "status": "Blocked",
+  "interactions": 3,
+  "clicks": 3,
+  "inputs": 0,
+  "keys": 0,
+  "seconds": 1,
+  "sent": 0,
+  "checks": {},
+  "notes": "",
+  "error": "TypeError: Cannot read properties of undefined (reading 'snapshot')",
+  "jsErrors": [],
+  "steps": [
+    "Auswahl service=eventfilm"
+  ],
+  "payloadExcerpt": null,
+  "screenshot": "journeys/J-15.jpg"
+}

@@ -642,3 +642,11 @@
   });
   run('all');
 })();
+
+/* V2: Seitenübergänge (CSS @view-transition) – abgebrochene Übergänge bei schnellen Klicks nicht als Fehler melden */
+['pageswap', 'pagereveal'].forEach(function (t) {
+  window.addEventListener(t, function (e) {
+    var vt = e.viewTransition; if (!vt) return;
+    [vt.ready, vt.finished, vt.updateCallbackDone].forEach(function (p) { if (p && p.catch) p.catch(function () {}); });
+  });
+});

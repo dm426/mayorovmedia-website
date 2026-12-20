@@ -1,0 +1,40 @@
+{
+  "id": "J-10",
+  "title": "Außerhalb Einsatzgebiet",
+  "entry": "/buchen/?leistung=eventfilm&paket=4h",
+  "goal": "Event in Hamburg",
+  "status": "Pass",
+  "interactions": 14,
+  "clicks": 7,
+  "inputs": 7,
+  "keys": 0,
+  "seconds": 8,
+  "sent": 1,
+  "checks": {
+    "reisekostenHinweis": true,
+    "offenInSumme": true,
+    "offenInMail": true,
+    "bestaetigt": true
+  },
+  "notes": "Außerhalb von Frankfurt/Rhein-Main kalkulieren wir Fahrt- und ggf. Reisekosten individuell im Angebot.",
+  "error": null,
+  "jsErrors": [],
+  "steps": [
+    "Auswahl ev_area=de",
+    "Haken consent"
+  ],
+  "payloadExcerpt": {
+    "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-144Y) [TEST]",
+    "Leistung": "Eventfilm [eventfilm]",
+    "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+    "Zusatzleistungen": "–",
+    "Summe netto laut Formular": "1490 EUR",
+    "Summe brutto laut Formular": "1773.10 EUR (inkl. 19 % MwSt.)",
+    "Offene Kostenpunkte": "Fahrt-/Reisekosten",
+    "Datum": "2027-02-23",
+    "Zeit": "–",
+    "Einsatzort": "Anderer Ort in Deutschland · Hamburg",
+    "Sprache": "de"
+  },
+  "screenshot": "journeys/J-10.jpg"
+}

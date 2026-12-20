@@ -4,12 +4,12 @@
     "label": "v2",
     "base": "http://127.0.0.1:8102",
     "adapter": "v2",
-    "date": "2026-12-20T11:28:35.761Z",
-    "durationS": 350,
+    "date": "2026-12-20T11:58:20.069Z",
+    "durationS": 175,
     "browser": "Chromium 158.0.8127.88",
     "counts": {
-      "Pass": 31,
-      "Fail": 8,
+      "Pass": 38,
+      "Fail": 1,
       "Blocked": 1
     }
   },
@@ -58,8 +58,8 @@
       "id": "TC-06",
       "title": "Vergangenes Datum → verständliche Validierung",
       "expected": "Absenden blockiert, verständliche Meldung am Datumsfeld",
-      "actual": "gesendet=1; Meldung: keine",
-      "status": "Fail",
+      "actual": "gesendet=0; Meldung: \"Das Datum liegt in der Vergangenheit. Bitte wählen Sie ein zukünftiges Datum.\" (Browser-native Validierungsblase, Sprache = Browser, nicht Seite)",
+      "status": "Pass",
       "evidence": "functional/TC-06.json"
     },
     {
@@ -74,7 +74,7 @@
       "id": "TC-08",
       "title": "Leeres Formular → Pflichtfelder markiert",
       "expected": "Absenden blockiert, alle fehlenden Pflichtfelder sichtbar markiert + Meldung",
-      "actual": "gesendet=0; ungültig: consent; sichtbar markiert (ohne fokussiertes Feld): consent; nur Fokus auf „undefined“ mit nativer Blase „undefined“",
+      "actual": "gesendet=0; ungültig: service, service, service, service, service, service, service; sichtbar markiert (ohne fokussiertes Feld): service, service, service, service, service, service, service; nur Fokus auf „undefined“ mit nativer Blase „undefined“",
       "status": "Pass",
       "evidence": "functional/TC-08.json"
     },
@@ -82,8 +82,8 @@
       "id": "TC-09",
       "title": "Ungültige E-Mail → verständlicher Fehler",
       "expected": "Ungültige Adressen blockiert mit verständlicher Meldung",
-      "actual": "\"maxexample.com\": AKZEPTIERT/gesendet („Please include an '@' in the email address. 'maxexample.com' is missing an '@'.“); \"max@@example.com\": AKZEPTIERT/gesendet („A part following '@' should not contain the symbol '@'.“); \"max @example.com\": AKZEPTIERT/gesendet („A part followed by '@' should not contain the symbol ' '.“); \"max@example\": AKZEPTIERT/gesendet — Hinweis: Adresse ohne TLD wird akzeptiert (HTML5-Standard)",
-      "status": "Fail",
+      "actual": "\"maxexample.com\": blockiert („Bitte geben Sie eine gültige E-Mail-Adresse ein, z. B. name@firma.de.“); \"max@@example.com\": blockiert („Bitte geben Sie eine gültige E-Mail-Adresse ein, z. B. name@firma.de.“); \"max @example.com\": blockiert („Bitte geben Sie eine gültige E-Mail-Adresse ein, z. B. name@firma.de.“); \"max@example\": blockiert („Bitte geben Sie eine gültige E-Mail-Adresse ein, z. B. name@firma.de.“)",
+      "status": "Pass",
       "evidence": "functional/TC-09-1..4.json"
     },
     {
@@ -98,8 +98,8 @@
       "id": "TC-11",
       "title": "Sonderzeichen / lange Eingaben → keine Fehler",
       "expected": "Keine JS-Fehler/XSS, Daten unverfälscht (ggf. sauber auf maxlength gekürzt)",
-      "actual": "gesendet=1, Bestätigung=true; Felder: {\"Name\":\"identisch\",\"Firma\":\"identisch\",\"Ort\":\"fehlt\",\"Nachricht\":\"gekürzt auf 3000 (maxlength undefined)\"}; JS-Fehler=0; Dialoge=0; Nachricht 3440 Zeichen (maxlength undefined)",
-      "status": "Fail",
+      "actual": "gesendet=1, Bestätigung=true; Felder: {\"Name\":\"identisch\",\"Firma\":\"identisch\",\"Ort\":\"identisch\",\"Nachricht\":\"gekürzt auf 3000 (maxlength 3000)\"}; JS-Fehler=0; Dialoge=0; Nachricht 3440 Zeichen (maxlength 3000)",
+      "status": "Pass",
       "evidence": "functional/TC-11.json"
     },
     {
@@ -114,8 +114,8 @@
       "id": "TC-13",
       "title": "Mehrfaches Absenden → keine Duplikate",
       "expected": "Genau 1 Übermittlung bei 3 schnellen Klicks + Enter (Mock-Antwort 1,5 s verzögert)",
-      "actual": "Übermittlungen=0, Bestätigung=false",
-      "status": "Fail",
+      "actual": "Übermittlungen=1, Bestätigung=true",
+      "status": "Pass",
       "evidence": "functional/TC-13.json"
     },
     {
@@ -130,8 +130,8 @@
       "id": "TC-15",
       "title": "Sprachwechsel → Daten erhalten",
       "expected": "Paket, Fotos und Eingaben bleiben nach DE→EN erhalten",
-      "actual": "→ /en/booking/#schritt-6; Paket=8h, Fotos=true; verloren: consent",
-      "status": "Fail",
+      "actual": "→ /en/booking/#schritt-6; Paket=8h, Fotos=true; verloren: nichts",
+      "status": "Pass",
       "evidence": "functional/TC-15.json"
     },
     {
@@ -146,16 +146,16 @@
       "id": "TC-17",
       "title": "Testanfrage → korrekte Bestätigung, Daten = Zusammenfassung",
       "expected": "Bestätigung sichtbar; übermittelte Daten stimmen mit Zusammenfassung überein",
-      "actual": "gesendet=1; Bestätigung: „Danke – Ihre Anfrage ist bei uns eingegangen.“; Summe Anzeige „1.890 €“; Abgleich {\"paket\":true,\"fotos\":true,\"summe_wie_anzeige\":false,\"name\":true,\"email\":true,\"telefon\":true,\"ort\":true,\"datum\":true}",
-      "status": "Fail",
+      "actual": "gesendet=1; Bestätigung: „Danke – Ihre Anfrage ist bei uns eingegangen.“; Summe Anzeige „1.890 €“; Abgleich {\"paket\":true,\"fotos\":true,\"summe_wie_anzeige\":true,\"name\":true,\"email\":true,\"telefon\":true,\"ort\":true,\"datum\":true}",
+      "status": "Pass",
       "evidence": "functional/TC-17.json"
     },
     {
       "id": "TC-18",
       "title": "Tastaturbedienung → alle Elemente erreichbar",
       "expected": "Alle Bedienelemente per Tab erreichbar, Auswahl per Pfeil/Leertaste",
-      "actual": "2 Ziele, nicht erreicht: keine; Tabs bis vollständig: 15; Pfeiltaste ändert Paket+Summe=null; Leertaste Fotos=false",
-      "status": "Fail",
+      "actual": "2 Ziele, nicht erreicht: keine; Tabs bis vollständig: 15; Pfeiltaste ändert Paket+Summe=true; Leertaste Fotos=true",
+      "status": "Pass",
       "evidence": "functional/TC-18.json"
     },
     {
@@ -178,7 +178,7 @@
       "id": "TC-21",
       "title": "Manipulierter Preis (DOM) → nicht übernommen",
       "expected": "Übermittelter Preis bleibt Soll (890 €), Manipulation wirkungslos",
-      "actual": "Manipulation: Preis-JSON (#mm-rq) auf 1 € je Paket/0 € Fotos gesetzt, angezeigte Summen auf „1 €“, value des gewählten Pakets auf „1“; Anzeige danach „1 €“; übermittelt: Preis laut Formular=„auf Anfrage“ / Paket=„–“",
+      "actual": "Manipulation: Preis-JSON (#mm-rq) auf 1 € je Paket/0 € Fotos gesetzt, angezeigte Summen auf „1 €“, value des gewählten Pakets auf „1“; Anzeige danach „1 €“; übermittelt: Summe netto laut Formular=„auf Anfrage“ / Paket=„–“",
       "status": "Pass",
       "evidence": "functional/TC-21.json"
     },
@@ -186,8 +186,8 @@
       "id": "TC-22",
       "title": "Außerhalb Einsatzgebiet (Hamburg) → individuelle Kalkulation",
       "expected": "Hinweis auf individuelle Kalkulation/Anfahrt, kein unkommentierter Festpreis",
-      "actual": "Hinweis im Formular: auf Anfrage; Summe weiterhin „“ ohne Anfahrtshinweis",
-      "status": "Pass",
+      "actual": "Hinweis im Formular: keiner; Summe weiterhin „1.490 €“ ohne Anfahrtshinweis",
+      "status": "Fail",
       "evidence": "functional/TC-22.json"
     },
     {
@@ -226,7 +226,7 @@
       "id": "TC-27",
       "title": "Mehrtägiges Event → korrekte Behandlung",
       "expected": "Mehrere Tage erfassbar, Preis je Tag / individuelle Kalkulation",
-      "actual": "erfasst: date, endDate, days",
+      "actual": "erfasst: default:4h, date, endDate, days",
       "status": "Pass",
       "evidence": "functional/TC-27.json"
     },
@@ -266,7 +266,7 @@
       "id": "TC-32",
       "title": "Übermittlung DE → Bestätigung in der Sprache",
       "expected": "Bestätigung auf DE, Sprache im Datensatz",
-      "actual": "gesendet=1; Bestätigung: „Danke – Ihre Anfrage ist bei uns eingegangen. Wir prüfen die Verfügbarkeit und melden uns “; Feld Sprache=de; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-TTCK) [TEST]“",
+      "actual": "gesendet=1; Bestätigung: „Danke – Ihre Anfrage ist bei uns eingegangen. Wir prüfen die Verfügbarkeit und melden uns “; Feld Sprache=de; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-HL80) [TEST]“",
       "status": "Pass",
       "evidence": "functional/TC-32.json"
     },
@@ -274,7 +274,7 @@
       "id": "TC-33",
       "title": "Übermittlung EN → Bestätigung in der Sprache",
       "expected": "Bestätigung auf EN, Sprache im Datensatz",
-      "actual": "gesendet=1; Bestätigung: „Thank you – we have received your request. We will check availability and email you a quot“; Feld Sprache=en; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-DZ0O) [TEST]“",
+      "actual": "gesendet=1; Bestätigung: „Thank you – we have received your request. We will check availability and email you a quot“; Feld Sprache=en; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-GSWG) [TEST]“",
       "status": "Pass",
       "evidence": "functional/TC-33.json"
     },
@@ -282,7 +282,7 @@
       "id": "TC-34",
       "title": "Übermittlung ES → Bestätigung in der Sprache",
       "expected": "Bestätigung auf ES, Sprache im Datensatz",
-      "actual": "gesendet=1; Bestätigung: „Gracias: hemos recibido su solicitud. Comprobamos la disponibilidad y le enviaremos un pre“; Feld Sprache=es; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-GQM4) [TEST]“",
+      "actual": "gesendet=1; Bestätigung: „Gracias: hemos recibido su solicitud. Comprobamos la disponibilidad y le enviaremos un pre“; Feld Sprache=es; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-J3H9) [TEST]“",
       "status": "Pass",
       "evidence": "functional/TC-34.json"
     },
@@ -322,15 +322,15 @@
       "id": "TC-39",
       "title": "Cookies ablehnen → kein unzulässiges Tracking",
       "expected": "Vor Einwilligung und nach Ablehnen: keine Requests an GA/GTM, keine _ga-Cookies",
-      "actual": "vor Einwilligung: 0 Tracker-Requests, Cookies []; Ablehnen geklickt (null); danach 3 Seiten: 0 Tracker-Requests, Cookies []; Positivkontrolle „Akzeptieren“: 0 Tracker-Versuche (-) → Messung funktioniert",
-      "status": "Fail",
+      "actual": "vor Einwilligung: 0 Tracker-Requests, Cookies []; Ablehnen geklickt ([data-consent=\"reject\"]); danach 3 Seiten: 0 Tracker-Requests, Cookies []; Positivkontrolle „Akzeptieren“: 0 Tracker-Versuche (-) → Messung funktioniert",
+      "status": "Pass",
       "evidence": "functional/TC-39.json, TC-39-accept-control.json"
     },
     {
       "id": "TC-40",
       "title": "Testumgebung → keine produktiven Nebenwirkungen",
       "expected": "Kein echter Formularversand, kein Tracking; V2: noindex, robots, Testmodus, kein CNAME",
-      "actual": "Harness: 19 Browser-Requests an web3forms, davon 19 abgefangen/gemockt (0 erreichten das Netz); 0 GA/GTM-Versuche blockiert; 6 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8102 (lokal=true); robots-Meta {\"/\":\"noindex, nofollow, noarchive\",\"/buchen/\":\"noindex, nofollow, noarchive\"}, robots.txt Disallow:/ = true, Testmodus=true (Testleiste: Testversion V2 – nicht öffentlich. Formulare senden nichts.; robots: noindex, nofollow, noarchive), CNAME in DIST_DIR=false",
+      "actual": "Harness: 15 Browser-Requests an web3forms, davon 15 abgefangen/gemockt (0 erreichten das Netz); 0 GA/GTM-Versuche blockiert; 6 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8102 (lokal=true); robots-Meta {\"/\":\"noindex, nofollow, noarchive\",\"/buchen/\":\"noindex, nofollow, noarchive\"}, robots.txt Disallow:/ = true, Testmodus=true (Testleiste: Testversion V2 – nicht öffentlich. Formulare senden nichts.; robots: noindex, nofollow, noarchive), CNAME in DIST_DIR=false",
       "status": "Pass",
       "evidence": "functional/*.json"
     }

@@ -17,3 +17,17 @@
 /konferenz-video-frankfurt/ mobile #1: perf 88 LCP 3905 CLS 0 TBT 14 TTFB 0 req 13 695KB
 /konferenz-video-frankfurt/ mobile #2: perf 88 LCP 3905 CLS 0 TBT 16 TTFB 0 req 13 695KB
 /konferenz-video-frankfurt/ desktop #1: perf 100 LCP 763 CLS 0 TBT 0 TTFB 2 req 13 695KB
+/konferenz-video-frankfurt/ desktop #2: perf 100 LCP 765 CLS 0 TBT 0 TTFB 0 req 13 695KB
+/projekte/ mobile #1: perf 77 LCP 6754 CLS 0 TBT 0 TTFB 0 req 15 1734KB
+/projekte/ mobile #2: perf 76 LCP 7730 CLS 0.003 TBT 0 TTFB 0 req 15 1734KB
+/projekte/ desktop #1: perf 97 LCP 1307 CLS 0 TBT 0 TTFB 0 req 15 1734KB
+/projekte/ desktop #2: perf 97 LCP 1302 CLS 0 TBT 0 TTFB 0 req 15 1734KB
+/en/ mobile #1: perf 90 LCP 3530 CLS 0 TBT 65 TTFB 0 req 29 957KB
+/en/ mobile #2: perf 91 LCP 3527 CLS 0 TBT 49 TTFB 0 req 29 957KB
+/en/ desktop #1: perf 98 LCP 1049 CLS 0 TBT 0 TTFB 0 req 29 1125KB
+/en/ desktop #2: perf 99 LCP 1042 CLS 0 TBT 0 TTFB 0 req 29 1125KB
+/es/ mobile #1: perf 90 LCP 3529 CLS 0 TBT 71 TTFB 1 req 29 958KB
+/es/ mobile #2: perf 90 LCP 3527 CLS 0 TBT 109 TTFB 1 req 29 958KB
+/es/ desktop #1: perf 98 LCP 1044 CLS 0 TBT 0 TTFB 0 req 29 1126KB
+/es/ desktop #2: perf 98 LCP 1046 CLS 0 TBT 0 TTFB 1 req 29 1126KB
+done

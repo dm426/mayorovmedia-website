@@ -1,0 +1,42 @@
+{
+  "id": "J-07",
+  "title": "Unbekannte Location",
+  "entry": "/buchen/",
+  "goal": "Anfrage ohne feste Location",
+  "status": "Pass",
+  "interactions": 17,
+  "clicks": 11,
+  "inputs": 6,
+  "keys": 0,
+  "seconds": 8,
+  "sent": 1,
+  "checks": {
+    "keinOrtPflicht": true,
+    "mailHinweis": true,
+    "bestaetigt": true
+  },
+  "notes": "",
+  "error": null,
+  "jsErrors": [],
+  "steps": [
+    "Auswahl service=eventfilm",
+    "Auswahl package=4h",
+    "Auswahl ev_area=rm",
+    "Haken ev_loc_unknown",
+    "Haken consent"
+  ],
+  "payloadExcerpt": {
+    "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-712U) [TEST]",
+    "Leistung": "Eventfilm [eventfilm]",
+    "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+    "Zusatzleistungen": "–",
+    "Summe netto laut Formular": "1490 EUR",
+    "Summe brutto laut Formular": "1773.10 EUR (inkl. 19 % MwSt.)",
+    "Offene Kostenpunkte": "–",
+    "Datum": "2027-01-29",
+    "Zeit": "–",
+    "Einsatzort": "Frankfurt / Rhein-Main · Location steht noch nicht fest",
+    "Sprache": "de"
+  },
+  "screenshot": "journeys/J-07.jpg"
+}

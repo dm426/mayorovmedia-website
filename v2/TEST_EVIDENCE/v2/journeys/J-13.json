@@ -1,0 +1,20 @@
+{
+  "id": "J-13",
+  "title": "Nur Smartphone (iPhone 13, Emulation)",
+  "entry": "/",
+  "goal": "Kompakt per Handy anfragen",
+  "status": "Blocked",
+  "interactions": 0,
+  "clicks": 0,
+  "inputs": 0,
+  "keys": 0,
+  "seconds": 30,
+  "sent": 0,
+  "checks": {},
+  "notes": "",
+  "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.",
+  "jsErrors": [],
+  "steps": [],
+  "payloadExcerpt": null,
+  "screenshot": "journeys/J-13.jpg"
+}

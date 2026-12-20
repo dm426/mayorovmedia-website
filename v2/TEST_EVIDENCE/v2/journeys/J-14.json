@@ -1,0 +1,24 @@
+{
+  "id": "J-14",
+  "title": "Nur Tastatur",
+  "entry": "/buchen/",
+  "goal": "Komplette Anfrage ohne Maus",
+  "status": "Fail",
+  "interactions": 520,
+  "clicks": 0,
+  "inputs": 7,
+  "keys": 513,
+  "seconds": 9,
+  "sent": 0,
+  "checks": {
+    "gesendet": false,
+    "paket4h": false,
+    "fokusAufBestaetigung": false
+  },
+  "notes": "",
+  "error": null,
+  "jsErrors": [],
+  "steps": [],
+  "payloadExcerpt": null,
+  "screenshot": "journeys/J-14.jpg"
+}

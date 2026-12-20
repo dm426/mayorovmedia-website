@@ -1,0 +1,43 @@
+{
+  "id": "J-08",
+  "title": "Englischsprachiger Kunde",
+  "entry": "/en/",
+  "goal": "Half day request in English",
+  "status": "Pass",
+  "interactions": 18,
+  "clicks": 11,
+  "inputs": 7,
+  "keys": 0,
+  "seconds": 10,
+  "sent": 1,
+  "checks": {
+    "englisch": true,
+    "preisformat": true,
+    "mailDeutschFuerTeam": true,
+    "sprache": true
+  },
+  "notes": "Thank you – we have received your request.",
+  "error": null,
+  "jsErrors": [],
+  "steps": [
+    "Klick .top a[data-cta=\"nav\"]",
+    "Auswahl service=eventfilm",
+    "Auswahl package=4h",
+    "Auswahl ev_area=rm",
+    "Haken consent"
+  ],
+  "payloadExcerpt": {
+    "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-WHAL) [TEST]",
+    "Leistung": "Eventfilm [eventfilm]",
+    "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+    "Zusatzleistungen": "–",
+    "Summe netto laut Formular": "1490 EUR",
+    "Summe brutto laut Formular": "1773.10 EUR (inkl. 19 % MwSt.)",
+    "Offene Kostenpunkte": "–",
+    "Datum": "2027-02-13",
+    "Zeit": "–",
+    "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt",
+    "Sprache": "en"
+  },
+  "screenshot": "journeys/J-08.jpg"
+}
