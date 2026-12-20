@@ -1,0 +1,14 @@
+{
+  "name": "mayorovmedia-qa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Reusable QA harness for Mayorov Media website (V1 baseline / V2)",
+  "scripts": {
+    "all": "bash run-all.sh"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "lighthouse": "^12.0.0",
+    "node-html-parser": "^9.0.22"
+  }
+}

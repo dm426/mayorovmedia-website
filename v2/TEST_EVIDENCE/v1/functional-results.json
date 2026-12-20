@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "suite": "functional",
+    "label": "v1",
+    "base": "http://127.0.0.1:8101",
+    "adapter": "v1",
+    "date": "2026-12-20T00:28:50.935Z",
+    "durationS": 6,
+    "browser": "Chromium 158.0.8127.88",
+    "counts": {
+      "Pass": 25,
+      "Fail": 13,
+      "Not applicable": 1,
+      "Blocked": 1
+    }
+  },
+  "results": [
+    {
+      "id": "TC-01",
+      "title": "Einstieg Kompakt → richtiges Paket",
+      "expected": "Paket 2h vorgewählt, Summe 890 € netto",
+      "actual": "Link buchen/?paket=2h → /buchen/?paket=2h; gewählt=2h, Summe=\"890 €\"",
+      "status": "Pass",
+      "evidence": "functional/TC-01.json"
+    },
+    {
+      "id": "TC-02",
+      "title": "Einstieg Halbtag → richtiges Paket",
+      "expected": "Paket 4h vorgewählt, Summe 1490 € netto",
+      "actual": "Link buchen/?paket=4h → /buchen/?paket=4h; gewählt=4h, Summe=\"1.490 €\"",
+      "status": "Pass",
+      "evidence": "functional/TC-02.json"
+    },
+    {
+      "id": "TC-03",
+      "title": "Einstieg Ganztag → richtiges Paket",
+      "expected": "Paket 8h vorgewählt, Summe 1990 € netto",
+      "actual": "Link buchen/?paket=8h → /buchen/?paket=8h; gewählt=8h, Summe=\"1.990 €\"",
+      "status": "Pass",
+      "evidence": "functional/TC-03.json"
+    },
+    {
+      "id": "TC-04",
+      "title": "Mehrfacher Paketwechsel → Preis korrekt",
+      "expected": "Nach jedem Wechsel Summe = Soll",
+      "actual": "2h:890 → 8h:1990 → 4h:1490 → 2h:890 → 8h:1990 → 4h:1490",
+      "status": "Pass",
+      "evidence": "functional/TC-04.json"
+    },
+    {
+      "id": "TC-05",
+      "title": "Fotos an/aus → Aufpreis korrekt",
+      "expected": "Halbtag: 1490 ↔ 1890 (+400)",
+      "actual": "an:1890 → aus:1490 → an:1890 → aus:1490",
+      "status": "Pass",
+      "evidence": "functional/TC-05.json"
+    },
+    {
+      "id": "TC-06",
+      "title": "Vergangenes Datum → verständliche Validierung",
+      "expected": "Absenden blockiert, verständliche Meldung am Datumsfeld",
+      "actual": "gesendet=0; Meldung: \"Value must be 12/20/2026 or later.\" (Browser-native Validierungsblase, Sprache = Browser, nicht Seite)",
+      "status": "Pass",
+      "evidence": "functional/TC-06.json"
+    },
+    {
+      "id": "TC-07",
+      "title": "Kurzfristiges Event (morgen) → sinnvolle Behandlung",
+      "expected": "Anfrage möglich + Hinweis zu Kurzfristigkeit/Verfügbarkeit",
+      "actual": "Anfrage gesendet=1, Bestätigung=true; Hinweis im Formularbereich: keiner",
+      "status": "Fail",
+      "evidence": "functional/TC-07.json"
+    },
+    {
+      "id": "TC-08",
+      "title": "Leeres Formular → Pflichtfelder markiert",
+      "expected": "Absenden blockiert, alle fehlenden Pflichtfelder sichtbar markiert + Meldung",
+      "actual": "gesendet=0; ungültig: Datum, Ort, Name, Firma, email, Telefon, Einwilligung; sichtbar markiert (ohne fokussiertes Feld): keines; nur Fokus auf „Datum“ mit nativer Blase „Please fill out this field.“",
+      "status": "Fail",
+      "evidence": "functional/TC-08.json"
+    },
+    {
+      "id": "TC-09",
+      "title": "Ungültige E-Mail → verständlicher Fehler",
+      "expected": "Ungültige Adressen blockiert mit verständlicher Meldung",
+      "actual": "\"maxexample.com\": blockiert („Please include an '@' in the email address. 'maxexample.com' is missing an '@'.“); \"max@@example.com\": blockiert („A part following '@' should not contain the symbol '@'.“); \"max @example.com\": blockiert („A part followed by '@' should not contain the symbol ' '.“); \"max@example\": AKZEPTIERT/gesendet — Hinweis: Adresse ohne TLD wird akzeptiert (HTML5-Standard)",
+      "status": "Pass",
+      "evidence": "functional/TC-09-1..4.json"
+    },
+    {
+      "id": "TC-10",
+      "title": "Internationale Telefonnummer → akzeptiert",
+      "expected": "Nummern mit +, Klammern, Leerzeichen akzeptiert und unverändert übermittelt",
+      "actual": "+44 20 7946 0958: gesendet „+44 20 7946 0958“; +1 (212) 555-0100: gesendet „+1 (212) 555-0100“; 0049 69 1234567: gesendet „0049 69 1234567“; +971 4 123 4567: gesendet „+971 4 123 4567“",
+      "status": "Pass",
+      "evidence": "functional/TC-10-1..4.json"
+    },
+    {
+      "id": "TC-11",
+      "title": "Sonderzeichen / lange Eingaben → keine Fehler",
+      "expected": "Keine JS-Fehler/XSS, Daten unverfälscht (ggf. sauber auf maxlength gekürzt)",
+      "actual": "gesendet=1, Bestätigung=true; Felder: {\"Name\":\"identisch\",\"Firma\":\"identisch\",\"Ort\":\"identisch\",\"Nachricht\":\"gekürzt auf 3000 (maxlength 3000)\"}; JS-Fehler=0; Dialoge=0; Nachricht 3440 Zeichen (maxlength 3000)",
+      "status": "Pass",
+      "evidence": "functional/TC-11.json"
+    },
+    {
+      "id": "TC-12",
+      "title": "Fehlende Datenschutz-Bestätigung → Validierung",
+      "expected": "Absenden blockiert, Meldung an der Einwilligung",
+      "actual": "gesendet=0; ungültig: Einwilligung („Please check this box if you want to proceed.“)",
+      "status": "Pass",
+      "evidence": "functional/TC-12.json"
+    },
+    {
+      "id": "TC-13",
+      "title": "Mehrfaches Absenden → keine Duplikate",
+      "expected": "Genau 1 Übermittlung bei 3 schnellen Klicks + Enter (Mock-Antwort 1,5 s verzögert)",
+      "actual": "Übermittlungen=1, Bestätigung=true",
+      "status": "Pass",
+      "evidence": "functional/TC-13.json"
+    },
+    {
+      "id": "TC-14",
+      "title": "Netzwerkfehler → Fehlermeldung, Daten erhalten",
+      "expected": "Verständliche Fehlermeldung, keine Erfolgsmeldung, alle Eingaben erhalten, erneut sendbar",
+      "actual": "Versuche=1; Meldung: „Das hat leider nicht geklappt. Bitte versuchen Sie es noch einmal, rufen Sie uns an oder schreiben Sie eine E-Mail.“; Erfolgsanzeige=false; verlorene Felder: keine; Button aktiv=true",
+      "status": "Pass",
+      "evidence": "functional/TC-14.json"
+    },
+    {
+      "id": "TC-15",
+      "title": "Sprachwechsel → Daten erhalten",
+      "expected": "Paket, Fotos und Eingaben bleiben nach DE→EN erhalten",
+      "actual": "→ /en/booking/; Paket=4h, Fotos=false; verloren: Paket, Fotos, Datum, Beginn, Ort, Art des Events, Name, Firma, email, Telefon, Nachricht, Einwilligung",
+      "status": "Fail",
+      "evidence": "functional/TC-15.json"
+    },
+    {
+      "id": "TC-16",
+      "title": "Zurück-Navigation → Daten erhalten",
+      "expected": "Nach Wegnavigation + Zurück: Eingaben erhalten, Summe passt zur Auswahl",
+      "actual": "verloren: Ort; Auswahl 8h/+Fotos, Summe „1.490 €“, konsistent=false; danach abgesendet: {\"Paket\":\"Paket Ganztag (8 Std.) – 1.990 €\",\"Fotos\":\"Ja – 40 Fotos (+ 400 €)\",\"Summe netto\":\"2.390 EUR\"} (Chromium headless, Formular-Wiederherstellung)",
+      "status": "Fail",
+      "evidence": "functional/TC-16.json"
+    },
+    {
+      "id": "TC-17",
+      "title": "Testanfrage → korrekte Bestätigung, Daten = Zusammenfassung",
+      "expected": "Bestätigung sichtbar; übermittelte Daten stimmen mit Zusammenfassung überein",
+      "actual": "gesendet=1; Bestätigung: „Danke, Ihre Anfrage ist bei uns angekommen.“; Summe Anzeige „1.890 €“; Abgleich {\"paket\":true,\"fotos\":true,\"summe_wie_anzeige\":true,\"name\":true,\"email\":true,\"telefon\":true,\"ort\":true,\"datum\":true}",
+      "status": "Pass",
+      "evidence": "functional/TC-17.json"
+    },
+    {
+      "id": "TC-18",
+      "title": "Tastaturbedienung → alle Elemente erreichbar",
+      "expected": "Alle Bedienelemente per Tab erreichbar, Auswahl per Pfeil/Leertaste",
+      "actual": "13 Ziele, nicht erreicht: keine; Tabs bis vollständig: 32; Pfeiltaste ändert Paket+Summe=true; Leertaste Fotos=true",
+      "status": "Pass",
+      "evidence": "functional/TC-18.json"
+    },
+    {
+      "id": "TC-19",
+      "title": "Ungültiger Paketparameter → sicherer Standard",
+      "expected": "Kein Fehler/XSS, gültiger Standard, Summe konsistent",
+      "actual": "?paket=99h&fotos=abc → 4h 1490€; ?paket=%3Cscript%3Ealert(1)%3C%2Fscript%3E → 4h 1490€; ?paket= → 4h 1490€; ?paket=2h&paket=8h&fotos=1&fotos=0 → 2h+F 1290€",
+      "status": "Pass",
+      "evidence": "functional/TC-19-1..4.json"
+    },
+    {
+      "id": "TC-20",
+      "title": "Mobile Ansicht (Chromium-Emulation iPhone 13, 390×664) → keine Überlagerung",
+      "expected": "Kein horizontales Scrollen; per Tab fokussierte Felder/Buttons nicht vom fixierten Balken/Banner verdeckt",
+      "actual": "scrollWidth 390/390; Cookie-Banner beim Erstaufruf: 62% der Viewport-Höhe; bei Tab-Fokus verdeckt: nichts; Info: beim Scrollen bis an den unteren Rand verdeckt der Buchen-Balken 0 Felder",
+      "status": "Pass",
+      "evidence": "functional/TC-20.json"
+    },
+    {
+      "id": "TC-21",
+      "title": "Manipulierter Preis (DOM) → nicht übernommen",
+      "expected": "Übermittelter Preis bleibt Soll (890 €), Manipulation wirkungslos",
+      "actual": "Manipulation: data-price des gewählten Pakets 1 → {\"dataPrice\":\"890\",\"value\":\"Paket Kompakt (2 Std.) – 890 €\"}, Foto data-price → 0, hidden „Summe netto“ → „1 EUR“; Anzeige danach „1 €“; übermittelt: Summe netto=„1 EUR“ / Paket=„Paket Kompakt (2 Std.) – 890 €“",
+      "status": "Fail",
+      "evidence": "functional/TC-21.json"
+    },
+    {
+      "id": "TC-22",
+      "title": "Außerhalb Einsatzgebiet (Hamburg) → individuelle Kalkulation",
+      "expected": "Hinweis auf individuelle Kalkulation/Anfahrt, kein unkommentierter Festpreis",
+      "actual": "Hinweis im Formular: keiner; Summe weiterhin „1.490 €“ ohne Anfahrtshinweis",
+      "status": "Fail",
+      "evidence": "functional/TC-22.json"
+    },
+    {
+      "id": "TC-23",
+      "title": "Event über Mitternacht (22:00–02:00) → Datum/Dauer logisch",
+      "expected": "Endzeit nach Mitternacht erfassbar, korrekt als Folgetag interpretiert",
+      "actual": "Kein Feld für Endzeit/Dauer – nur „Beginn“; 8-h-Paket ab 22:00 endet rechnerisch 06:00 am Folgetag, ohne Hinweis",
+      "status": "Fail",
+      "evidence": "functional/TC-23.json"
+    },
+    {
+      "id": "TC-24",
+      "title": "Nur Fotografie → kein Videopaket nötig",
+      "expected": "Foto-Leistung ohne Videopaket anfragbar",
+      "actual": "V1: Fotos nur als Zusatz (+400 €) zu einem Videopaket; ein Paket ist Pflicht (Radio, vorausgewählt 4h); Paket lässt sich nicht abwählen (weiter 4h); günstigste Foto-Option = Videopaket + Fotos „1.890 €“",
+      "status": "Fail",
+      "evidence": "functional/TC-24.json"
+    },
+    {
+      "id": "TC-25",
+      "title": "Konferenz → relevante Felder",
+      "expected": "Konferenz-spezifische Angaben (z. B. Bühnen/Sessions, Aufzeichnung/Livestream, Dauer) werden abgefragt",
+      "actual": "V1: keine Leistungsauswahl; nur „Art des Events: Konferenz / Kongress“ im Select; Typ gesetzt=true; neue Felder: keine",
+      "status": "Fail",
+      "evidence": "functional/TC-25.json"
+    },
+    {
+      "id": "TC-26",
+      "title": "Individuelles Projekt → kein erfundener Preis",
+      "expected": "Anfrage ohne Paketpreis möglich, Preis „auf Anfrage“",
+      "actual": "V1: keine Option „individuelles Projekt“ in der Buchungsstrecke; Paketpreis immer gesetzt; Buchungsstrecke zeigt bei „Anderes“ trotzdem „1.490 €“. Alternative: Kontaktformular Startseite (ohne Preis, Themen: Eventfilm / Eventfotos / Konferenz-Aufzeichnung / Livestream / Imagefilm / Recruitingvideo / Etwas anderes)",
+      "status": "Fail",
+      "evidence": "functional/TC-26.json"
+    },
+    {
+      "id": "TC-27",
+      "title": "Mehrtägiges Event → korrekte Behandlung",
+      "expected": "Mehrere Tage erfassbar, Preis je Tag / individuelle Kalkulation",
+      "actual": "V1: nur ein Datumsfeld; nicht erfassbar: endDate, days – nur Freitext „Nachricht“ möglich",
+      "status": "Fail",
+      "evidence": "functional/TC-27.json"
+    },
+    {
+      "id": "TC-28",
+      "title": "Unbekannte Location → Anfrage möglich",
+      "expected": "Anfrage ohne feste Location möglich",
+      "actual": "Leeres „Ort“ blockiert=true (Pflichtfeld); mit Freitext „noch unbekannt“ gesendet=1. Keine explizite Option „Location noch offen“ – nur Workaround",
+      "status": "Pass",
+      "evidence": "functional/TC-28.json"
+    },
+    {
+      "id": "TC-29",
+      "title": "Unbekannte Zusatzkosten → klarer Hinweis",
+      "expected": "Auf Buchungsseite klarer Hinweis, welche Kosten (Anfahrt, Übernachtung, Sonderwünsche) zusätzlich anfallen können",
+      "actual": "Hinweis auf Zusatzkosten: keiner; MwSt.-Hinweis: zzgl. MwSt",
+      "status": "Fail",
+      "evidence": "functional/TC-29.json"
+    },
+    {
+      "id": "TC-30",
+      "title": "Dienstleistungswechsel → keine unpassenden Extras",
+      "expected": "Beim Wechsel der Leistung verschwinden unpassende Extras",
+      "actual": "V1 hat keine Leistungsauswahl (nur Videopakete). Ersatzprüfung Paketwechsel mit Foto-Zusatz: 2h:1290 → 8h:2390 (Zusatz bleibt korrekt erhalten)",
+      "status": "Not applicable",
+      "evidence": "functional/TC-30.json"
+    },
+    {
+      "id": "TC-31",
+      "title": "Sechs Preiskombinationen → Soll-Werte",
+      "expected": "Netto 890/1290/1490/1890/1990/2390; Brutto (falls angezeigt) 1059,10/1535,10/1773,10/2249,10/2368,10/2844,10",
+      "actual": "2h: 890 ✓; 2h+Fotos: 1290 ✓; 4h: 1490 ✓; 4h+Fotos: 1890 ✓; 8h: 1990 ✓; 8h+Fotos: 2390 ✓ — Brutto wird nicht angezeigt („zzgl. MwSt.“)",
+      "status": "Pass",
+      "evidence": "functional/TC-31.json"
+    },
+    {
+      "id": "TC-32",
+      "title": "Übermittlung DE → Bestätigung in der Sprache",
+      "expected": "Bestätigung auf DE, Sprache im Datensatz",
+      "actual": "gesendet=1; Bestätigung: „Danke, Ihre Anfrage ist bei uns angekommen. Wir melden uns schnell per E-Mail bei Ihnen. W“; Feld Sprache=de; Betreff „Buchungsanfrage über mayorovmedia.com – Paket Kompakt (2 Std.) – 890 €“",
+      "status": "Pass",
+      "evidence": "functional/TC-32.json"
+    },
+    {
+      "id": "TC-33",
+      "title": "Übermittlung EN → Bestätigung in der Sprache",
+      "expected": "Bestätigung auf EN, Sprache im Datensatz",
+      "actual": "gesendet=1; Bestätigung: „Thank you, we have received your request. We will get back to you quickly by email. If it “; Feld Sprache=en; Betreff „Buchungsanfrage über mayorovmedia.com – Compact package (2 Std.) – 890 €“",
+      "status": "Pass",
+      "evidence": "functional/TC-33.json"
+    },
+    {
+      "id": "TC-34",
+      "title": "Übermittlung ES → Bestätigung in der Sprache",
+      "expected": "Bestätigung auf ES, Sprache im Datensatz",
+      "actual": "gesendet=1; Bestätigung: „Gracias, hemos recibido su solicitud. Le responderemos rápidamente por correo electrónico.“; Feld Sprache=es; Betreff „Buchungsanfrage über mayorovmedia.com – Paquete compacto (2 Std.) – 890 €“",
+      "status": "Pass",
+      "evidence": "functional/TC-34.json"
+    },
+    {
+      "id": "TC-35",
+      "title": "Browser-Neuladen → definiertes Verhalten",
+      "expected": "Nach Reload: entweder Zustand erhalten oder sauber zurückgesetzt; Summe stimmt immer mit Auswahl",
+      "actual": "nach Reload Paket=4h, Fotos=false, Summe „1.490 €“, konsistent=true; erhaltene Textfelder: keine",
+      "status": "Pass",
+      "evidence": "functional/TC-35.json"
+    },
+    {
+      "id": "TC-36",
+      "title": "Einstieg von Leistungsseite → passende Vorauswahl",
+      "expected": "Paket-/Leistungs-CTA führt mit passender Vorauswahl in die Buchung",
+      "actual": "/ (Preis-Karte Kompakt auf Startseite) → buchen/?paket=2h: ✓; / (Preis-Karte Ganztag auf Startseite) → buchen/?paket=8h: ✓; /eventfilm-frankfurt/ (Leistungsseite Eventfilm) → ../buchen/: ✓; /eventfotograf-frankfurt/ (Leistungsseite Eventfotograf → Foto vorgewählt erwartet) → ../buchen/: ✗ erwartet {\"photos\":true}, ist {\"package\":\"4h\",\"photos\":false,\"service\":\"video\",\"eventType\":\"Konferenz / Kongress\"}; /konferenz-video-frankfurt/ (Leistungsseite Konferenz → Konferenz vorgewählt erwartet) → ../buchen/: ✓; /en/event-photographer-frankfurt/ (EN Leistungsseite Fotograf) → ../../en/booking/: ✗ erwartet {\"photos\":true}, ist {\"package\":\"4h\",\"photos\":false,\"service\":\"video\",\"eventType\":\"Conference / congress\"}",
+      "status": "Fail",
+      "evidence": "functional/TC-36-*.json"
+    },
+    {
+      "id": "TC-37",
+      "title": "Navigationslinks (Header/Footer/Sprache) → korrekte Ziele",
+      "expected": "Alle internen Links 200, Anker vorhanden",
+      "actual": "52 Links geprüft auf 6 Seiten, fehlerhaft: keine",
+      "status": "Pass",
+      "evidence": "functional/TC-37.json"
+    },
+    {
+      "id": "TC-38",
+      "title": "Referenzvideos → Wiedergabe funktioniert",
+      "expected": "Vor Klick kein Vimeo-Request; Klick öffnet Lightbox mit Vimeo-iframe (dnt=1), Video spielt; Schließen entfernt iframe, Fokus zurück",
+      "actual": "Seite /, Kachel „Eventfilm ansehen: Eventfilm Sommerfest Gauditours“; Vimeo-Requests vor Klick=0; Lightbox offen=true; iframe=https://player.vimeo.com/video/1053796329?dnt=1&autoplay=1; Vimeo antwortet HTTP 401 – Wiedergabe selbst nicht verifizierbar; Esc (Fokus im iframe) schließt=false; nach Schließen-Button: offen=false, iframe entfernt=true, Fokus zurück auf „Eventfilm ansehen: Eventfilm Sommerfest Gauditours“",
+      "status": "Blocked",
+      "evidence": "functional/TC-38.json"
+    },
+    {
+      "id": "TC-39",
+      "title": "Cookies ablehnen → kein unzulässiges Tracking",
+      "expected": "Vor Einwilligung und nach Ablehnen: keine Requests an GA/GTM, keine _ga-Cookies",
+      "actual": "vor Einwilligung: 0 Tracker-Requests, Cookies [cookie_consent_level]; Ablehnen geklickt (.cc-nb-reject); danach 3 Seiten: 0 Tracker-Requests, Cookies [cookie_consent_level, cookie_consent_user_consent_token, cookie_consent_user_accepted]; Positivkontrolle „Akzeptieren“: 1 Tracker-Versuche (https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5) → Messung funktioniert",
+      "status": "Pass",
+      "evidence": "functional/TC-39.json, TC-39-accept-control.json"
+    },
+    {
+      "id": "TC-40",
+      "title": "Testumgebung → keine produktiven Nebenwirkungen",
+      "expected": "Kein echter Formularversand, kein Tracking; V2: noindex, robots, Testmodus, kein CNAME",
+      "actual": "Harness: 15 Browser-Requests an web3forms, davon 15 abgefangen/gemockt (0 erreichten das Netz); 1 GA/GTM-Versuche blockiert; 6 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8101 (lokal=true); V1 ist produktiv: aktiver web3forms-Key, CNAME, kein noindex (für V1 erwartet; V2-Prüfungen greifen mit LABEL≠v1)",
+      "status": "Pass",
+      "evidence": "functional/*.json"
+    }
+  ]
+}

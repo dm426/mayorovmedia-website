@@ -1,0 +1,36 @@
+{
+  "tc": "TC-07",
+  "errors": [],
+  "dialogs": [],
+  "formApi": [
+    {
+      "t": "2026-12-20T00:23:49.450Z",
+      "method": "POST",
+      "url": "https://api.web3forms.com/submit",
+      "mode": "success",
+      "fields": {
+        "Paket": "Paket Halbtag (4 Std.) – 1.490 €",
+        "Datum": "2026-12-21",
+        "Beginn": "18:00",
+        "Ort": "Kap Europa, Osloer Str. 5, 60327 Frankfurt am Main",
+        "Art des Events": "Konferenz / Kongress",
+        "Name": "QA Test (automatisiert – bitte ignorieren)",
+        "Firma": "QA Test GmbH",
+        "email": "qa-test@example.com",
+        "Telefon": "+49 69 1234567",
+        "Nachricht": "Automatisierter QA-Test. Kein echter Auftrag.",
+        "Summe netto": "1.490 EUR",
+        "Sprache": "de",
+        "Einwilligung": "Ja",
+        "access_key": "[REDACTED in evidence]",
+        "subject": "Buchungsanfrage über mayorovmedia.com – Paket Halbtag (4 Std.) – 1.490 €",
+        "from_name": "Website mayorovmedia.com",
+        "Seite": "/buchen/"
+      }
+    }
+  ],
+  "trackers": [],
+  "blockedOther": [],
+  "formApiSeenByBrowser": 1,
+  "screenshot": "functional/TC-07.jpg"
+}

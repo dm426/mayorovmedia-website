@@ -1,0 +1,2 @@
+Preis-Konsistenzprüfung (erlaubt: Beträge aus offer.py inkl. Fotos-Summen und Brutto)
+OK – keine abweichenden Beträge

@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "suite": "responsive",
+    "base": "http://127.0.0.1:8101",
+    "label": "v1",
+    "date": "2026-12-20T00:31:33.478Z",
+    "pages": 2,
+    "widths": [
+      320,
+      390
+    ],
+    "checks": 4,
+    "overflow": 0,
+    "withSmallTargets": 0,
+    "withOverlap": 0,
+    "errors": 0,
+    "note": "Chromium-Viewport-Emulation (isMobile/hasTouch < 768 px). Kein WebKit/Firefox, keine echten Geräte."
+  },
+  "results": [
+    {
+      "page": "/buchen/",
+      "w": 320,
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "offenders": [],
+      "smallTargets": [],
+      "smallCount": 0,
+      "fixedBottom": [],
+      "overlap": [],
+      "shot": "responsive/buchen_320.jpg",
+      "fullShot": null
+    },
+    {
+      "page": "/buchen/",
+      "w": 390,
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "offenders": [],
+      "smallTargets": [],
+      "smallCount": 0,
+      "fixedBottom": [],
+      "overlap": [],
+      "shot": "responsive/buchen_390.jpg",
+      "fullShot": "responsive/buchen_390_full.jpg"
+    },
+    {
+      "page": "/",
+      "w": 320,
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "offenders": [],
+      "smallTargets": [],
+      "smallCount": 0,
+      "fixedBottom": [],
+      "overlap": [],
+      "shot": "responsive/home_320.jpg",
+      "fullShot": null
+    },
+    {
+      "page": "/",
+      "w": 390,
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "offenders": [],
+      "smallTargets": [],
+      "smallCount": 0,
+      "fixedBottom": [],
+      "overlap": [],
+      "shot": "responsive/home_390.jpg",
+      "fullShot": "responsive/home_390_full.jpg"
+    }
+  ]
+}
