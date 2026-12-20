@@ -17,3 +17,5 @@
 /buchen/ 768: ok small=0 overlap=10
 /buchen/ 1024: ok small=0 overlap=10
 /buchen/ 1280: ok small=0 overlap=10
+/buchen/ 1440: ok small=0 overlap=10
+/buchen/ 1920: ok small=0 overlap=10
