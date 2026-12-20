@@ -42,7 +42,8 @@ function chromePath() {
 }
 
 const TRACKER_RE = /(google-analytics\.com|googletagmanager\.com|doubleclick\.net|analytics\.google\.com)/i;
-const FORM_API_RE = /web3forms\.com/i;
+// V1: web3forms; V2-Testmodus: statische Testdatei, Daten im Parameter d (kein Versand)
+const FORM_API_RE = /web3forms\.com|\/assets\/mock\/submit-ok\.json/i;
 
 // Parst einen multipart/form-data-Body (FormData) in ein Objekt.
 function parseMultipart(body, contentType) {
@@ -80,7 +81,10 @@ async function guardContext(context, log, opts = {}) {
     const url = req.url();
     if (FORM_API_RE.test(url)) {
       let fields = {};
-      try { fields = parseMultipart(req.postData() || '', req.headers()['content-type']); } catch (e) { fields = { _err: String(e) }; }
+      try {
+        if (/\/assets\/mock\//.test(url)) fields = JSON.parse(new URL(url).searchParams.get('d') || '{}');
+        else fields = parseMultipart(req.postData() || '', req.headers()['content-type']);
+      } catch (e) { fields = { _err: String(e) }; }
       if (fields.access_key) fields.access_key = '[REDACTED in evidence]';
       log.formApi.push({ t: new Date().toISOString(), method: req.method(), url, mode: state.mode, fields });
       if (state.delayMs) await new Promise((r) => setTimeout(r, state.delayMs));

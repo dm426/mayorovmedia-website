@@ -527,7 +527,7 @@ TESTS['TC-29'] = async () => {
     await openBooking(page);
     const txt = await page.evaluate(() => (document.querySelector('main') || document.body).innerText);
     const m = /Anfahrt|Reisekosten|Fahrtkosten|Zusatzkosten|zusätzliche Kosten|Mehrkosten|Übernachtung|travel (costs|expenses)|additional costs|extra costs|gastos (de desplazamiento|adicionales)/i.exec(txt);
-    const vat = /zzgl\.?\s*MwSt|plus VAT|excl\.? VAT|más IVA|IVA no incluido/i.exec(txt);
+    const vat = /zzgl\.?\s*(19\s*%\s*)?MwSt|plus (19\s*% )?VAT|excl\.? VAT|más IVA|IVA no incluido/i.exec(txt);
     return { hint: m && m[0], vat: vat && vat[0] };
   });
   rec('TC-29', 'Unbekannte Zusatzkosten → klarer Hinweis', 'Auf Buchungsseite klarer Hinweis, welche Kosten (Anfahrt, Übernachtung, Sonderwünsche) zusätzlich anfallen können', `Hinweis auf Zusatzkosten: ${ret.hint || 'keiner'}; MwSt.-Hinweis: ${ret.vat || 'keiner'}`, ret.hint ? 'Pass' : 'Fail', ev('TC-29'));

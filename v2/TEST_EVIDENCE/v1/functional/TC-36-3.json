@@ -1,6 +1,8 @@
 {
   "tc": "TC-36",
-  "errors": [],
+  "errors": [
+    "InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled"
+  ],
   "dialogs": [],
   "formApi": [],
   "trackers": [],

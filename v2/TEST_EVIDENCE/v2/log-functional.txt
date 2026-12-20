@@ -1,0 +1,2 @@
+TC-01 Pass           Einstieg Kompakt → richtiges Paket
+TC-02 Pass           Einstieg Halbtag → richtiges Paket

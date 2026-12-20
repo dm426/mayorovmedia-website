@@ -4,8 +4,8 @@
     "label": "v1",
     "base": "http://127.0.0.1:8101",
     "adapter": "v1",
-    "date": "2026-12-20T00:28:50.935Z",
-    "durationS": 6,
+    "date": "2026-12-20T00:47:10.307Z",
+    "durationS": 176,
     "browser": "Chromium 158.0.8127.88",
     "counts": {
       "Pass": 25,
@@ -331,7 +331,7 @@
       "id": "TC-40",
       "title": "Testumgebung → keine produktiven Nebenwirkungen",
       "expected": "Kein echter Formularversand, kein Tracking; V2: noindex, robots, Testmodus, kein CNAME",
-      "actual": "Harness: 15 Browser-Requests an web3forms, davon 15 abgefangen/gemockt (0 erreichten das Netz); 1 GA/GTM-Versuche blockiert; 6 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8101 (lokal=true); V1 ist produktiv: aktiver web3forms-Key, CNAME, kein noindex (für V1 erwartet; V2-Prüfungen greifen mit LABEL≠v1)",
+      "actual": "Harness: 16 Browser-Requests an web3forms, davon 16 abgefangen/gemockt (0 erreichten das Netz); 1 GA/GTM-Versuche blockiert; 6 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8101 (lokal=true); V1 ist produktiv: aktiver web3forms-Key, CNAME, kein noindex (für V1 erwartet; V2-Prüfungen greifen mit LABEL≠v1)",
       "status": "Pass",
       "evidence": "functional/*.json"
     }

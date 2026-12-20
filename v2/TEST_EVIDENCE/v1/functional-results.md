@@ -1,6 +1,6 @@
 # Funktionale Tests – v1
 
-Basis: http://127.0.0.1:8101 · Adapter: v1 · 2026-12-20T00:28:50.935Z · Chromium 158.0.8127.88
+Basis: http://127.0.0.1:8101 · Adapter: v1 · 2026-12-20T00:47:10.307Z · Chromium 158.0.8127.88
 
 Zählung: {"Pass":25,"Fail":13,"Not applicable":1,"Blocked":1}
 
@@ -45,4 +45,4 @@ Zählung: {"Pass":25,"Fail":13,"Not applicable":1,"Blocked":1}
 | TC-37 | Navigationslinks (Header/Footer/Sprache) → korrekte Ziele | Alle internen Links 200, Anker vorhanden | 52 Links geprüft auf 6 Seiten, fehlerhaft: keine | Pass | functional/TC-37.json |
 | TC-38 | Referenzvideos → Wiedergabe funktioniert | Vor Klick kein Vimeo-Request; Klick öffnet Lightbox mit Vimeo-iframe (dnt=1), Video spielt; Schließen entfernt iframe, Fokus zurück | Seite /, Kachel „Eventfilm ansehen: Eventfilm Sommerfest Gauditours“; Vimeo-Requests vor Klick=0; Lightbox offen=true; iframe=https://player.vimeo.com/video/1053796329?dnt=1&autoplay=1; Vimeo antwortet HTTP 401 – Wiedergabe selbst nicht verifizierbar; Esc (Fokus im iframe) schließt=false; nach Schließen-Button: offen=false, iframe entfernt=true, Fokus zurück auf „Eventfilm ansehen: Eventfilm Sommerfest Gauditours“ | Blocked | functional/TC-38.json |
 | TC-39 | Cookies ablehnen → kein unzulässiges Tracking | Vor Einwilligung und nach Ablehnen: keine Requests an GA/GTM, keine _ga-Cookies | vor Einwilligung: 0 Tracker-Requests, Cookies [cookie_consent_level]; Ablehnen geklickt (.cc-nb-reject); danach 3 Seiten: 0 Tracker-Requests, Cookies [cookie_consent_level, cookie_consent_user_consent_token, cookie_consent_user_accepted]; Positivkontrolle „Akzeptieren“: 1 Tracker-Versuche (https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5) → Messung funktioniert | Pass | functional/TC-39.json, TC-39-accept-control.json |
-| TC-40 | Testumgebung → keine produktiven Nebenwirkungen | Kein echter Formularversand, kein Tracking; V2: noindex, robots, Testmodus, kein CNAME | Harness: 15 Browser-Requests an web3forms, davon 15 abgefangen/gemockt (0 erreichten das Netz); 1 GA/GTM-Versuche blockiert; 6 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8101 (lokal=true); V1 ist produktiv: aktiver web3forms-Key, CNAME, kein noindex (für V1 erwartet; V2-Prüfungen greifen mit LABEL≠v1) | Pass | functional/*.json |
+| TC-40 | Testumgebung → keine produktiven Nebenwirkungen | Kein echter Formularversand, kein Tracking; V2: noindex, robots, Testmodus, kein CNAME | Harness: 16 Browser-Requests an web3forms, davon 16 abgefangen/gemockt (0 erreichten das Netz); 1 GA/GTM-Versuche blockiert; 6 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8101 (lokal=true); V1 ist produktiv: aktiver web3forms-Key, CNAME, kein noindex (für V1 erwartet; V2-Prüfungen greifen mit LABEL≠v1) | Pass | functional/*.json |
