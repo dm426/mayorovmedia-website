@@ -92,6 +92,8 @@
     lbTitle.textContent = label.replace(/^[^:]+:\s*/, '');
     lbFrame.innerHTML = ''; lbFrame.appendChild(f);
     if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+    // Fokus auf „Schließen“ statt ins Video-iframe: so schließt Esc das Fenster (V1-019)
+    lb.querySelector('.lb-close').focus();
   };
   document.querySelectorAll('[data-vimeo], [data-yt]').forEach(function (b) {
     b.addEventListener('click', function () { openFilm(b); });

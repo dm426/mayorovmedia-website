@@ -1,6 +1,6 @@
 # CONTENT_FIXES_V2 – Umsetzung der Befunde aus CONTENT_REVIEW_V1
 
-**Stand:** 20.12.2026 · **Grundlage:** `TEST_EVIDENCE/v1/CONTENT_REVIEW_V1.md` (106 Befunde) + 14 Inhaber-Entscheidungen (Auftrag Koordinator)
+**Stand:** 20.12.2026 · **Grundlage:** `TEST_EVIDENCE/v1/CONTENT_REVIEW_V1.md` (106 Befunde) + 14 **vorläufige Festlegungen** des Koordinators (keine Entscheidungen des Inhabers; Bestätigung offen, siehe `BUSINESS_DECISIONS.md`). „Entscheidung N“ unten meint diese vorläufigen Festlegungen.
 **Geänderte Dateien (nur v2/src):** `content.py`, `i18n.py`, `faq.py`, `pages_extra_loc.py`, `pages.py`, `pages_en.py`, `pages_es.py`
 **Nicht angefasst:** `build.py`, `booking_i18n.py`, `pages_v2.py`, `offer.py`, `static/` (parallel in Bearbeitung) – Befunde dort sind als „Für build.py“ markiert.
 **Build:** `python3 build.py` → `Preisprüfung: OK`, 79 Seiten, keine Exception. Platzhalter ({{PRICE:..}}, {{ROOT}}, {{P:..}}, {{Q:..}}, {{VID:..}}, {{FIG:..}}) unverändert, keine Euro-Beträge im Text.
@@ -68,7 +68,7 @@ Kürzel Dateien: co = content.py · i18 = i18n.py · fq = faq.py · xl = pages_e
 | C-068 | Fixed | de, en, es | „Wie viele Korrekturrunden enthalten sind, steht in Ihrem Angebot.“ |
 | C-069 | Für build.py (nicht umgesetzt) | – | EN/ES nutzen gemeinsames `XL.REGION`; seitenbezogene Region für Imagefilm braucht `apply_extra_loc()` |
 | C-070 | Fixed | co, i18 | „Garantierte“/„an Ihrer Location“ entfernt |
-| C-071 | Nicht umgesetzt – Inhaber-Aussage behalten | – | „10 Jahre / 400+“ laut Entscheidung 9 behalten |
+| C-071 | Nicht umgesetzt – V1-Aussage behalten (X-01) | – | „10 Jahre / 400+“ laut Entscheidung 9 behalten |
 | C-072 | Nicht umgesetzt – teilweise | co, i18 | Kundenliste behalten; nicht belegte Kino/TV-Sätze durch belegte (MfK, hr) ersetzt |
 | C-073 | Fixed | co, i18, de, en, es, fq | „viele Eventlocations aus früheren Produktionen“ (`LOOK.why` in build.py bereits angepasst) |
 | C-074 | Fixed | fq | Kurzfristig: ohne Zusage |

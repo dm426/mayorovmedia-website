@@ -715,6 +715,8 @@ F_ENTFERNEN_FOTO = ['Können wir einzelne Fotos aussortieren lassen?', 'Ja. Bild
 F_SPRACHE = ['In welchen Sprachen arbeiten Sie?', 'Auf Deutsch und Englisch – für Absprachen und, auf Anfrage, für Interviews mit internationalen Gästen und Rednern.']
 F_ZAHLUNG = ['Wie läuft die Anfrage ab?', 'Ihre Anfrage ist unverbindlich. Wir prüfen die Verfügbarkeit und schicken Ihnen ein Angebot mit allen Konditionen. Der Auftrag kommt erst zustande, wenn Sie das Angebot bestätigen.']
 F_FOTOS = ['Können wir Fotos dazubuchen?', 'Ja. Zu jedem Videopaket gibt es 40 bearbeitete Fotos für {{PRICE:photos}} zzgl. MwSt., Lieferung spätestens am Tag nach dem Event. Mehr Fotos oder nur Fotos ohne Film bieten wir mit individuellem Angebot an.']
+REGION_IMG = ('<h2>Einsatzgebiet: Frankfurt und Rhein-Main</h2>\n<p>Wir drehen bei Ihnen im Unternehmen – in Frankfurt, im Rhein-Main-Gebiet '
+              'und nach Absprache auch darüber hinaus.</p>\n')  # C-069: Imagefilm ohne Event-Text
 F_REGION = ['Kommen Sie auch außerhalb von Frankfurt?', 'Ja, im ganzen Rhein-Main-Gebiet, zum Beispiel nach Offenbach, Wiesbaden, Mainz, Darmstadt, Hanau oder Bad Homburg. Ob für Ihren Veranstaltungsort Anfahrtskosten anfallen, nennen wir Ihnen vorab im Angebot.']
 F_BLITZ = ['Fotografieren Sie mit Blitz?', 'Nur im Notfall in sehr dunklen Räumen – stört er, schalten wir ihn sofort aus.']
 F_MENGE = ['Wie viele Fotos bekommen wir?', 'Als Ergänzung zu einem Videopaket erhalten Sie 40 bearbeitete Fotos. Brauchen Sie mehr Fotos oder nur Fotos ohne Film, machen wir Ihnen ein individuelles Angebot.']
@@ -741,7 +743,7 @@ EXTRA = {
     '/imagefilm-frankfurt/': {
         'title': 'Imagefilm Frankfurt mit echten Mitarbeitenden | Mayorov Media',
         'faq': [['Wer sieht den Film vor der Veröffentlichung?', 'Sie. Sie erhalten einen ersten Schnitt und können Änderungen wünschen; wie viele Korrekturrunden enthalten sind, steht in Ihrem Angebot. Personen, die nicht gezeigt werden möchten, nehmen wir heraus.'], F_SPRACHE, F_REGION],
-        'before': '<h2>Preise</h2>', 'insert': REGION,
+        'before': '<h2>Preise</h2>', 'insert': REGION_IMG,
         'end': KUNDEN,
     },
 }

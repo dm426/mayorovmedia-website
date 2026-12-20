@@ -96,3 +96,31 @@ Die Fundstellen C-xxx verweisen auf `TEST_EVIDENCE/v1/CONTENT_REVIEW_V1.md`, die
 - Paketkarten: Der Button überlappte nach Einfügen der Bruttozeile die letzte Zeile (Subgrid).
 - Wizard-Optionen erbten Großbuchstaben und Raster der alten Paketkarten.
 - Mobile Kopfzeile: Der CTA war zu breit. Jetzt steht dort eine Kurzform, und der Name bleibt zugänglich.
+
+## Nachträge aus Testphase C (Regression)
+- **Kritisch (P1, V2-001):** Beim Absenden werden jetzt auch Felder in ausgeblendeten Schritten geprüft. Vorher war ein Absenden ohne Leistung und mit vergangenem Datum über den direkten Aufruf von Schritt 6 möglich.
+- Einwilligung zur Datenverarbeitung bleibt beim Sprachwechsel erhalten.
+- Mail an das Team: getrennte Felder „Summe netto laut Formular“, „Summe brutto laut Formular“ und „Preishinweis“.
+- Leistungsseiten Foto/Konferenz: eigener Text für den Abschluss-CTA (DE/EN/ES).
+- Kontrast des Zusatzes „(optional)“ von 3,29:1 auf etwa 7:1 (WCAG 1.4.3).
+- Sicherheit:
+  - Content-Security-Policy und Referrer-Policy per `<meta>`
+  - Clickjacking-Schutz und HSTS brauchen Server-Header (Hosting, siehe `LAUNCH_CHECKLIST.md`)
+- Ladezeit: Beim Build entstehen automatisch WebP-Varianten (640/1024/1600 px) mit `srcset` für alle großen Fotos. Mobil-LCP /projekte/ −55 %, /eventfilm-frankfurt/ −38 % (Labor).
+- Video-Fenster: Fokus beim Öffnen auf „Schließen“, damit Esc das Fenster schließt (V1-019).
+- Cookie-Hinweis: Einstellungen sind jetzt bis zum Klick auf „Einstellungen“ zugeklappt (vorher immer offen, V2-011).
+- Seitenübergang (`@view-transition`, 0,28 s Überblendung) entfernt. Er erzeugte sporadisch Browserfehler (V2-007).
+- Strukturierte Daten der Startseite: Paketpreise als Nettopreise gekennzeichnet (`valueAddedTaxIncluded: false`, C-005).
+- Imagefilm-Seite (DE): Einsatzgebiet ohne Eventlocation-Text (C-069; EN/ES nutzen weiter den gemeinsamen Text).
+- Testwerkzeuge:
+  - 16 Customer Journeys (`qa/journeys.js`)
+  - Zusatzprüfungen Widerruf/erneuter Besuch/Querformat (`qa/extra-checks.js`)
+  - Vorher-/Nachher-Screenshots (`qa/compare-shots.js`)
+  - Alles läuft gesammelt über `qa/run-all.sh`.
+
+## Bekannte Einschränkungen
+- Nur Chromium getestet (kein Firefox/Safari/echte Geräte), kein echter Screenreader.
+- Keine echte Zustellung der Anfrage-Mail getestet (Testmodus sendet nichts).
+- /buchen/ mobil etwas langsamer als V1 (größeres JavaScript des Assistenten).
+- 25 Titles/Descriptions länger als empfohlen (SEO, P3).
+- Kein Datei-Upload (X-04).

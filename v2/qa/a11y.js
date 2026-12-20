@@ -28,7 +28,7 @@ async function runAxe(page) {
   const browser = await C.launch();
   const axeRes = [];
   for (const p of pages) {
-    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1, locale: 'de-DE' });
+    const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1, locale: 'de-DE' });
     await C.guardContext(ctx, {});
     const page = await ctx.newPage();
     try {
@@ -47,7 +47,7 @@ async function runAxe(page) {
   // Buchungsseite in „offenem“ Zustand: Paket gewählt, Fotos an, leeres Absenden (Fehlerzustand), mobiles Menü offen, Lightbox offen
   const states = [];
   {
-    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1, locale: 'de-DE' });
+    const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1, locale: 'de-DE' });
     await C.guardContext(ctx, {}); const page = await ctx.newPage();
     await adapter.open(page, base, { lang: 'de', query: '?paket=8h&fotos=1' }); await C.rejectConsent(page, 2500);
     await adapter.choosePackage(page, '2h'); await adapter.togglePhotos(page, true);
@@ -57,7 +57,7 @@ async function runAxe(page) {
     const tile = page.locator(adapter.videoTileSelector).first();
     if (await tile.count()) { await tile.click(); await page.waitForTimeout(1500); states.push({ page: '/', state: 'Lightbox offen', ...(await runAxe(page)) }); }
     await ctx.close();
-    const m = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true });
+    const m = await browser.newContext({ bypassCSP: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true });
     await C.guardContext(m, {}); const mp = await m.newPage(); await mp.goto(base + '/', { waitUntil: 'load' }); await C.rejectConsent(mp, 2500);
     const mb = mp.locator('.menu-btn, [aria-controls][aria-expanded]').first();
     if (await mb.isVisible().catch(() => false)) { await mb.click(); await mp.waitForTimeout(500); states.push({ page: '/', state: 'Mobil 390: Menü offen', ...(await runAxe(mp)) }); }
@@ -68,7 +68,7 @@ async function runAxe(page) {
   const checks = [];
   const ck = (name, ok, detail, status) => { checks.push({ name, status: status || (ok ? 'Pass' : 'Fail'), detail }); console.log(name, ok, detail); };
   {
-    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1, locale: 'de-DE' });
+    const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1, locale: 'de-DE' });
     await C.guardContext(ctx, {}); const page = await ctx.newPage();
     await adapter.open(page, base, { lang: 'de' }); await C.rejectConsent(page, 2500);
     // Tab-Reihenfolge + sichtbarer Fokus
@@ -115,7 +115,7 @@ async function runAxe(page) {
   }
   // Reduced Motion
   {
-    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1, reducedMotion: 'reduce' });
+    const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1, reducedMotion: 'reduce' });
     await C.guardContext(ctx, {}); const page = await ctx.newPage();
     await page.goto(base + '/', { waitUntil: 'load' }); await C.rejectConsent(page, 2500);
     await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 80)); } });
@@ -134,7 +134,7 @@ async function runAxe(page) {
   {
     const zoom = [];
     for (const p of pages) {
-      const ctx = await browser.newContext({ viewport: { width: 640, height: 450 }, deviceScaleFactor: 2 });
+      const ctx = await browser.newContext({ bypassCSP: true, viewport: { width: 640, height: 450 }, deviceScaleFactor: 2 });
       await C.guardContext(ctx, {}); const page = await ctx.newPage();
       await page.goto(base + p, { waitUntil: 'load' }); await C.rejectConsent(page, 1500);
       const m = await page.evaluate(() => ({ sw: document.scrollingElement.scrollWidth, iw: innerWidth }));

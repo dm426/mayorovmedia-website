@@ -23,6 +23,10 @@ run functional    functional.js "$BASE_URL" "$LABEL" "$OUT"
 run crawl         crawl.js "$BASE_URL" "$LABEL" "$OUT" "${DR[@]}"
 run responsive    responsive.js "$BASE_URL" "$LABEL" "$OUT"
 run a11y          a11y.js "$BASE_URL" "$LABEL" "$OUT"
+if [ "$LABEL" != "v1" ]; then   # nur V2: Journeys (Briefing 21) und Zusatzprüfungen (Einwilligung/Widerruf, Querformat)
+  run journeys    journeys.js "$BASE_URL" "$LABEL" "$OUT"
+  run extra       extra-checks.js "$BASE_URL" "$LABEL" "$OUT"
+fi
 PB="${PERF_BASE:-${LIVE_URL:-$BASE_URL}}"
 run perf          perf.js "$PB" "$LABEL" "$OUT"
 if [ -n "$LIVE_URL" ]; then

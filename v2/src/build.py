@@ -440,7 +440,7 @@ def home(lang):
     root = "" if lang == "de" else "../"
     alts = {l: "/" + PATHS[l]["home"] for l in LANGS}
     vt = lambda v: ES_TITLES[v["id"]] if lang == "es" else v[lang]
-    offers = [{"@type": "Offer", "name": p["name"], "price": p["price_raw"], "priceCurrency": "EUR", "url": SITE + "/" + PATHS[lang]["book"] + "?paket=" + p["key"]} for p in t["packages"]]
+    offers = [{"@type": "Offer", "name": p["name"], "price": p["price_raw"], "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": p["price_raw"], "priceCurrency": "EUR", "valueAddedTaxIncluded": False}, "url": SITE + "/" + PATHS[lang]["book"] + "?paket=" + p["key"]} for p in t["packages"]]
     extra = ld(dict(BIZ, makesOffer=offers, description=t["desc"]),
                {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Mayorov Media", "inLanguage": LANGS, "publisher": {"@id": SITE + "/#business"}})
     logos = "".join(f'<li><img src="{root}assets/img/logos/{f}" alt="{e(n)}" height="36" loading="lazy"></li>' for n, f in LOGOS)

@@ -88,8 +88,10 @@ module.exports = {
     }
     if (d.start !== undefined) { await fill('ev_start', d.start); applied.push('start'); }
     if (d.end !== undefined) { await fill('ev_end', d.end); applied.push('end'); }
-    const area = await page.locator(`${F} input[name="ev_area"]:checked`).count();
-    if (!area) await clickLabelOf(page, 'input[name="ev_area"][value="rm"]');
+    // Einsatzgebiet wählt der Nutzer selbst; der Test leitet es aus der PLZ ab (60xxx–65xxx = Rhein-Main, sonst Deutschland)
+    const plz = /\b(\d{5})\b/.exec(d.location || '');
+    const areaKey = plz && !/^6[0-5]/.test(plz[1]) ? 'de' : 'rm';
+    if (!(await page.locator(`${F} input[name="ev_area"]:checked`).count()) || plz) await clickLabelOf(page, `input[name="ev_area"][value="${areaKey}"]`);
     if (d.unknownLocation) { await setCheck(page, 'input[name="ev_loc_unknown"]', true); applied.push('unknownLocation'); }
     else if (d.location !== undefined) {
       await setCheck(page, 'input[name="ev_loc_unknown"]', false);
