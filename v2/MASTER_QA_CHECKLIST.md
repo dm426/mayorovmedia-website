@@ -8,7 +8,7 @@ Automatisch erzeugt am 20.12.2026 aus `TEST_EVIDENCE/` mit `qa/make-master-check
 |---|---|---|---|
 | Funktionstests TC-01…40 (Briefing 12) | Blocked 1 · Fail 13 · Not applicable 1 · Pass 25 | Blocked 1 · Pass 39 | `functional-results.json` |
 | Customer Journeys J-01…16 (Briefing 21) | Not tested (V1 bildet 6 Profile nicht ab) | Partial 1 · Pass 15 | `v2/journeys.json` |
-| Zusatzprüfungen E-01…05 (Briefing 13/18/19) | Not tested | Pass 4 | `v2/extra-checks.json` |
+| Zusatzprüfungen E-01…05 (Briefing 13/18/19) | Not tested | Pass 5 | `v2/extra-checks.json` |
 | Accessibility axe (Briefing 16) | 1 Regel verletzt | 0 Regeln verletzt (14 Seiten + 3 Zustände); Skriptprüfungen Info 2 · Pass 6 | `a11y-results.json` |
 | Responsive 320–2560 px (Briefing 13) | 0 Fehler | 121 Prüfungen: Overflow 0, Touch-Ziele <24 px 0, Überlagerung 0 | `responsive-results.json` |
 | Performance Lighthouse (Briefing 15) | siehe `PERFORMANCE_COMPARISON.md` | siehe `PERFORMANCE_COMPARISON.md` | `perf-local.json` |
@@ -86,10 +86,11 @@ Automatisch erzeugt am 20.12.2026 aus `TEST_EVIDENCE/` mit `qa/make-master-check
 
 | ID | Prüfung | Status | Ist (gekürzt) |
 |---|---|---|---|
-| E-01 | Individuelle Einstellungen speichern | Pass | Einstellungen sichtbar=true; gespeichert={"stats":true}; Analytics würde laden=true; Drittanbieter-Requests=0 |
+| E-01 | Individuelle Einstellungen speichern | Pass | vorher zugeklappt=true; nach Klick sichtbar=true; gespeichert={"stats":true}; Analytics würde laden=true; Drittanbieter-Requests=0 |
 | E-02 | Widerruf über „Cookie-Einstellungen“ | Pass | Banner wieder offen; Statistik vorher angehakt=true; danach stats=false; nächstes Ereignis consent=false; Drittanbieter-Requests=0 |
 | E-03 | Erneuter Besuch / andere Sprache | Pass | Banner beim zweiten Seitenaufruf=false, im neuen Tab (EN)=false; stats=false |
 | E-04 | Querformat Handy/Tablet | Pass | phone-landscape /: scroll 844/844; phone-landscape /buchen/: scroll 844/844, Schritt 2 erreicht=true; phone-landscape /preise/: scroll 844/844; phone-landscape /projekte/: scroll 844/844; phone-landscape /en/booking/: s… |
+| E-05 | Spamschutz der Anfrage | Pass | Honeypot ausgefüllt: gesendet=0; 3 Links in der Nachricht: gesendet=0, Hinweis „Bitte senden Sie die Nachricht ohne Links. Unterlagen können Sie uns danach per E-Mail schicken.“; 5. Anfrage in einer Stunde: gesendet=0, … |
 
 ## Checklisten aus dem Briefing ohne Automatisierung
 

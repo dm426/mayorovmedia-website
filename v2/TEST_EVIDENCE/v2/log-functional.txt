@@ -19,7 +19,7 @@ TC-18 Pass           Tastaturbedienung → alle Elemente erreichbar
 TC-19 Pass           Ungültiger Paketparameter → sicherer Standard
 TC-20 Pass           Mobile Ansicht (Chromium-Emulation iPhone 13, 390×664) → keine Überlagerung
 TC-21 Pass           Manipulierter Preis (DOM) → nicht übernommen
-TC-22 Fail           Außerhalb Einsatzgebiet (Hamburg) → individuelle Kalkulation
+TC-22 Pass           Außerhalb Einsatzgebiet (Hamburg) → individuelle Kalkulation
 TC-23 Pass           Event über Mitternacht (22:00–02:00) → Datum/Dauer logisch
 TC-24 Pass           Nur Fotografie → kein Videopaket nötig
 TC-25 Pass           Konferenz → relevante Felder
@@ -39,4 +39,4 @@ TC-38 Blocked        Referenzvideos → Wiedergabe funktioniert
 TC-39 Pass           Cookies ablehnen → kein unzulässiges Tracking
 TC-40 Pass           Testumgebung → keine produktiven Nebenwirkungen
 
- { Pass: 38, Fail: 1, Blocked: 1 }
+ { Pass: 39, Blocked: 1 }

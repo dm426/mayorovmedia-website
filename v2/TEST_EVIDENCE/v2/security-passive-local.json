@@ -3,7 +3,7 @@
     "suite": "security-passive",
     "base": "http://127.0.0.1:8102",
     "label": "v2",
-    "date": "2026-12-20T11:48:10.052Z",
+    "date": "2026-12-20T12:47:31.262Z",
     "note": "Nur passive GETs; keine Angriffe, kein Scannen von Pfaden.",
     "tls": null,
     "httpRedirect": null
@@ -17,7 +17,7 @@
     {
       "sev": "medium",
       "title": "Header fehlt: content-security-policy",
-      "detail": "auf 6/6 geprüften Seiten"
+      "detail": "auf 6/6 geprüften Seiten (teilweise per <meta> gesetzt)"
     },
     {
       "sev": "low",
@@ -27,7 +27,7 @@
     {
       "sev": "low",
       "title": "Header fehlt: referrer-policy",
-      "detail": "auf 6/6 geprüften Seiten"
+      "detail": "auf 6/6 geprüften Seiten (per <meta name=referrer>: strict-origin-when-cross-origin)"
     },
     {
       "sev": "low",
@@ -75,8 +75,8 @@
         "server": "SimpleHTTP/0.6 Python/3.13.18",
         "x-powered-by": null
       },
-      "metaCsp": null,
-      "metaReferrer": null,
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
       "extScripts": [],
       "plainScriptTags": [],
       "blankNoopener": [],
@@ -102,8 +102,8 @@
         "server": "SimpleHTTP/0.6 Python/3.13.18",
         "x-powered-by": null
       },
-      "metaCsp": null,
-      "metaReferrer": null,
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
       "extScripts": [],
       "plainScriptTags": [],
       "blankNoopener": [],
@@ -129,8 +129,8 @@
         "server": "SimpleHTTP/0.6 Python/3.13.18",
         "x-powered-by": null
       },
-      "metaCsp": null,
-      "metaReferrer": null,
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
       "extScripts": [],
       "plainScriptTags": [],
       "blankNoopener": [],
@@ -156,8 +156,8 @@
         "server": "SimpleHTTP/0.6 Python/3.13.18",
         "x-powered-by": null
       },
-      "metaCsp": null,
-      "metaReferrer": null,
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
       "extScripts": [],
       "plainScriptTags": [],
       "blankNoopener": [],
@@ -183,8 +183,8 @@
         "server": "SimpleHTTP/0.6 Python/3.13.18",
         "x-powered-by": null
       },
-      "metaCsp": null,
-      "metaReferrer": null,
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
       "extScripts": [],
       "plainScriptTags": [],
       "blankNoopener": [],
@@ -206,8 +206,8 @@
         "server": "SimpleHTTP/0.6 Python/3.13.18",
         "x-powered-by": null
       },
-      "metaCsp": null,
-      "metaReferrer": null,
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
       "extScripts": [],
       "plainScriptTags": [],
       "blankNoopener": [],

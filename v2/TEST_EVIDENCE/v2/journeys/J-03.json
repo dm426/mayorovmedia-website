@@ -8,7 +8,7 @@
   "clicks": 8,
   "inputs": 9,
   "keys": 0,
-  "seconds": 8,
+  "seconds": 7,
   "sent": 1,
   "checks": {
     "vorauswahlFoto": true,
@@ -26,7 +26,7 @@
     "Haken consent"
   ],
   "payloadExcerpt": {
-    "subject": "Projektanfrage: Eventfotografie (MM-261220-NXD1) [TEST]",
+    "subject": "Projektanfrage: Eventfotografie (MM-261220-MEPG) [TEST]",
     "Leistung": "Eventfotografie [fotografie]",
     "Paket": "–",
     "Zusatzleistungen": "–",

@@ -1,6 +1,6 @@
 # Crawl (full) – v2
 
-Basis: http://127.0.0.1:8102 · 2026-12-20T11:58:21.006Z · 105 URLs · Sitemap 79 URLs · Pause 0 ms
+Basis: http://127.0.0.1:8102 · 2026-12-20T12:32:02.689Z · 105 URLs · Sitemap 79 URLs · Pause 0 ms
 
 Statusverteilung: {"200":105} · Befunde: {"info":84,"low":25,"high":79}
 

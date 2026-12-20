@@ -17,7 +17,7 @@ Die gelbe Leiste oben in V2 („Testversion V2 – nicht öffentlich“) gibt es
 | Funktionstests TC-01…40 | 25 Pass · 13 Fail · 1 Blocked · 1 N/A | **39 Pass · 0 Fail · 1 Blocked** |
 | Customer Journeys (16) | nicht gemessen (Strecke deckte 6 Profile nicht ab: nur Foto, Konferenz, mehrtägig, Imagefilm, unbekannte Location, außerhalb) | siehe `CUSTOMER_JOURNEY_REPORT.md` |
 | axe-Verstöße | 1 Regel / 19 Knoten | **0** |
-| Mobil-Performance lokal (8 Seiten) | 76,5–99 | **92–97** |
+| Mobil-Performance lokal (8 Seiten) | 76,5–99 | **91–96** |
 | Mobil-LCP /projekte/ (lokal) | 7,2 s | **3,2 s** |
 | Drittanbieter vor Einwilligung | freeprivacypolicy.com | **keine** |
 | Preisangabe | netto, Brutto nicht sichtbar | netto **und** brutto, zentral gepflegt, automatisch geprüft |
@@ -112,7 +112,7 @@ V2: Filter nach Kategorie. Lädt mobil deutlich schneller.
 | ![V1](TEST_EVIDENCE/comparison/spanisch-mobil_v1.jpg) | ![V2](TEST_EVIDENCE/comparison/spanisch-mobil_v2.jpg) |
 
 ## Bekannte Nachteile von V2 gegenüber V1
-- /buchen/ lädt mobil etwas langsamer (+0,45 s LCP im Labor), weil der neue Assistent mehr Code braucht (`PERFORMANCE_COMPARISON.md`).
+- /buchen/ lädt mobil etwas langsamer (+0,5 s LCP im Labor), weil der neue Assistent mehr Code braucht (`PERFORMANCE_COMPARISON.md`).
 - Der weiche Seitenübergang (0,28 s Überblendung) ist entfernt, weil er Browserfehler erzeugte (V2-007).
 - 25 Titles/Descriptions sind länger als empfohlen (`SEO_AUDIT_REPORT.md`, P3).
 - Die Anfrage ist mehrstufig: im Durchschnitt 14–19 Klicks/Eingaben statt eines langen Formulars. Dafür werden Pflichtangaben je Schritt geprüft, und ein Abbruch ist seltener ein Totalverlust (Zwischenstand bleibt erhalten).

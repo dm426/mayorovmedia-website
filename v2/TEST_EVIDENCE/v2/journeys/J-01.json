@@ -8,7 +8,7 @@
   "clicks": 9,
   "inputs": 9,
   "keys": 0,
-  "seconds": 9,
+  "seconds": 8,
   "sent": 1,
   "checks": {
     "startStep2": true,
@@ -27,7 +27,7 @@
     "Haken consent"
   ],
   "payloadExcerpt": {
-    "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-XHEX) [TEST]",
+    "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-OYFE) [TEST]",
     "Leistung": "Eventfilm [eventfilm]",
     "Paket": "Kompakt [2h], 2 Std. Drehzeit",
     "Zusatzleistungen": "–",

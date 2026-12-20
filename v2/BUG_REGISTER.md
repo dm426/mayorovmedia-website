@@ -98,4 +98,4 @@ Ausführliche Reproduktion: `BASELINE_TEST_REPORT_V1.md`, Abschnitt 3.
   - V1-015 (Konto-Einstellung)
   - TC-38 Videowiedergabe (Retest mit echtem Browser)
   - V1-023 (Hosting)
-  - /buchen/ mobil +0,45 s LCP gegenüber V1 lokal (P3, `PERFORMANCE_COMPARISON.md`)
+  - /buchen/ mobil +0,5 s LCP gegenüber V1 lokal (P3, `PERFORMANCE_COMPARISON.md`)

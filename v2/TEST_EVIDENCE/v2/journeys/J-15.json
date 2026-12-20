@@ -3,16 +3,23 @@
   "title": "Screenreader (strukturell)",
   "entry": "/buchen/",
   "goal": "Ansagen/Namen/Fehler zugänglich",
-  "status": "Blocked",
+  "status": "Partial",
   "interactions": 3,
   "clicks": 3,
   "inputs": 0,
   "keys": 0,
   "seconds": 1,
   "sent": 0,
-  "checks": {},
-  "notes": "",
-  "error": "TypeError: Cannot read properties of undefined (reading 'snapshot')",
+  "checks": {
+    "fehlerZusammenfassungFokussiert": true,
+    "fehlerLinks": true,
+    "schrittUeberschriftFokussiert": true,
+    "fortschrittAriaCurrent": true,
+    "gruppenLegende": true,
+    "alleBedienelementeBenannt": true
+  },
+  "notes": "Schrittansage: „Schritt 2 von 6: Umfang“; Fehlerbox role=alert, aria-live vorhanden=true; unbenannt: keine. Ein Test mit echtem Screenreader (NVDA/VoiceOver) wurde NICHT durchgeführt.",
+  "error": null,
   "jsErrors": [],
   "steps": [
     "Auswahl service=eventfilm"

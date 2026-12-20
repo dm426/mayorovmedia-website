@@ -8,7 +8,7 @@
   "clicks": 9,
   "inputs": 8,
   "keys": 0,
-  "seconds": 8,
+  "seconds": 7,
   "sent": 1,
   "checks": {
     "keinEintagesPreis": true,
@@ -25,7 +25,7 @@
     "Haken consent"
   ],
   "payloadExcerpt": {
-    "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-QRNL) [TEST]",
+    "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-OLKL) [TEST]",
     "Leistung": "Eventfilm [eventfilm]",
     "Paket": "Ganztag [8h], 8 Std. Drehzeit",
     "Zusatzleistungen": "–",

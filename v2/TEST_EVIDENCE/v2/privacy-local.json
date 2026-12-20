@@ -3,7 +3,7 @@
     "suite": "privacy",
     "base": "http://127.0.0.1:8102",
     "label": "v2",
-    "date": "2026-12-20T11:48:09.820Z",
+    "date": "2026-12-20T12:47:31.035Z",
     "note": "Nur lesend. Kein Formularversand. GA-collect-Hits nach „Akzeptieren“ abgebrochen (nicht an Google gesendet)."
   },
   "scenarios": {
@@ -19,11 +19,13 @@
       "thirdPartyRequests": []
     },
     "afterReject": {
-      "clicked": null,
+      "clicked": "[data-consent=\"reject\"]",
       "newThirdParty": [],
       "cookies": [],
       "storage": {
-        "local": [],
+        "local": [
+          "mm_consent"
+        ],
         "session": []
       }
     },
@@ -32,7 +34,9 @@
       "newThirdParty": [],
       "cookies": [],
       "storage": {
-        "local": [],
+        "local": [
+          "mm_consent"
+        ],
         "session": []
       }
     },
@@ -70,7 +74,9 @@
         }
       ],
       "storage": {
-        "local": [],
+        "local": [
+          "mm_consent"
+        ],
         "session": []
       }
     },
@@ -104,14 +110,16 @@
         }
       ],
       "storage": {
-        "local": [],
+        "local": [
+          "mm_consent"
+        ],
         "session": [
           "mm_rq"
         ]
       }
     },
     "afterAccept": {
-      "clicked": "button:has-text(\"Alle akzeptieren\")",
+      "clicked": "[data-consent=\"accept\"]",
       "newThirdParty": [],
       "gaCollectAttemptsAborted": 0,
       "thirdPartyRequests": [],

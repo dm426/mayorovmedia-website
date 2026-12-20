@@ -8,7 +8,7 @@
   "clicks": 12,
   "inputs": 11,
   "keys": 0,
-  "seconds": 12,
+  "seconds": 10,
   "sent": 1,
   "checks": {
     "eventartVorbelegt": true,
@@ -29,7 +29,7 @@
     "Haken consent"
   ],
   "payloadExcerpt": {
-    "subject": "Projektanfrage: Konferenzaufzeichnung (MM-261220-RISU) [TEST]",
+    "subject": "Projektanfrage: Konferenzaufzeichnung (MM-261220-2UZ9) [TEST]",
     "Leistung": "Konferenzaufzeichnung [konferenz]",
     "Paket": "–",
     "Zusatzleistungen": "Livestream [livestream]",

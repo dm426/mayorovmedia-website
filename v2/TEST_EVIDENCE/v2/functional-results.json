@@ -4,12 +4,11 @@
     "label": "v2",
     "base": "http://127.0.0.1:8102",
     "adapter": "v2",
-    "date": "2026-12-20T11:58:20.069Z",
-    "durationS": 175,
+    "date": "2026-12-20T12:32:01.976Z",
+    "durationS": 173,
     "browser": "Chromium 158.0.8127.88",
     "counts": {
-      "Pass": 38,
-      "Fail": 1,
+      "Pass": 39,
       "Blocked": 1
     }
   },
@@ -186,8 +185,8 @@
       "id": "TC-22",
       "title": "Außerhalb Einsatzgebiet (Hamburg) → individuelle Kalkulation",
       "expected": "Hinweis auf individuelle Kalkulation/Anfahrt, kein unkommentierter Festpreis",
-      "actual": "Hinweis im Formular: keiner; Summe weiterhin „1.490 €“ ohne Anfahrtshinweis",
-      "status": "Fail",
+      "actual": "Hinweis im Formular: Reisekosten; Summe weiterhin „1.490 €“ ohne Anfahrtshinweis",
+      "status": "Pass",
       "evidence": "functional/TC-22.json"
     },
     {
@@ -266,7 +265,7 @@
       "id": "TC-32",
       "title": "Übermittlung DE → Bestätigung in der Sprache",
       "expected": "Bestätigung auf DE, Sprache im Datensatz",
-      "actual": "gesendet=1; Bestätigung: „Danke – Ihre Anfrage ist bei uns eingegangen. Wir prüfen die Verfügbarkeit und melden uns “; Feld Sprache=de; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-HL80) [TEST]“",
+      "actual": "gesendet=1; Bestätigung: „Danke – Ihre Anfrage ist bei uns eingegangen. Wir prüfen die Verfügbarkeit und melden uns “; Feld Sprache=de; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-D48C) [TEST]“",
       "status": "Pass",
       "evidence": "functional/TC-32.json"
     },
@@ -274,7 +273,7 @@
       "id": "TC-33",
       "title": "Übermittlung EN → Bestätigung in der Sprache",
       "expected": "Bestätigung auf EN, Sprache im Datensatz",
-      "actual": "gesendet=1; Bestätigung: „Thank you – we have received your request. We will check availability and email you a quot“; Feld Sprache=en; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-GSWG) [TEST]“",
+      "actual": "gesendet=1; Bestätigung: „Thank you – we have received your request. We will check availability and email you a quot“; Feld Sprache=en; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-51YD) [TEST]“",
       "status": "Pass",
       "evidence": "functional/TC-33.json"
     },
@@ -282,7 +281,7 @@
       "id": "TC-34",
       "title": "Übermittlung ES → Bestätigung in der Sprache",
       "expected": "Bestätigung auf ES, Sprache im Datensatz",
-      "actual": "gesendet=1; Bestätigung: „Gracias: hemos recibido su solicitud. Comprobamos la disponibilidad y le enviaremos un pre“; Feld Sprache=es; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-J3H9) [TEST]“",
+      "actual": "gesendet=1; Bestätigung: „Gracias: hemos recibido su solicitud. Comprobamos la disponibilidad y le enviaremos un pre“; Feld Sprache=es; Betreff „Projektanfrage: Eventfilm – Kompakt (MM-261220-TSJX) [TEST]“",
       "status": "Pass",
       "evidence": "functional/TC-34.json"
     },
@@ -314,7 +313,7 @@
       "id": "TC-38",
       "title": "Referenzvideos → Wiedergabe funktioniert",
       "expected": "Vor Klick kein Vimeo-Request; Klick öffnet Lightbox mit Vimeo-iframe (dnt=1), Video spielt; Schließen entfernt iframe, Fokus zurück",
-      "actual": "Seite /, Kachel „Video abspielen: Eventfilm Sommerfest Gauditours“; Vimeo-Requests vor Klick=0; Lightbox offen=true; iframe=https://player.vimeo.com/video/1053796329?dnt=1&autoplay=1; Vimeo antwortet HTTP 401 – Wiedergabe selbst nicht verifizierbar; Esc (Fokus im iframe) schließt=false; nach Schließen-Button: offen=false, iframe entfernt=true, Fokus zurück auf „Video abspielen: Eventfilm Sommerfest Gauditours“",
+      "actual": "Seite /, Kachel „Video abspielen: Eventfilm Sommerfest Gauditours“; Vimeo-Requests vor Klick=0; Lightbox offen=true; iframe=https://player.vimeo.com/video/1053796329?dnt=1&autoplay=1; Vimeo antwortet HTTP 401 – Wiedergabe selbst nicht verifizierbar; Esc (Fokus im iframe) schließt=true; nach Schließen-Button: offen=false, iframe entfernt=true, Fokus zurück auf „Video abspielen: Eventfilm Sommerfest Gauditours“",
       "status": "Blocked",
       "evidence": "functional/TC-38.json"
     },
@@ -330,7 +329,7 @@
       "id": "TC-40",
       "title": "Testumgebung → keine produktiven Nebenwirkungen",
       "expected": "Kein echter Formularversand, kein Tracking; V2: noindex, robots, Testmodus, kein CNAME",
-      "actual": "Harness: 15 Browser-Requests an web3forms, davon 15 abgefangen/gemockt (0 erreichten das Netz); 0 GA/GTM-Versuche blockiert; 6 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8102 (lokal=true); robots-Meta {\"/\":\"noindex, nofollow, noarchive\",\"/buchen/\":\"noindex, nofollow, noarchive\"}, robots.txt Disallow:/ = true, Testmodus=true (Testleiste: Testversion V2 – nicht öffentlich. Formulare senden nichts.; robots: noindex, nofollow, noarchive), CNAME in DIST_DIR=false",
+      "actual": "Harness: 15 Browser-Requests an web3forms, davon 15 abgefangen/gemockt (0 erreichten das Netz); 0 GA/GTM-Versuche blockiert; 5 sonstige Fremd-POSTs blockiert; Ziel http://127.0.0.1:8102 (lokal=true); robots-Meta {\"/\":\"noindex, nofollow, noarchive\",\"/buchen/\":\"noindex, nofollow, noarchive\"}, robots.txt Disallow:/ = true, Testmodus=true (Testleiste: Testversion V2 – nicht öffentlich. Formulare senden nichts.; robots: noindex, nofollow, noarchive), CNAME in DIST_DIR=false",
       "status": "Pass",
       "evidence": "functional/*.json"
     }

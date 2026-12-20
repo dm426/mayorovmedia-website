@@ -3,7 +3,7 @@
     "suite": "responsive",
     "base": "http://127.0.0.1:8102",
     "label": "v2",
-    "date": "2026-12-20T11:39:18.665Z",
+    "date": "2026-12-20T12:37:35.809Z",
     "pages": 11,
     "widths": [
       320,
@@ -21,7 +21,7 @@
     "checks": 121,
     "overflow": 0,
     "withSmallTargets": 0,
-    "withOverlap": 120,
+    "withOverlap": 0,
     "errors": 0,
     "note": "Chromium-Viewport-Emulation (isMobile/hasTouch < 768 px). Kein WebKit/Firefox, keine echten Geräte."
   },
@@ -36,24 +36,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „So läuft ein Eventtag bei“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_320.jpg",
       "fullShot": null
     },
@@ -67,23 +51,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_360.jpg",
       "fullShot": null
     },
@@ -97,23 +66,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_375.jpg",
       "fullShot": null
     },
@@ -127,23 +81,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_390.jpg",
       "fullShot": "responsive/home_390_full.jpg"
     },
@@ -157,22 +96,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_414.jpg",
       "fullShot": null
     },
@@ -186,24 +111,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Ratgeber“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_768.jpg",
       "fullShot": null
     },
@@ -217,25 +126,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „So läuft ein Eventtag bei“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_1024.jpg",
       "fullShot": null
     },
@@ -249,24 +141,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_1280.jpg",
       "fullShot": null
     },
@@ -280,24 +156,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_1440.jpg",
       "fullShot": "responsive/home_1440_full.jpg"
     },
@@ -311,24 +171,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_1920.jpg",
       "fullShot": null
     },
@@ -342,24 +186,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/home_2560.jpg",
       "fullShot": null
     },
@@ -373,25 +201,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Konferenz filmen & aufzei“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_320.jpg",
       "fullShot": null
     },
@@ -405,25 +216,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Konferenz filmen & aufzei“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfotograf Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_360.jpg",
       "fullShot": null
     },
@@ -437,25 +231,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Konferenz filmen & aufzei“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfotograf Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_375.jpg",
       "fullShot": null
     },
@@ -469,25 +246,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Konferenz filmen & aufzei“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfotograf Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_390.jpg",
       "fullShot": "responsive/buchen_390_full.jpg"
     },
@@ -501,25 +261,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Konferenz filmen & aufzei“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfotograf Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_414.jpg",
       "fullShot": null
     },
@@ -533,25 +276,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Preise und Pakete“ (bei Scroll 50%)",
-        "cc verdeckt a „Referenzen & Fallbeispiel“ (bei Scroll 50%)",
-        "cc verdeckt a „Über uns“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_768.jpg",
       "fullShot": null
     },
@@ -565,25 +291,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog“ (bei Scroll 50%)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Impressum“ (bei Scroll 50%)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll 50%)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll 50%)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_1024.jpg",
       "fullShot": null
     },
@@ -597,25 +306,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog“ (bei Scroll 50%)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Impressum“ (bei Scroll 50%)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_1280.jpg",
       "fullShot": null
     },
@@ -629,25 +321,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog“ (bei Scroll 50%)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_1440.jpg",
       "fullShot": "responsive/buchen_1440_full.jpg"
     },
@@ -661,25 +336,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog“ (bei Scroll 50%)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_1920.jpg",
       "fullShot": null
     },
@@ -693,25 +351,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog“ (bei Scroll 50%)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/buchen_2560.jpg",
       "fullShot": null
     },
@@ -725,25 +366,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „Reliable, professional vi“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Video Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_320.jpg",
       "fullShot": null
     },
@@ -757,25 +381,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Reliable, professional vi“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Video Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Conference Filming & Reco“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Photographer Frankf“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_360.jpg",
       "fullShot": null
     },
@@ -789,25 +396,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Reliable, professional vi“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Video Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Conference Filming & Reco“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Photographer Frankf“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_375.jpg",
       "fullShot": null
     },
@@ -821,25 +411,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Reliable, professional vi“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Video Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Conference Filming & Reco“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Photographer Frankf“ (bei Scroll 50%)",
-        "cc verdeckt a „Corporate & Recruiting Vi“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_390.jpg",
       "fullShot": "responsive/en_booking_390_full.jpg"
     },
@@ -853,25 +426,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Reliable, professional vi“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Video Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Conference Filming & Reco“ (bei Scroll 50%)",
-        "cc verdeckt a „Event Photographer Frankf“ (bei Scroll 50%)",
-        "cc verdeckt a „Corporate & Recruiting Vi“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_414.jpg",
       "fullShot": null
     },
@@ -885,25 +441,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Prices & packages“ (bei Scroll 50%)",
-        "cc verdeckt a „References & case studies“ (bei Scroll 50%)",
-        "cc verdeckt a „About us“ (bei Scroll 50%)",
-        "cc verdeckt a „Guides“ (bei Scroll 50%)",
-        "cc verdeckt a „FAQ“ (bei Scroll 50%)",
-        "cc verdeckt a „Contact“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Guides“ (bei Scroll Ende)",
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_768.jpg",
       "fullShot": null
     },
@@ -917,25 +456,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll 50%)",
-        "cc verdeckt a „Contact“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll 50%)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll 50%)",
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_1024.jpg",
       "fullShot": null
     },
@@ -949,25 +471,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll 50%)",
-        "cc verdeckt a „Contact“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll 50%)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll 50%)",
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_1280.jpg",
       "fullShot": null
     },
@@ -981,25 +486,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll 50%)",
-        "cc verdeckt a „Contact“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll 50%)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll 50%)",
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_1440.jpg",
       "fullShot": "responsive/en_booking_1440_full.jpg"
     },
@@ -1013,25 +501,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll 50%)",
-        "cc verdeckt a „Contact“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll 50%)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll 50%)",
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_1920.jpg",
       "fullShot": null
     },
@@ -1045,25 +516,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll 50%)",
-        "cc verdeckt a „Contact“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll 50%)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll 50%)",
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_booking_2560.jpg",
       "fullShot": null
     },
@@ -1077,13 +531,7 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 465,
-          "top": 435
-        }
-      ],
+      "fixedBottom": [],
       "overlap": [],
       "shot": "responsive/es_reservar_320.jpg",
       "fullShot": null
@@ -1098,25 +546,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Contacto“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „Producción de vídeo fiabl“ (bei Scroll 50%)",
-        "cc verdeckt a „Vídeo de eventos en Fránc“ (bei Scroll 50%)",
-        "cc verdeckt a „Contacto“ (bei Scroll Ende)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_360.jpg",
       "fullShot": null
     },
@@ -1130,25 +561,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „Producción de vídeo fiabl“ (bei Scroll 50%)",
-        "cc verdeckt a „Vídeo de eventos en Fránc“ (bei Scroll 50%)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacidad (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Ajustes de cookies“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_375.jpg",
       "fullShot": null
     },
@@ -1162,25 +576,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Producción de vídeo fiabl“ (bei Scroll 50%)",
-        "cc verdeckt a „Vídeo de eventos en Fránc“ (bei Scroll 50%)",
-        "cc verdeckt a „Grabación de conferencias“ (bei Scroll 50%)",
-        "cc verdeckt a „Fotógrafo de eventos en F“ (bei Scroll 50%)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacidad (DE)“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_390.jpg",
       "fullShot": "responsive/es_reservar_390_full.jpg"
     },
@@ -1194,25 +591,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Producción de vídeo fiabl“ (bei Scroll 50%)",
-        "cc verdeckt a „Vídeo de eventos en Fránc“ (bei Scroll 50%)",
-        "cc verdeckt a „Grabación de conferencias“ (bei Scroll 50%)",
-        "cc verdeckt a „Fotógrafo de eventos en F“ (bei Scroll 50%)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacidad (DE)“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_414.jpg",
       "fullShot": null
     },
@@ -1226,25 +606,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Vídeo corporativo y de re“ (bei Scroll 50%)",
-        "cc verdeckt a „Precios y paquetes“ (bei Scroll 50%)",
-        "cc verdeckt a „Referencias y casos práct“ (bei Scroll 50%)",
-        "cc verdeckt a „Sobre nosotros“ (bei Scroll 50%)",
-        "cc verdeckt a „Guías“ (bei Scroll 50%)",
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Guías“ (bei Scroll Ende)",
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_768.jpg",
       "fullShot": null
     },
@@ -1258,25 +621,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Vídeo corporativo y de re“ (bei Scroll 50%)",
-        "cc verdeckt a „Guías“ (bei Scroll 50%)",
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll 50%)",
-        "cc verdeckt a „Contacto“ (bei Scroll 50%)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacidad (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Ajustes de cookies“ (bei Scroll 50%)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_1024.jpg",
       "fullShot": null
     },
@@ -1290,25 +636,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll 50%)",
-        "cc verdeckt a „Contacto“ (bei Scroll 50%)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacidad (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Ajustes de cookies“ (bei Scroll 50%)",
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll Ende)",
-        "cc verdeckt a „Contacto“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_1280.jpg",
       "fullShot": null
     },
@@ -1322,25 +651,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll 50%)",
-        "cc verdeckt a „Contacto“ (bei Scroll 50%)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacidad (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Ajustes de cookies“ (bei Scroll 50%)",
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll Ende)",
-        "cc verdeckt a „Contacto“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_1440.jpg",
       "fullShot": "responsive/es_reservar_1440_full.jpg"
     },
@@ -1354,25 +666,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll 50%)",
-        "cc verdeckt a „Contacto“ (bei Scroll 50%)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacidad (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Ajustes de cookies“ (bei Scroll 50%)",
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll Ende)",
-        "cc verdeckt a „Contacto“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_1920.jpg",
       "fullShot": null
     },
@@ -1386,25 +681,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll 50%)",
-        "cc verdeckt a „Contacto“ (bei Scroll 50%)",
-        "cc verdeckt a „Solicitar proyecto“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (en alemán)“ (bei Scroll 50%)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll 50%)",
-        "cc verdeckt a „Aviso legal (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Privacidad (DE)“ (bei Scroll 50%)",
-        "cc verdeckt a „Ajustes de cookies“ (bei Scroll 50%)",
-        "cc verdeckt a „Preguntas frecuentes“ (bei Scroll Ende)",
-        "cc verdeckt a „Contacto“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/es_reservar_2560.jpg",
       "fullShot": null
     },
@@ -1418,25 +696,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Brand USA in d“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_320.jpg",
       "fullShot": null
     },
@@ -1450,25 +711,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Brand USA in d“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_360.jpg",
       "fullShot": null
     },
@@ -1482,25 +726,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_375.jpg",
       "fullShot": null
     },
@@ -1514,25 +741,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Brand USA in d“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_390.jpg",
       "fullShot": "responsive/eventfilm_frankfurt_390_full.jpg"
     },
@@ -1546,24 +756,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_414.jpg",
       "fullShot": null
     },
@@ -1577,25 +771,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Fallbeispiel „Eventfilm a“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_768.jpg",
       "fullShot": null
     },
@@ -1609,25 +786,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Hoteleröffnung“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Brand USA in d“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_1024.jpg",
       "fullShot": null
     },
@@ -1641,25 +801,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Hoteleröffnung“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Brand USA in d“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_1280.jpg",
       "fullShot": null
     },
@@ -1673,25 +816,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Hoteleröffnung“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Brand USA in d“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_1440.jpg",
       "fullShot": "responsive/eventfilm_frankfurt_1440_full.jpg"
     },
@@ -1705,25 +831,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Hoteleröffnung“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Brand USA in d“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_1920.jpg",
       "fullShot": null
     },
@@ -1737,25 +846,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Eventfilm: Hoteleröffnung“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Brand USA in d“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm: Pokalfinale im“ (bei Scroll 50%)",
-        "cc verdeckt button „Eventfilm-Showreel – Mayo“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfilm_frankfurt_2560.jpg",
       "fullShot": null
     },
@@ -1769,24 +861,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_320.jpg",
       "fullShot": null
     },
@@ -1800,24 +876,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_360.jpg",
       "fullShot": null
     },
@@ -1831,24 +891,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_375.jpg",
       "fullShot": null
     },
@@ -1862,24 +906,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_390.jpg",
       "fullShot": "responsive/eventfotograf_frankfurt_390_full.jpg"
     },
@@ -1893,23 +921,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_414.jpg",
       "fullShot": null
     },
@@ -1923,25 +936,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Hinter den Kulissen: Even“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_768.jpg",
       "fullShot": null
     },
@@ -1960,25 +956,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 752
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_1024.jpg",
       "fullShot": null
     },
@@ -1997,25 +977,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 892
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_1280.jpg",
       "fullShot": null
     },
@@ -2034,25 +998,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_1440.jpg",
       "fullShot": "responsive/eventfotograf_frankfurt_1440_full.jpg"
     },
@@ -2071,25 +1019,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_1920.jpg",
       "fullShot": null
     },
@@ -2108,25 +1040,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/eventfotograf_frankfurt_2560.jpg",
       "fullShot": null
     },
@@ -2140,25 +1056,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Ratgeber „Was kostet ein “ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_320.jpg",
       "fullShot": null
     },
@@ -2172,25 +1071,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_360.jpg",
       "fullShot": null
     },
@@ -2204,25 +1086,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_375.jpg",
       "fullShot": null
     },
@@ -2236,25 +1101,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_390.jpg",
       "fullShot": "responsive/konferenz_video_frankfurt_390_full.jpg"
     },
@@ -2268,24 +1116,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt button „Kongressfilm: ESCRS Congr“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_414.jpg",
       "fullShot": null
     },
@@ -2299,25 +1131,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt button „Kongressfilm: ESCRS Congr“ (bei Scroll 50%)",
-        "cc verdeckt button „Konferenzfilm: GITC – Gul“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_768.jpg",
       "fullShot": null
     },
@@ -2336,25 +1151,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 752
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt a „Ratgeber „Was kostet ein “ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_1024.jpg",
       "fullShot": null
     },
@@ -2373,25 +1172,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 892
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_1280.jpg",
       "fullShot": null
     },
@@ -2410,25 +1193,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_1440.jpg",
       "fullShot": "responsive/konferenz_video_frankfurt_1440_full.jpg"
     },
@@ -2447,25 +1214,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_1920.jpg",
       "fullShot": null
     },
@@ -2484,25 +1235,9 @@
           "sel": ".page-side",
           "h": 461,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Konferenzfilm: SER Summit“ (bei Scroll 50%)",
-        "cc verdeckt button „Same-Day-Eventfilm: Inves“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/konferenz_video_frankfurt_2560.jpg",
       "fullShot": null
     },
@@ -2516,25 +1251,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Geiger – “ (bei Scroll 50%)",
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_320.jpg",
       "fullShot": null
     },
@@ -2548,25 +1266,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_360.jpg",
       "fullShot": null
     },
@@ -2580,25 +1281,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_375.jpg",
       "fullShot": null
     },
@@ -2612,25 +1296,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: GEW – Gewerksc“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_390.jpg",
       "fullShot": "responsive/imagefilm_frankfurt_390_full.jpg"
     },
@@ -2644,25 +1311,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: GEW – Gewerksc“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_414.jpg",
       "fullShot": null
     },
@@ -2676,25 +1326,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: GEW – Gewerksc“ (bei Scroll 50%)",
-        "cc verdeckt button „Recruitingfilm: Thinkport“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_768.jpg",
       "fullShot": null
     },
@@ -2713,25 +1346,9 @@
           "sel": ".page-side",
           "h": 281,
           "top": 752
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Geiger – “ (bei Scroll 50%)",
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: GEW – Gewerksc“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_1024.jpg",
       "fullShot": null
     },
@@ -2750,25 +1367,9 @@
           "sel": ".page-side",
           "h": 281,
           "top": 892
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Geiger – “ (bei Scroll 50%)",
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: GEW – Gewerksc“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_1280.jpg",
       "fullShot": null
     },
@@ -2787,25 +1388,9 @@
           "sel": ".page-side",
           "h": 281,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Geiger – “ (bei Scroll 50%)",
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: GEW – Gewerksc“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_1440.jpg",
       "fullShot": "responsive/imagefilm_frankfurt_1440_full.jpg"
     },
@@ -2824,25 +1409,9 @@
           "sel": ".page-side",
           "h": 281,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Geiger – “ (bei Scroll 50%)",
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: GEW – Gewerksc“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_1920.jpg",
       "fullShot": null
     },
@@ -2861,25 +1430,9 @@
           "sel": ".page-side",
           "h": 281,
           "top": 899
-        },
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
         }
       ],
-      "overlap": [
-        "cc verdeckt button „Recruitingfilm: Geiger – “ (bei Scroll 50%)",
-        "cc verdeckt button „Recruitingfilm: Pflegefac“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: Capcora (1:01)“ (bei Scroll 50%)",
-        "cc verdeckt button „Imagefilm: GEW – Gewerksc“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)"
-      ],
+      "overlap": [],
       "shot": "responsive/imagefilm_frankfurt_2560.jpg",
       "fullShot": null
     },
@@ -2893,24 +1446,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_320.jpg",
       "fullShot": null
     },
@@ -2924,24 +1461,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_360.jpg",
       "fullShot": null
     },
@@ -2955,24 +1476,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_375.jpg",
       "fullShot": null
     },
@@ -2986,23 +1491,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_390.jpg",
       "fullShot": "responsive/projekte_390_full.jpg"
     },
@@ -3016,22 +1506,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_414.jpg",
       "fullShot": null
     },
@@ -3045,25 +1521,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll 50%)",
-        "cc verdeckt a „Preise und Pakete“ (bei Scroll 50%)",
-        "cc verdeckt a „Referenzen & Fallbeispiel“ (bei Scroll 50%)",
-        "cc verdeckt a „Über uns“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_768.jpg",
       "fullShot": null
     },
@@ -3077,25 +1536,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „06Schnitt am selben TagEv“ (bei Scroll 50%)",
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Gutes Handwerk statt Küns“ (bei Scroll 50%)",
-        "cc verdeckt a „Eventfilm Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Preise und Pakete“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_1024.jpg",
       "fullShot": null
     },
@@ -3109,25 +1551,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „06Schnitt am selben TagEv“ (bei Scroll 50%)",
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_1280.jpg",
       "fullShot": null
     },
@@ -3141,25 +1566,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „06Schnitt am selben TagEv“ (bei Scroll 50%)",
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_1440.jpg",
       "fullShot": "responsive/projekte_1440_full.jpg"
     },
@@ -3173,25 +1581,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „06Schnitt am selben TagEv“ (bei Scroll 50%)",
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_1920.jpg",
       "fullShot": null
     },
@@ -3205,25 +1596,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „06Schnitt am selben TagEv“ (bei Scroll 50%)",
-        "cc verdeckt a „07Konferenz & Aufzeichnun“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/projekte_2560.jpg",
       "fullShot": null
     },
@@ -3237,25 +1611,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 444,
-          "top": 456
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Eventfotograf Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_320.jpg",
       "fullShot": null
     },
@@ -3269,25 +1626,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Eventfotograf Frankfurt“ (bei Scroll 50%)",
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_360.jpg",
       "fullShot": null
     },
@@ -3301,25 +1641,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_375.jpg",
       "fullShot": null
     },
@@ -3333,25 +1656,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_390.jpg",
       "fullShot": "responsive/faq_390_full.jpg"
     },
@@ -3365,25 +1671,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_414.jpg",
       "fullShot": null
     },
@@ -3397,25 +1686,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll 50%)",
-        "cc verdeckt a „Kontakt“ (bei Scroll 50%)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll 50%)",
-        "cc verdeckt a „Ratgeber“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_768.jpg",
       "fullShot": null
     },
@@ -3429,25 +1701,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_1024.jpg",
       "fullShot": null
     },
@@ -3461,25 +1716,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_1280.jpg",
       "fullShot": null
     },
@@ -3493,25 +1731,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_1440.jpg",
       "fullShot": "responsive/faq_1440_full.jpg"
     },
@@ -3525,25 +1746,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_1920.jpg",
       "fullShot": null
     },
@@ -3557,25 +1761,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Imagefilm & Recruitingvid“ (bei Scroll 50%)",
-        "cc verdeckt a „Videograf in Frankfurt“ (bei Scroll Ende)",
-        "cc verdeckt a „Eventfilm im Rhein-Main-G“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog“ (bei Scroll Ende)",
-        "cc verdeckt a „Häufige Fragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Kontakt“ (bei Scroll Ende)",
-        "cc verdeckt a „Projekt anfragen“ (bei Scroll Ende)",
-        "cc verdeckt a „Impressum“ (bei Scroll Ende)",
-        "cc verdeckt a „Datenschutz“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie-Einstellungen“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/faq_2560.jpg",
       "fullShot": null
     },
@@ -3589,23 +1776,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_320.jpg",
       "fullShot": null
     },
@@ -3619,23 +1791,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 423,
-          "top": 477
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_360.jpg",
       "fullShot": null
     },
@@ -3649,22 +1806,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_375.jpg",
       "fullShot": null
     },
@@ -3678,22 +1821,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_390.jpg",
       "fullShot": "responsive/en_390_full.jpg"
     },
@@ -3707,22 +1836,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 402,
-          "top": 498
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Request a project“ (bei Scroll 50%)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „+49 176 2266 2285“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_414.jpg",
       "fullShot": null
     },
@@ -3736,24 +1851,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 266,
-          "top": 634
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „Guides“ (bei Scroll Ende)",
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „dm@mayorovmedia.com“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_768.jpg",
       "fullShot": null
     },
@@ -3767,22 +1866,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_1024.jpg",
       "fullShot": null
     },
@@ -3796,22 +1881,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_1280.jpg",
       "fullShot": null
     },
@@ -3825,22 +1896,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_1440.jpg",
       "fullShot": "responsive/en_1440_full.jpg"
     },
@@ -3854,22 +1911,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_1920.jpg",
       "fullShot": null
     },
@@ -3883,22 +1926,8 @@
       "offenders": [],
       "smallTargets": [],
       "smallCount": 0,
-      "fixedBottom": [
-        {
-          "sel": ".cc",
-          "h": 245,
-          "top": 655
-        }
-      ],
-      "overlap": [
-        "cc verdeckt a „FAQ“ (bei Scroll Ende)",
-        "cc verdeckt a „Contact“ (bei Scroll Ende)",
-        "cc verdeckt a „Request a project“ (bei Scroll Ende)",
-        "cc verdeckt a „Blog (German)“ (bei Scroll Ende)",
-        "cc verdeckt a „Legal notice (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Privacy (DE)“ (bei Scroll Ende)",
-        "cc verdeckt a „Cookie settings“ (bei Scroll Ende)"
-      ],
+      "fixedBottom": [],
+      "overlap": [],
       "shot": "responsive/en_2560.jpg",
       "fullShot": null
     }

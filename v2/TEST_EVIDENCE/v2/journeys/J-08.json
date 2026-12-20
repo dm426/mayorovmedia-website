@@ -8,7 +8,7 @@
   "clicks": 11,
   "inputs": 7,
   "keys": 0,
-  "seconds": 10,
+  "seconds": 8,
   "sent": 1,
   "checks": {
     "englisch": true,
@@ -27,7 +27,7 @@
     "Haken consent"
   ],
   "payloadExcerpt": {
-    "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-WHAL) [TEST]",
+    "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-L70A) [TEST]",
     "Leistung": "Eventfilm [eventfilm]",
     "Paket": "Halbtag [4h], 4 Std. Drehzeit",
     "Zusatzleistungen": "–",

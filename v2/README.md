@@ -3,6 +3,17 @@
 V2 ist die neue Version der Website von Mayorov Media. Sie ist eine **Testversion** und **nicht live**.
 Die echte Website (V1) liegt unverändert im Ordner `docs/` und wird weiterhin von dort veröffentlicht.
 
+
+## Test-URL (privat)
+
+Die komplette Testversion ist als **private Vorschau** abgelegt:
+https://claude.ai/artifact/7SDaA43Ux2FjQptA5yx7AB
+
+- Nur für den Inhaber sichtbar (nicht öffentlich, nicht indexierbar, zusätzlich `noindex` und gelber Testbalken).
+- Formulare laufen im Testmodus: Es wird nichts versendet.
+- Vimeo-Videos spielen in dieser Vorschau nicht ab (fremder Videodienst, in der Vorschau gesperrt). Die eigenen Vorschauclips laufen.
+- Alternativ lokal: `cd v2/dist && python3 -m http.server 8102`, dann http://127.0.0.1:8102 öffnen.
+
 ## Was liegt wo?
 
 | Ordner/Datei | Inhalt |

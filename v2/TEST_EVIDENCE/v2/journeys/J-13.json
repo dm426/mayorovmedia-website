@@ -3,18 +3,38 @@
   "title": "Nur Smartphone (iPhone 13, Emulation)",
   "entry": "/",
   "goal": "Kompakt per Handy anfragen",
-  "status": "Blocked",
-  "interactions": 0,
-  "clicks": 0,
-  "inputs": 0,
+  "status": "Pass",
+  "interactions": 16,
+  "clicks": 9,
+  "inputs": 7,
   "keys": 0,
-  "seconds": 30,
-  "sent": 0,
-  "checks": {},
+  "seconds": 9,
+  "sent": 1,
+  "checks": {
+    "keinOverflow": true,
+    "bestaetigt": true
+  },
   "notes": "",
-  "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.",
+  "error": null,
   "jsErrors": [],
-  "steps": [],
-  "payloadExcerpt": null,
+  "steps": [
+    "Link Passendes Paket finden",
+    "Klick a[href*=\"paket=2h\"]",
+    "Auswahl ev_area=rm",
+    "Haken consent"
+  ],
+  "payloadExcerpt": {
+    "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-4YRC) [TEST]",
+    "Leistung": "Eventfilm [eventfilm]",
+    "Paket": "Kompakt [2h], 2 Std. Drehzeit",
+    "Zusatzleistungen": "–",
+    "Summe netto laut Formular": "890 EUR",
+    "Summe brutto laut Formular": "1059.10 EUR (inkl. 19 % MwSt.)",
+    "Offene Kostenpunkte": "–",
+    "Datum": "2027-01-09",
+    "Zeit": "–",
+    "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt",
+    "Sprache": "de"
+  },
   "screenshot": "journeys/J-13.jpg"
 }

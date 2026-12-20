@@ -2,13 +2,12 @@
   "meta": {
     "base": "http://127.0.0.1:8102",
     "label": "v2",
-    "date": "2026-12-20T11:59:49.401Z",
+    "date": "2026-12-20T12:40:23.321Z",
     "env": "Chromium (Playwright), Testmodus – Übermittlungen abgefangen"
   },
   "summary": {
-    "Pass": 11,
-    "Fail": 3,
-    "Blocked": 2
+    "Pass": 15,
+    "Partial": 1
   },
   "results": [
     {
@@ -21,7 +20,7 @@
       "clicks": 9,
       "inputs": 9,
       "keys": 0,
-      "seconds": 9,
+      "seconds": 8,
       "sent": 1,
       "checks": {
         "startStep2": true,
@@ -40,7 +39,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-XHEX) [TEST]",
+        "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-OYFE) [TEST]",
         "Leistung": "Eventfilm [eventfilm]",
         "Paket": "Kompakt [2h], 2 Std. Drehzeit",
         "Zusatzleistungen": "–",
@@ -59,12 +58,12 @@
       "title": "Ganztägiges Event",
       "entry": "/",
       "goal": "Ganztag (8 Std.) anfragen",
-      "status": "Fail",
+      "status": "Pass",
       "interactions": 17,
       "clicks": 8,
       "inputs": 9,
       "keys": 0,
-      "seconds": 8,
+      "seconds": 7,
       "sent": 1,
       "checks": {
         "hinweisLaenger": true,
@@ -73,16 +72,14 @@
       },
       "notes": "Dauerhinweis: „Dauer des Events: 11 Std. Ihr Event dauert länger als die 8 Std. Drehzeit des Pakets. Ob wir die ganze Zeit oder ausgewählte Programmpunkte filmen, klären wir mit Ihnen; Mehrstunden auf Anfrage.“",
       "error": null,
-      "jsErrors": [
-        "InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled"
-      ],
+      "jsErrors": [],
       "steps": [
         "Klick a[href*=\"paket=8h\"]",
         "Auswahl ev_area=rm",
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-OWG7) [TEST]",
+        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-TYRL) [TEST]",
         "Leistung": "Eventfilm [eventfilm]",
         "Paket": "Ganztag [8h], 8 Std. Drehzeit",
         "Zusatzleistungen": "–",
@@ -106,7 +103,7 @@
       "clicks": 8,
       "inputs": 9,
       "keys": 0,
-      "seconds": 8,
+      "seconds": 7,
       "sent": 1,
       "checks": {
         "vorauswahlFoto": true,
@@ -124,7 +121,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfotografie (MM-261220-NXD1) [TEST]",
+        "subject": "Projektanfrage: Eventfotografie (MM-261220-MEPG) [TEST]",
         "Leistung": "Eventfotografie [fotografie]",
         "Paket": "–",
         "Zusatzleistungen": "–",
@@ -148,7 +145,7 @@
       "clicks": 11,
       "inputs": 7,
       "keys": 0,
-      "seconds": 9,
+      "seconds": 8,
       "sent": 1,
       "checks": {
         "netto1890": true,
@@ -166,7 +163,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Foto + Video – Halbtag (MM-261220-8TRB) [TEST]",
+        "subject": "Projektanfrage: Foto + Video – Halbtag (MM-261220-IZLM) [TEST]",
         "Leistung": "Foto + Video [fotovideo]",
         "Paket": "Halbtag [4h], 4 Std. Drehzeit",
         "Zusatzleistungen": " (40 Fotos im Paket enthalten)",
@@ -190,7 +187,7 @@
       "clicks": 12,
       "inputs": 11,
       "keys": 0,
-      "seconds": 12,
+      "seconds": 10,
       "sent": 1,
       "checks": {
         "eventartVorbelegt": true,
@@ -211,7 +208,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Konferenzaufzeichnung (MM-261220-RISU) [TEST]",
+        "subject": "Projektanfrage: Konferenzaufzeichnung (MM-261220-2UZ9) [TEST]",
         "Leistung": "Konferenzaufzeichnung [konferenz]",
         "Paket": "–",
         "Zusatzleistungen": "Livestream [livestream]",
@@ -235,7 +232,7 @@
       "clicks": 9,
       "inputs": 8,
       "keys": 0,
-      "seconds": 8,
+      "seconds": 7,
       "sent": 1,
       "checks": {
         "keinEintagesPreis": true,
@@ -252,7 +249,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-QRNL) [TEST]",
+        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-OLKL) [TEST]",
         "Leistung": "Eventfilm [eventfilm]",
         "Paket": "Ganztag [8h], 8 Std. Drehzeit",
         "Zusatzleistungen": "–",
@@ -293,7 +290,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-712U) [TEST]",
+        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-YF09) [TEST]",
         "Leistung": "Eventfilm [eventfilm]",
         "Paket": "Halbtag [4h], 4 Std. Drehzeit",
         "Zusatzleistungen": "–",
@@ -317,7 +314,7 @@
       "clicks": 11,
       "inputs": 7,
       "keys": 0,
-      "seconds": 10,
+      "seconds": 8,
       "sent": 1,
       "checks": {
         "englisch": true,
@@ -336,7 +333,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-WHAL) [TEST]",
+        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-L70A) [TEST]",
         "Leistung": "Eventfilm [eventfilm]",
         "Paket": "Halbtag [4h], 4 Std. Drehzeit",
         "Zusatzleistungen": "–",
@@ -355,12 +352,12 @@
       "title": "Spanischsprachiger Kunde",
       "entry": "/es/",
       "goal": "Solicitud día completo en español",
-      "status": "Fail",
+      "status": "Pass",
       "interactions": 19,
       "clicks": 12,
       "inputs": 7,
       "keys": 0,
-      "seconds": 10,
+      "seconds": 9,
       "sent": 1,
       "checks": {
         "spanisch": true,
@@ -369,9 +366,7 @@
       },
       "notes": "Gracias: hemos recibido su solicitud.",
       "error": null,
-      "jsErrors": [
-        "InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled"
-      ],
+      "jsErrors": [],
       "steps": [
         "Klick .top a[data-cta=\"nav\"]",
         "Auswahl service=eventfilm",
@@ -381,7 +376,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-8G9J) [TEST]",
+        "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-MSV8) [TEST]",
         "Leistung": "Eventfilm [eventfilm]",
         "Paket": "Ganztag [8h], 8 Std. Drehzeit",
         "Zusatzleistungen": "40 bearbeitete Fotos [photos]",
@@ -421,7 +416,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-144Y) [TEST]",
+        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-7INW) [TEST]",
         "Leistung": "Eventfilm [eventfilm]",
         "Paket": "Halbtag [4h], 4 Std. Drehzeit",
         "Zusatzleistungen": "–",
@@ -445,7 +440,7 @@
       "clicks": 8,
       "inputs": 9,
       "keys": 0,
-      "seconds": 8,
+      "seconds": 7,
       "sent": 1,
       "checks": {
         "vorauswahl": true,
@@ -462,7 +457,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Imagefilm / Recruitingvideo (MM-261220-GOHZ) [TEST]",
+        "subject": "Projektanfrage: Imagefilm / Recruitingvideo (MM-261220-ENKQ) [TEST]",
         "Leistung": "Imagefilm / Recruitingvideo [imagefilm]",
         "Paket": "–",
         "Zusatzleistungen": "–",
@@ -486,7 +481,7 @@
       "clicks": 4,
       "inputs": 0,
       "keys": 0,
-      "seconds": 2,
+      "seconds": 1,
       "sent": 0,
       "checks": {
         "nettoUndBrutto": true,
@@ -510,19 +505,39 @@
       "title": "Nur Smartphone (iPhone 13, Emulation)",
       "entry": "/",
       "goal": "Kompakt per Handy anfragen",
-      "status": "Blocked",
-      "interactions": 0,
-      "clicks": 0,
-      "inputs": 0,
+      "status": "Pass",
+      "interactions": 16,
+      "clicks": 9,
+      "inputs": 7,
       "keys": 0,
-      "seconds": 30,
-      "sent": 0,
-      "checks": {},
+      "seconds": 9,
+      "sent": 1,
+      "checks": {
+        "keinOverflow": true,
+        "bestaetigt": true
+      },
       "notes": "",
-      "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.",
+      "error": null,
       "jsErrors": [],
-      "steps": [],
-      "payloadExcerpt": null,
+      "steps": [
+        "Link Passendes Paket finden",
+        "Klick a[href*=\"paket=2h\"]",
+        "Auswahl ev_area=rm",
+        "Haken consent"
+      ],
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-4YRC) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Kompakt [2h], 2 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "890 EUR",
+        "Summe brutto laut Formular": "1059.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-01-09",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt",
+        "Sprache": "de"
+      },
       "screenshot": "journeys/J-13.jpg"
     },
     {
@@ -530,23 +545,35 @@
       "title": "Nur Tastatur",
       "entry": "/buchen/",
       "goal": "Komplette Anfrage ohne Maus",
-      "status": "Fail",
-      "interactions": 520,
+      "status": "Pass",
+      "interactions": 89,
       "clicks": 0,
       "inputs": 7,
-      "keys": 513,
-      "seconds": 9,
-      "sent": 0,
+      "keys": 82,
+      "seconds": 5,
+      "sent": 1,
       "checks": {
-        "gesendet": false,
-        "paket4h": false,
-        "fokusAufBestaetigung": false
+        "gesendet": true,
+        "paket4h": true,
+        "fokusAufBestaetigung": true
       },
       "notes": "",
       "error": null,
       "jsErrors": [],
       "steps": [],
-      "payloadExcerpt": null,
+      "payloadExcerpt": {
+        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-62L3) [TEST]",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "1490 EUR",
+        "Summe brutto laut Formular": "1773.10 EUR (inkl. 19 % MwSt.)",
+        "Offene Kostenpunkte": "–",
+        "Datum": "2027-01-22",
+        "Zeit": "–",
+        "Einsatzort": "Frankfurt / Rhein-Main · Frankfurt",
+        "Sprache": "de"
+      },
       "screenshot": "journeys/J-14.jpg"
     },
     {
@@ -554,16 +581,23 @@
       "title": "Screenreader (strukturell)",
       "entry": "/buchen/",
       "goal": "Ansagen/Namen/Fehler zugänglich",
-      "status": "Blocked",
+      "status": "Partial",
       "interactions": 3,
       "clicks": 3,
       "inputs": 0,
       "keys": 0,
       "seconds": 1,
       "sent": 0,
-      "checks": {},
-      "notes": "",
-      "error": "TypeError: Cannot read properties of undefined (reading 'snapshot')",
+      "checks": {
+        "fehlerZusammenfassungFokussiert": true,
+        "fehlerLinks": true,
+        "schrittUeberschriftFokussiert": true,
+        "fortschrittAriaCurrent": true,
+        "gruppenLegende": true,
+        "alleBedienelementeBenannt": true
+      },
+      "notes": "Schrittansage: „Schritt 2 von 6: Umfang“; Fehlerbox role=alert, aria-live vorhanden=true; unbenannt: keine. Ein Test mit echtem Screenreader (NVDA/VoiceOver) wurde NICHT durchgeführt.",
+      "error": null,
       "jsErrors": [],
       "steps": [
         "Auswahl service=eventfilm"
@@ -597,7 +631,7 @@
         "Haken consent"
       ],
       "payloadExcerpt": {
-        "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-RJPR) [TEST]",
+        "subject": "Projektanfrage: Eventfilm – Kompakt (MM-261220-L12J) [TEST]",
         "Leistung": "Eventfilm [eventfilm]",
         "Paket": "Kompakt [2h], 2 Std. Drehzeit",
         "Zusatzleistungen": "–",

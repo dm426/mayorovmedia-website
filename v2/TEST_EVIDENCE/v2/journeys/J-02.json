@@ -3,12 +3,12 @@
   "title": "Ganztägiges Event",
   "entry": "/",
   "goal": "Ganztag (8 Std.) anfragen",
-  "status": "Fail",
+  "status": "Pass",
   "interactions": 17,
   "clicks": 8,
   "inputs": 9,
   "keys": 0,
-  "seconds": 8,
+  "seconds": 7,
   "sent": 1,
   "checks": {
     "hinweisLaenger": true,
@@ -17,16 +17,14 @@
   },
   "notes": "Dauerhinweis: „Dauer des Events: 11 Std. Ihr Event dauert länger als die 8 Std. Drehzeit des Pakets. Ob wir die ganze Zeit oder ausgewählte Programmpunkte filmen, klären wir mit Ihnen; Mehrstunden auf Anfrage.“",
   "error": null,
-  "jsErrors": [
-    "InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled"
-  ],
+  "jsErrors": [],
   "steps": [
     "Klick a[href*=\"paket=8h\"]",
     "Auswahl ev_area=rm",
     "Haken consent"
   ],
   "payloadExcerpt": {
-    "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-OWG7) [TEST]",
+    "subject": "Projektanfrage: Eventfilm – Ganztag (MM-261220-TYRL) [TEST]",
     "Leistung": "Eventfilm [eventfilm]",
     "Paket": "Ganztag [8h], 8 Std. Drehzeit",
     "Zusatzleistungen": "–",

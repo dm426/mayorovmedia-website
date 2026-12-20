@@ -4,7 +4,7 @@
     "mode": "full",
     "base": "http://127.0.0.1:8102",
     "label": "v2",
-    "date": "2026-12-20T11:58:21.006Z",
+    "date": "2026-12-20T12:32:02.689Z",
     "pages": 105,
     "sitemapUrls": 79,
     "robots": "ok",
@@ -1196,8 +1196,11 @@
             "AdministrativeArea",
             "Person",
             "Offer",
+            "UnitPriceSpecification",
             "Offer",
+            "UnitPriceSpecification",
             "Offer",
+            "UnitPriceSpecification",
             "WebSite"
           ]
         }
@@ -1406,8 +1409,11 @@
             "AdministrativeArea",
             "Person",
             "Offer",
+            "UnitPriceSpecification",
             "Offer",
+            "UnitPriceSpecification",
             "Offer",
+            "UnitPriceSpecification",
             "WebSite"
           ]
         }
@@ -1616,8 +1622,11 @@
             "AdministrativeArea",
             "Person",
             "Offer",
+            "UnitPriceSpecification",
             "Offer",
+            "UnitPriceSpecification",
             "Offer",
+            "UnitPriceSpecification",
             "WebSite"
           ]
         }

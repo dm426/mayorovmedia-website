@@ -7,27 +7,23 @@
   "blockedOther": [
     {
       "method": "POST",
-      "url": "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.18215949383075136:1797765018:NKJmus2skDrB46r62jUkMoDSSK6SaV7nGUR4McxyMSU/a6ce78f4282d7112"
+      "url": "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.5479406114398983:1797768639:Ng1jquQo3X4QztPuztd8mjNJFnZtqo-GutoPOLJycXc/a6ceaa548de8e06b"
     },
     {
       "method": "POST",
-      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1834383514:1797765013:TuGtKR5Rhu8oKcHfa25KFscVcbk-0odtwLq5-of5ukQ/a6ce78f5adcf48f1/ClpY_-MUMsF9KmpcLQpeWP9gF_DhaA31NM3Hzk1l9_BGF3LP6cPYR2a2W3QMzLPyRsP0Lh9UyxxA4lhBldNqUX8q2m0Fvi00u4rKCZdzTxyFHGMfX034O9IXqCVfc9I8Kw"
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/158205901:1797768633:U9yoMoi-vSRf3yk2eHLXMHahGX_tNkQBKJMl20X6Jfc/a6ceaa565de83e81/CuIjHSJboxNNS_Et2PNzxdEQ_JK8vXuN-BcwDEbqiQxn1_3EjR4GlCDDpGT6eNLHlQW609ThyH4pb-RE00hOwJRQr9lBT5jn6w_LLYcv_vo2bAUgZgPkBl265ToYWUfsOw"
     },
     {
       "method": "POST",
-      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1834383514:1797765013:TuGtKR5Rhu8oKcHfa25KFscVcbk-0odtwLq5-of5ukQ/a6ce78f5adcf48f1/ClpY_-MUMsF9KmpcLQpeWP9gF_DhaA31NM3Hzk1l9_BGF3LP6cPYR2a2W3QMzLPyRsP0Lh9UyxxA4lhBldNqUX8q2m0Fvi00u4rKCZdzTxyFHGMfX034O9IXqCVfc9I8Kw"
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/158205901:1797768633:U9yoMoi-vSRf3yk2eHLXMHahGX_tNkQBKJMl20X6Jfc/a6ceaa565de83e81/CuIjHSJboxNNS_Et2PNzxdEQ_JK8vXuN-BcwDEbqiQxn1_3EjR4GlCDDpGT6eNLHlQW609ThyH4pb-RE00hOwJRQr9lBT5jn6w_LLYcv_vo2bAUgZgPkBl265ToYWUfsOw"
     },
     {
       "method": "POST",
-      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1834383514:1797765013:TuGtKR5Rhu8oKcHfa25KFscVcbk-0odtwLq5-of5ukQ/a6ce78f5adcf48f1/ClpY_-MUMsF9KmpcLQpeWP9gF_DhaA31NM3Hzk1l9_BGF3LP6cPYR2a2W3QMzLPyRsP0Lh9UyxxA4lhBldNqUX8q2m0Fvi00u4rKCZdzTxyFHGMfX034O9IXqCVfc9I8Kw"
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/158205901:1797768633:U9yoMoi-vSRf3yk2eHLXMHahGX_tNkQBKJMl20X6Jfc/a6ceaa565de83e81/CuIjHSJboxNNS_Et2PNzxdEQ_JK8vXuN-BcwDEbqiQxn1_3EjR4GlCDDpGT6eNLHlQW609ThyH4pb-RE00hOwJRQr9lBT5jn6w_LLYcv_vo2bAUgZgPkBl265ToYWUfsOw"
     },
     {
       "method": "POST",
-      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/eb/1834383514:1797765013:TuGtKR5Rhu8oKcHfa25KFscVcbk-0odtwLq5-of5ukQ/a6ce78f5adcf48f1/chl_api_ni"
-    },
-    {
-      "method": "POST",
-      "url": "https://player.vimeo.com/video/1053796329?dnt=1&autoplay=1&ts_client_error=300010"
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/eb/158205901:1797768633:U9yoMoi-vSRf3yk2eHLXMHahGX_tNkQBKJMl20X6Jfc/a6ceaa565de83e81/chl_api_ni"
     }
   ],
   "formApiSeenByBrowser": 0,

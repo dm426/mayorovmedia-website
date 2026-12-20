@@ -2,4 +2,4 @@ dist/
 qa/node_modules/
 __pycache__/
 .imgcache/
-.artifact-stage/
+.a/

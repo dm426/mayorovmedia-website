@@ -20,38 +20,38 @@ Rohdaten:
 
 | Seite | V1 lokal Perf / LCP | **V2 lokal Perf / LCP** | V1 live Perf / LCP | Veränderung LCP (lokal) |
 |---|---|---|---|---|
-| / | 91 / 3455 ms | **92 / 3379 ms** | 98 / 2337 ms | −2 % |
-| /buchen/ | 99 / 2179 ms | **97 / 2629 ms** | 97,5 / 2548 ms | +21 % (schlechter) |
-| /eventfilm-frankfurt/ | 82 / 4954 ms | **94 / 3078 ms** | 87 / 4103 ms | −38 % |
-| /eventfotograf-frankfurt/ | 83 / 4765 ms | **92 / 3381 ms** | 98 / 2333 ms | −29 % |
-| /konferenz-video-frankfurt/ | 88 / 3905 ms | **93,5 / 3152 ms** | 97 / 2553 ms | −19 % |
-| /projekte/ | 76,5 / 7242 ms | **93 / 3227 ms** | 87 / 4047 ms | −55 % |
-| /en/ | 90,5 / 3528 ms | **92 / 3340 ms** | 98 / 2326 ms | −5 % |
-| /es/ | 90 / 3528 ms | **92,5 / 3303 ms** | 98,5 / 2316 ms | −6 % |
+| / | 91 / 3455 ms | **91 / 3379 ms** | 98 / 2337 ms | −2 % |
+| /buchen/ | 99 / 2179 ms | **96 / 2703 ms** | 97,5 / 2548 ms | +24 % (schlechter) |
+| /eventfilm-frankfurt/ | 82 / 4954 ms | **94 / 3077 ms** | 87 / 4103 ms | −38 % |
+| /eventfotograf-frankfurt/ | 83 / 4765 ms | **92 / 3378 ms** | 98 / 2333 ms | −29 % |
+| /konferenz-video-frankfurt/ | 88 / 3905 ms | **94 / 3080 ms** | 97 / 2553 ms | −21 % |
+| /projekte/ | 76,5 / 7242 ms | **93 / 3228 ms** | 87 / 4047 ms | −55 % |
+| /en/ | 90,5 / 3528 ms | **92,5 / 3268 ms** | 98 / 2326 ms | −7 % |
+| /es/ | 90 / 3528 ms | **92 / 3303 ms** | 98,5 / 2316 ms | −6 % |
 
-CLS ist bei V2 auf allen Seiten 0,000. TBT liegt bei V2 mobil zwischen 8 und 49 ms (V1: 0–90 ms).
+CLS ist bei V2 auf allen Seiten ≤ 0,002. TBT liegt bei V2 mobil zwischen 1 und 35 ms (V1: 0–90 ms).
 
 ## Desktop
-Bei V2 erreichen alle 8 Seiten 100 Punkte, mit LCP 582–703 ms.
+Bei V2 erreichen die 8 Seiten 99,5–100 Punkte, mit LCP 585–784 ms.
 Bei V1 lokal sind es 97–100 Punkte, mit LCP 463–1305 ms.
 
 ## Bewertung gegen die Zielwerte des Briefings
 
 | Ziel | V2 (Labor, lokal) | Status |
 |---|---|---|
-| Performance ≥ 90 mobil | 92–97 auf allen 8 Seiten | **erreicht** (Labor) |
-| CLS ≤ 0,1 | 0,000 | **erreicht** |
-| INP ≤ 200 ms | nicht messbar. Ersatzwert TBT ≤ 49 ms | Prüfung nach Livegang |
-| LCP ≤ 2,5 s mobil | 2,6–3,4 s lokal **ohne Komprimierung** | **verifikation ausstehend**: Der Testserver komprimiert nicht. Bei V1 ist live ~1 s schneller als lokal. Für V2 ist deshalb live ≈ 2,3–2,5 s zu erwarten. Messung nach Livegang nötig. |
+| Performance ≥ 90 mobil | 91–96 auf allen 8 Seiten | **erreicht** (Labor) |
+| CLS ≤ 0,1 | 0,000–0,002 | **erreicht** |
+| INP ≤ 200 ms | nicht messbar. Ersatzwert TBT ≤ 35 ms | Prüfung nach Livegang |
+| LCP ≤ 2,5 s mobil | 2,7–3,4 s lokal **ohne Komprimierung** | **verifikation ausstehend**: Der Testserver komprimiert nicht. Bei V1 ist live ~1 s schneller als lokal. Für V2 ist deshalb live ≈ 2,3–2,5 s zu erwarten. Messung nach Livegang nötig. |
 
 ## Was V2 an der Ladezeit geändert hat
 1. **Responsive WebP-Bilder.** Für große Fotos werden beim Bauen automatisch Varianten in 640, 1024 und 1600 px erzeugt. Der Browser lädt nur die passende Größe.
    - Wirkung: Die Seiten /projekte/ und /eventfilm-frankfurt/ sind mobil 38–55 % schneller (V1-013 behoben).
 2. Kein externes Cookie-Skript (freeprivacypolicy.com) mehr. Das Banner ist eigener Code: kein Drittanbieter-Request und kein Render-Blocker von außen.
-3. Feste Bildgrößen für alle Bilder, deshalb CLS 0.
+3. Feste Bildgrößen für alle Bilder, deshalb CLS nahe 0.
 
 ## Bekannte Rückschritte / offene Punkte
-- **/buchen/ mobil ist etwas langsamer** (LCP 2,6 s statt 2,2 s lokal).
+- **/buchen/ mobil ist etwas langsamer** (LCP 2,7 s statt 2,2 s lokal).
   - Grund: Der neue 7-Schritt-Assistent bringt mehr JavaScript und CSS mit. `site.js` hat 42 KB statt 14 KB, CSS 83 KB statt 74 KB (unkomprimiert).
   - Möglicher Schritt vor dem Livegang: CSS und JS beim Bauen verkleinern (Minify). Lighthouse meldet `unminified-css`/`unminified-javascript`. Auf der Live-Domain mit gzip ist der Unterschied kleiner.
 - Die Cache-Dauer bestimmt GitHub Pages (`max-age=600`). Sie ist im Projekt nicht änderbar.

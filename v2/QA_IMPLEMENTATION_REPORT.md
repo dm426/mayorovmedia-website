@@ -168,7 +168,7 @@ Stand: 20.12.2026.
 | 12 TC-01…40 | V2: 39 Pass, 1 Blocked (TC-38 Videowiedergabe) | Fixed and verified |
 | 13 Responsive | 11 Breiten × 11 Seiten + Querformat (E-04): 0 Fehler | Fixed and verified |
 | 14 Browser/Geräte | nur Chromium; Firefox/WebKit/Safari/echte Geräte nicht verfügbar | Implemented, verification pending |
-| 15 Performance | Labor: Perf 92–97 mobil, CLS 0; LCP ≤ 2,5 s nur live messbar | Implemented, verification pending |
+| 15 Performance | Labor: Perf 91–96 mobil, CLS 0; LCP ≤ 2,5 s nur live messbar | Implemented, verification pending |
 | 16 Accessibility | axe 0 Verstöße, LH 100, Tastatur ok; Screenreader fehlt | Implemented, verification pending |
 | 17 SEO | Crawl ohne Fehler; 25 lange Titles/Descriptions | Deferred (P3) |
 | 18 Datenschutz | Erstbesuch, Ablehnen, Akzeptieren, Einstellungen, Widerruf, erneuter Besuch, Sprachwechsel, Video, Formular | Fixed and verified (Technik) |
