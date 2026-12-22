@@ -270,7 +270,7 @@ PAGES["/projekte/recruitingfilm-geiger/"] = {
     "faq": [],
     "html": r"""<p class="intro">A good corporate video does not show stock photos in company colours but the people who really work there. For that, the team has to feel comfortable in front of the camera – and the set still has to look professional.</p>
 <p class="glance"><strong>At a glance:</strong> several locations within the company · real employees instead of actors · large lights and gimbal</p>
-<dl class="facts"><dt>Client</dt><dd>Geiger</dd><dt>Scope</dt><dd>Locations: office, warehouse, workshop, break room, vehicle fleet</dd><dt>Crew</dt><dd>Camera, lighting, gimbal</dd></dl>
+<dl class="facts"><dt>Client</dt><dd>Alois Geiger Söhne, Aschaffenburg<span class="facts-sub">Wholesaler of timber, wood flooring and floor coverings, for more than 165 years, six locations</span></dd><dt>Scope</dt><dd>Locations: office, warehouse, workshop, break room, vehicle fleet</dd><dt>Crew</dt><dd>Direction, camera, lighting, sound, gimbal, editing, colour grading</dd></dl>
 {{FIG:imagefilm-dreh-buero.jpg|Scene in the office: large, soft light sources make the room bright and friendly.}}
 <h3>The film from this project</h3>
 <div class="vgrid">{{VID:954359975}}{{VID:954360110}}</div>
@@ -278,7 +278,7 @@ PAGES["/projekte/recruitingfilm-geiger/"] = {
 <div class="vgrid">{{VID:1019813680}}</div>
 <p>The landscape version and the vertical version for warehouse logistics come from the same project.</p>
 <h2>The brief</h2>
-<p>Geiger wanted a recruiting video that shows how the company works: from the warehouse and the workshop to the office and the break with colleagues. The goal: to attract applicants for apprenticeships, dual study programmes and warehouse logistics.</p>
+<p>Alois Geiger Söhne GmbH &amp; Co. KG, headquartered in Aschaffenburg, is a wholesale partner for timber, wood flooring, textile and resilient floor coverings and accessories – for more than 165 years, with around 10,000 products and six locations. Geiger wanted a recruiting video that shows how the company works: from the warehouse and the workshop to the office and the break with colleagues. The goal: to attract applicants for apprenticeships, dual study programmes and warehouse logistics.</p>
 <h2>The challenge</h2>
 <p><strong>Non-professionals in front of the camera:</strong> Anyone standing in front of a camera with lights and a crew for the first time quickly stiffens up.</p>
 <p><strong>Many locations:</strong> High-bay warehouse, workshop, office, break room, vehicle fleet. Each place has different light and processes that have to keep running.</p>

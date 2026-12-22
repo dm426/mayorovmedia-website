@@ -378,7 +378,7 @@ PAGES = [
   'faq': [],
   "html": """<p class="intro">Ein guter Imagefilm zeigt nicht Stockfotos in Firmenfarben, sondern die Menschen, die dort wirklich arbeiten. Dafür muss sich das Team vor der Kamera wohlfühlen – und das Set trotzdem professionell aussehen.</p>
 <p class="glance"><strong>Auf einen Blick:</strong> Mehrere Drehorte im Unternehmen · echte Mitarbeitende statt Schauspieler · großes Licht und Gimbal</p>
-<dl class="facts"><dt>Kunde</dt><dd>Geiger</dd><dt>Umfang</dt><dd>Drehorte: Büro, Lager, Werkstatt, Pausenraum, Fuhrpark</dd><dt>Team</dt><dd>Kamera, Licht, Gimbal</dd></dl>
+<dl class="facts"><dt>Kunde</dt><dd>Alois Geiger Söhne, Aschaffenburg<span class="facts-sub">Großhandel für Holz, Holzböden und Bodenbeläge, seit über 165 Jahren, sechs Standorte</span></dd><dt>Umfang</dt><dd>Drehorte: Büro, Lager, Werkstatt, Pausenraum, Fuhrpark</dd><dt>Team</dt><dd>Regie, Kamera, Licht, Ton, Gimbal, Schnitt, Farbkorrektur</dd></dl>
 <figure class="fig"><img src="{{ROOT}}assets/img/content/imagefilm-dreh-buero.jpg" alt="Szene im Büro: große, weiche Lichtquellen machen den Raum hell und freundlich." loading="lazy" width="1600" height="1069"><figcaption>Szene im Büro: große, weiche Lichtquellen machen den Raum hell und freundlich.</figcaption></figure>
 <h3>Der Film zum Projekt</h3>
 <div class="vgrid">{{VID:954359975}}{{VID:954360110}}</div>
@@ -386,7 +386,7 @@ PAGES = [
 <div class="vgrid">{{VID:1019813680}}</div>
 <p>Aus demselben Projekt stammen die Querformat-Fassung und die Hochformat-Fassung für Lagerlogistik.</p>
 <h2>Die Aufgabe</h2>
-<p>Geiger wollte einen Recruitingfilm, der zeigt, wie das Unternehmen arbeitet: vom Lager und der Werkstatt über das Büro bis zur Pause mit Kolleginnen und Kollegen. Ziel: Bewerberinnen und Bewerber für Ausbildung, duales Studium und Lagerlogistik gewinnen.</p>
+<p>Die Alois Geiger Söhne GmbH &amp; Co. KG mit Stammsitz in Aschaffenburg ist Großhandelspartner für Holz, Holzböden, textile und elastische Bodenbeläge und deren Zubehör – seit über 165 Jahren, mit rund 10.000 Produkten und sechs Standorten. Geiger wollte einen Recruitingfilm, der zeigt, wie das Unternehmen arbeitet: vom Lager und der Werkstatt über das Büro bis zur Pause mit Kolleginnen und Kollegen. Ziel: Bewerberinnen und Bewerber für Ausbildung, duales Studium und Lagerlogistik gewinnen.</p>
 <h2>Die Herausforderung</h2>
 <p><strong>Laien vor der Kamera:</strong> Wer zum ersten Mal vor einer Kamera mit Licht und Team steht, wird schnell steif.</p>
 <p><strong>Viele Orte:</strong> Hochregallager, Werkstatt, Büro, Pausenraum, Fuhrpark. Jeder Ort hat anderes Licht und Abläufe, die weiterlaufen müssen.</p>

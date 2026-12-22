@@ -214,6 +214,11 @@ def nav(lang, root, alts=None):
 """
 
 
+def arbeitsweise_href(lang, root):
+    """Link auf „Unser Service“/„Unser Mehrwert“ der Eventfilm-Seite (Daniel, 18.12.2026: stärkste Inhalte)."""
+    return f'{root}{lpath(lang, "/eventfilm-frankfurt/").strip("/")}/#arbeitsweise'
+
+
 def footer(lang, root):
     t, u = T[lang], U[lang]
     services = "".join(f'<li><a href="{root}{lpath(lang, p["path"]).strip("/")}/">{e(loc_page(p, lang)["h1"])}</a></li>' for p in PAGES if p["kind"] == "leistung" and avail(p, lang))
@@ -221,7 +226,7 @@ def footer(lang, root):
     conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "close": LOOK[lang]["close"], "to_submit": LOOK[lang]["to_submit"], "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
   <div class="foot-in">
-    <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p class="slogan">{t['lead2']}</p><p>{u['foot_claim']}</p></div>
+    <div><img src="{root}assets/img/logo.png" alt="Mayorov Media" width="84" height="53" loading="lazy"><p class="slogan"><a href="{arbeitsweise_href(lang, root)}">{t['lead2']}</a></p><p>{u['foot_claim']}</p></div>
     <div><h2>{u['foot_services']}</h2><ul>{services}</ul></div>
     <div><h2>{u['foot_more']}</h2><ul>{more}</ul></div>
     <div data-nosnippet><h2>{u['foot_contact']}</h2><p>Mayorov Media<br>Platz der Einheit 2<br>60327 Frankfurt am Main</p><p><a href="tel:{PHONE}">{PHONE_H}</a><br>{mail_link()}</p></div>
@@ -263,6 +268,11 @@ def page(lang, title, desc, path, body, root, alts=None, extra="", cls="panel pr
 def write(rel, text):
     p = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
+    if rel.startswith("es/"):
+        # Daniel, 18.12.2026: auf Spanisch einheitlich „Fráncfort". Eigennamen (Messe Frankfurt, Flughafen Frankfurt …)
+        # und die Postanschrift „Frankfurt am Main" bleiben; Adressen (URLs) haben keine Leerzeichen und sind nicht betroffen.
+        text = text.replace("Frankfurt (Fráncfort)", "Fráncfort")
+        text = re.sub(r"\b(en|de|desde|para|a) Frankfurt\b(?! am Main)", r"\1 Fráncfort", text)
     with open(p, "w", encoding="utf-8") as f:
         f.write(text)
 
@@ -356,7 +366,7 @@ TEAM_PICS = [  # (Datei, Breite, Höhe, Bildtext de, en, es)
     ("team-delorean-museum-fuer-kommunikation.jpg", 1800, 1200, "Beim Dreh zur Ausstellung „Back to Future“ im Museum für Kommunikation Frankfurt.", "On the shoot for the exhibition “Back to Future” at the Museum für Kommunikation Frankfurt.", "En el rodaje de la exposición «Back to Future» en el Museum für Kommunikation de Fráncfort."),
 ]
 LEAD_IMG = {  # Kopfbild je Leistungsseite: (Ordner, Datei)
-    "/eventfilm-frankfurt/": ("gallery", "brand-usa-sommerfest-rooftop.jpg"),
+    "/eventfilm-frankfurt/": ("content", "eventfilm-rooftop-sommerfest.jpg"),
     "/konferenz-video-frankfurt/": ("content", "konferenz-hauptkamera-kontrollmonitor.jpg"),
     "/eventfotograf-frankfurt/": ("gallery", "investmentkonferenz-steigenberger.jpg"),
     "/imagefilm-frankfurt/": ("content", "interview-set-lager-kontrollmonitor.jpg"),
@@ -425,10 +435,6 @@ def home(lang):
 </div></section>
 
 """
-    cta = f"""<div class="cta">
-  <a class="btn" href="{root}{PATHS[lang]['book']}">{t['btn_book']}</a>
-  <a class="btn ghost" href="#kontakt">{t['btn_contact']}</a>
-</div>"""
     h = head(lang, t["title"], t["desc"], root, alts[lang], alts, extra) + nav(lang, root, alts)
     lk = LOOK[lang]
     first = VIDEOS[0]
@@ -456,9 +462,13 @@ def home(lang):
 </div></section>
 
 <section class="band" id="service"><div class="band-in">
-  <div class="band-head"><h2>{t['lead2']}</h2><p class="head-links"><a href="{root}{lpath(lang, "/eventfilm-frankfurt/").strip("/")}/#arbeitsweise">{lk['more_service']}</a></p></div>
+  <div class="band-head"><h2>{t['lead2']}</h2></div>
   <ol class="why">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in lk["why"])}</ol>
-  {cta}
+  <div class="cta">
+  <a class="btn" href="{root}{PATHS[lang]['book']}">{t['btn_book']}</a>
+  <a class="btn ghost" href="{arbeitsweise_href(lang, root)}">{lk['more_service']}</a>
+  <a class="btn ghost" href="#kontakt">{t['btn_contact']}</a>
+</div>
 </div></section>
 
 {leistungen}<section class="band fog" id="preise"><div class="band-in">
@@ -716,6 +726,69 @@ def bts_ld(lang):
             "uploadDate": BTS_CLIP["date"], "duration": BTS_CLIP["dur"], "contentUrl": f"{SITE}/assets/video/{BTS_CLIP['file']}", "inLanguage": lang}
 
 
+VALUE_H2 = {"en": "Our added value", "es": "Nuestro valor añadido"}  # sonst stünde die erste Überschrift der Seite zweimal da
+
+MID_IMG = {  # großes Bild in der Seitenmitte der Leistungsseiten: Datei in static/img/content, Bildtext je Sprache
+    "/eventfilm-frankfurt/": ("kameramann-eventfilm-gegenlicht.jpg", 2400, 1600,
+        {"de": "Kameramann von Mayorov Media filmt ein Event im Gegenlicht", "en": "Mayorov Media camera operator filming an event against the stage lights", "es": "Operador de cámara de Mayorov Media grabando un evento a contraluz"}),
+    "/imagefilm-frankfurt/": ("interview-dreh-lager-team.jpg", 1800, 1350,
+        {"de": "Interview-Dreh im Lager: Team, Licht und zwei Kameras", "en": "Interview shoot in a warehouse: crew, light and two cameras", "es": "Rodaje de entrevista en un almacén: equipo, luz y dos cámaras"}),
+    "/konferenz-video-frankfurt/": ("bts-schnitt-vor-ort-kongress-frankfurt.jpg", 1600, 900,
+        {"de": "Schnitt direkt vor Ort während eines Kongresses in Frankfurt", "en": "Editing on site during a congress in Frankfurt", "es": "Montaje en el lugar durante un congreso en Fráncfort"}),
+    "/videograf-frankfurt/": ("recruitingfilm-handkamera-halle.jpg", 1600, 1069,
+        {"de": "Kameramann mit Handkamera beim Dreh in einer Halle", "en": "Camera operator with handheld camera on a shoot", "es": "Operador con cámara en mano durante un rodaje"}),
+}
+
+
+def tighten(body, lang, root, de_path):
+    """Leistungsseiten straffen, ohne Inhalt zu streichen (Daniel, 18.12.2026):
+    kurze Abschnitte paarweise nebeneinander, Fragen zum Aufklappen, in der Mitte ein großes Bild und ein Kundenzitat."""
+    parts = re.split(r"(?=<h2[ >])", body)
+    intro, secs = parts[0], parts[1:]
+    txt = lambda h: re.sub(r"<[^>]+>", "", h)
+    # Kundenzitat aus dem Preisabschnitt nach oben holen (das längere, zweite, falls es zwei gibt)
+    pull = ""
+    quotes = re.findall(r'<blockquote class="quote">.*?</blockquote>', body, re.S)
+    if len(quotes) >= 2:
+        q = quotes[1]
+        secs = [x.replace(q, "", 1) for x in secs]
+        pull = q.replace('class="quote"', 'class="quote pull"', 1)
+    mid = ""
+    if de_path in MID_IMG:
+        fn, w, h, alt = MID_IMG[de_path]
+        mid = f'<figure class="mid-fig"><img src="{root}assets/img/content/{fn}" alt="{e(alt[lang])}" loading="lazy" width="{w}" height="{h}"></figure>'
+    out, i, placed = [], 0, False
+
+    def short(x):
+        rest = x[x.index("</h2>") + 5:].strip()
+        if re.search(r"<(div|figure|blockquote|h3|ol|table|details)\b|class=\"(kern|more)\"", rest):
+            return False
+        return len(txt(rest)) <= 520
+
+    def faq(x):
+        rest = x[x.index("</h2>") + 5:].strip()
+        if not re.fullmatch(r"(?:<h3>.*?</h3>\s*<p>.*?</p>\s*)+", rest, re.S):
+            return x
+        items = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", rest, re.S)
+        return x[:x.index("</h2>") + 5] + "\n" + "".join(f'<details class="qa"><summary>{q}</summary><div><p>{a}</p></div></details>\n' for q, a in items)
+
+    while i < len(secs):
+        x = faq(secs[i])
+        if i + 1 < len(secs) and short(secs[i]) and short(secs[i + 1]):
+            out.append(f'<div class="duo"><section>{secs[i]}</section><section>{secs[i + 1]}</section></div>\n')
+            i += 2
+        else:
+            out.append(x)
+            i += 1
+        # Bild und Zitat nach dem Ablauf (nummerierte Schritte), sonst nach dem dritten Block
+        if not placed and (mid or pull) and ('class="steps"' in out[-1] or len(out) == 3):
+            out.append(f'<div class="mid-break">{mid}{pull}</div>\n')
+            placed = True
+    if not placed and (mid or pull):
+        out.append(f'<div class="mid-break">{mid}{pull}</div>\n')
+    return intro + "".join(out)
+
+
 def content_page(p0, lang="de"):
     p = loc_page(p0, lang)
     de_path = p0["path"]
@@ -738,13 +811,15 @@ def content_page(p0, lang="de"):
         body = body.replace(f"<h2>{h2s[1]}</h2>", f'{bts_block(lang, root, with_video=False, n=3)}\n<h2>{h2s[1]}</h2>', 1)
     if de_path == "/eventfilm-frankfurt/":
         tt = T[lang]
-        body += (f'\n<h2 id="arbeitsweise">{tt["service_h"]}</h2>\n<p>{tt["lead"]}</p>\n<ul>{"".join(f"<li>{x}</li>" for x in tt["service_points"])}</ul>'
-                 f'\n<h2>{tt["value_h"]}</h2>\n<ul>{"".join(f"<li>{x}</li>" for x in tt["value_points"])}</ul>')
+        body += (f'\n<h2 id="arbeitsweise">{tt["service_h"]}</h2>\n<p>{tt["lead"]}</p>\n<ul class="kern">{"".join(f"<li>{x}</li>" for x in tt["service_points"])}</ul>'
+                 f'\n<h2>{VALUE_H2.get(lang, tt["value_h"])}</h2>\n<ul class="kern">{"".join(f"<li>{x}</li>" for x in tt["value_points"])}</ul>')
     # Abläufe „1. … 2. …" als nummerierte Schritte statt Punkt plus Ziffer
     body = re.sub(r"<ul>(<li><strong>1\. .*?)</ul>", lambda m: '<ol class="steps">' + re.sub(r":</strong>", "</strong>", re.sub(r"<li><strong>\d+\. ", "<li><strong>", m.group(1))) + "</ol>", body, flags=re.S)
     if p["kind"] == "leistung" and p["cta"] == "event":
         h3 = re.search(r"<h3>(.*?)</h3>", body).group(0)
         body = body.replace(h3, f'<p><a class="btn" href="{root}{PATHS[lang]["book"]}">{ui(lang, "book_btn")}</a></p>\n{h3}', 1)
+    if p["kind"] == "leistung":
+        body = tighten(body, lang, root, de_path)
     home_href = (root + PATHS[lang]["home"]) or "./"
     sec = {"leistung": None, "projekt": ("/projekte/", ui(lang, "projects")), "ratgeber": ("/ratgeber/", ui(lang, "guides"))}[p["kind"]]
     crumb = f'<p class="crumb"><a href="{home_href}">{ui(lang, "home")}</a>' + (f' › <a href="{root}{lpath(lang, sec[0]).strip("/")}/">{sec[1]}</a>' if sec else "") + "</p>"
@@ -784,7 +859,7 @@ def content_page(p0, lang="de"):
             body = body.replace(m.group(0), "", 1)
     if de_path in LEAD_IMG:
         d, fn = LEAD_IMG[de_path]
-        lead_fig = f'\n<figure class="lead-fig"><img src="{root}assets/img/{d}/{fn}" alt="{e(p["h1"])}" width="2400" height="1600" fetchpriority="high"></figure>'
+        lead_fig = f'\n<figure class="lead-fig{" ganz" if fn == "eventfilm-rooftop-sommerfest.jpg" else ""}"><img src="{root}assets/img/{d}/{fn}" alt="{e(p["h1"])}" width="2400" height="1600" fetchpriority="high"></figure>'
     if (p["cta"] or "event") == "event":
         side = (f'<aside class="page-side"><p class="side-h">{lk["side_h"]}</p><p class="side-vat">{lk["side_vat"]}</p><ul>{"".join(f"<li>{x}</li>" for x in lk["side_points"])}</ul>'
                 f'<a class="btn" href="{link(lang, root, c[3])}">{c[2]}</a><a class="side-tel" href="tel:{PHONE}">{PHONE_H}</a></aside>')

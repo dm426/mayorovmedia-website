@@ -773,6 +773,9 @@ html.hell .band .team-top .intro{font-size:1.2rem;color:var(--muted);font-weight
 html.hell article.prose>.lead-fig{max-width:1200px;margin:0 0 clamp(26px,4vw,48px)}
 .lead-fig img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 38%;border-radius:16px}
 @media(max-width:700px){.lead-fig img{aspect-ratio:3/2}}
+/* Kopfbild ungeschnitten zeigen (Daniel, 18.12.2026: Enten und Kran sichtbar), Höhe auf das Fenster begrenzt */
+html.hell article.prose>.lead-fig.ganz{max-width:min(1200px,max(480px,96vh))}
+.lead-fig.ganz img{height:auto;aspect-ratio:3/2}
 
 /* --- Korrekturen nach der dritten Bewertung (17.12.2026) */
 /* Kopfbereich: Motiv weiter nach links, Text beginnt später; unter 1200 px Foto oben, Text darunter */
@@ -843,3 +846,36 @@ html.hell article.k-projekt>.lead-fig img{width:100%;aspect-ratio:2/1;object-fit
 /* Textspalte darf nie breiter werden als der Bildschirm (Fehler am Handy: Text rechts abgeschnitten) */
 .page-main{min-width:0}
 @media(max-width:1000px){html.hell article.prose>.page-cols{grid-template-columns:minmax(0,1fr)}}
+
+.facts-sub{display:block;font-family:inherit;font-stretch:100%;font-weight:400;font-size:.95rem;line-height:1.4;color:var(--muted);margin-top:.35rem}
+html.hell article.prose>.facts dd .facts-sub{font-family:'Source Sans 3',sans-serif;font-stretch:100%;font-weight:400;font-size:.95rem}
+/* Kernaussagen in „Unser Service" / „Unser Mehrwert" (Eventfilm-Seite, 18.12.2026): wie mit Textmarker in Markenrot hinterlegt */
+.prose ul.kern strong{font-weight:700;color:#17161b;background:linear-gradient(transparent 58%,rgba(204,23,27,.18) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .08em}
+/* Filmraster: Kacheln oben bündig (18.12.2026). Ein <button> zentriert seinen Inhalt senkrecht; war die Bildunterschrift links zweizeilig, rutschte die rechte Kachel nach unten. */
+.vgrid>.vid{align-self:start}
+/* Fußzeile: Slogan führt zu „Unser Service“ auf der Eventfilm-Seite (18.12.2026) */
+.foot .slogan a{color:inherit;text-decoration:none;border-bottom:2px solid var(--red);transition:border-color .2s}
+.foot .slogan a:hover,.foot .slogan a:focus-visible{border-color:#fff}
+.foot .slogan a::after{content:" →";font-family:var(--sans,inherit);font-stretch:100%}
+
+/* ===== STUFE 6 (18.12.2026): Leistungsseiten gestrafft, Abstände, Faktenzeile am Handy ===== */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,4vw,56px);align-items:start}
+.duo>section>h2{font-size:clamp(1.35rem,2vw,1.7rem)}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+.mid-break{margin:clamp(34px,5vw,64px) 0}
+.mid-fig{margin:0}
+.mid-fig img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:14px}
+html.hell .quote.pull{background:none;border-radius:0;padding:0 0 0 clamp(18px,2.4vw,30px);border-left:3px solid var(--red);margin:clamp(24px,3.4vw,40px) 0 0;max-width:none}
+html.hell .quote.pull p{font-family:var(--disp);font-stretch:112%;font-style:normal;font-weight:600;font-size:clamp(1.25rem,2.3vw,1.8rem);line-height:1.28;margin:0 0 .7rem}
+html.hell .quote.pull footer{font-size:1rem}
+.page-main .qa:first-of-type{border-top:1px solid var(--line)}
+/* Startseite: zwei weiße Bänder hintereinander – der doppelte Abstand vor „Leistungen" und nach „Eindrücke" halbiert */
+#service{padding-bottom:clamp(28px,4vw,56px)}
+#leistungen{padding-top:clamp(28px,4vw,56px)}
+#eindruecke{padding-bottom:clamp(40px,5.5vw,76px)}
+/* Projektseiten am Handy: Fakten kompakt als Bezeichnung links, Wert rechts */
+@media(max-width:700px){
+  html.hell article.prose>.facts{grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:0 14px;border-top:2px solid var(--text)}
+  html.hell article.prose>.facts dt{grid-row:auto;border-top:0;padding:10px 0;border-bottom:1px solid var(--line)}
+  html.hell article.prose>.facts dd{grid-row:auto;margin:0;padding:10px 0;border-bottom:1px solid var(--line);font-size:1rem}
+}

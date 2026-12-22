@@ -153,3 +153,20 @@ Dritte Bewertung des Webdesign-Agenten: Schnitt 4,9 → 6,9 → 7,7 (Startseite 
 - **Regeln für die Auswahl der Ausschnitte:** keine Kinder, keine erkennbaren Personen als Hauptmotiv, keine großen Kundenlogos, keine eingebrannten Untertitel (beim CommerzReal-Film ist der untere Bildrand deshalb abgeschnitten). Gewählt: Boote auf dem See, Wunderkerzen, Skyline bei Nacht, Festhalle mit Deko, Stadion/Torwart, Konferenzsaal in der Totalen.
 - **Fehler am Handy behoben** (aus der vierten Bewertung): Auf Leistungsseiten und im Kosten-Ratgeber war der Text rechts abgeschnitten, weil die Textspalte breiter als der Bildschirm wurde. Regel: Spalten in einem Raster immer mit `minmax(0,1fr)` bzw. `min-width:0` anlegen und jede neue Unterseite am Handy (390 px) prüfen.
 - Telefonnummer wird überall als „+49 176 2266 2285“ geschrieben.
+
+## Stand 18.12.2026 (nachmittags): Kernaussagen auf der Eventfilm-Seite markiert
+- Daniel: Die Abschnitte „Unser Service" und „Unser Mehrwert" (Eventfilm-Seite, Anker `#arbeitsweise`) sind die stärksten Inhalte der Website.
+- In jedem Punkt ist die Kernaussage mit `<strong>` umschlossen (`service_points`/`value_points` in `content.py` DE/EN und `i18n.py` ES). Die Listen tragen `class="kern"`; das CSS am Ende von `site.css` hinterlegt die Kernaussagen fett und wie mit einem Textmarker in Markenrot.
+- **Regel:** Neue oder geänderte Punkte in diesen beiden Abschnitten bekommen wieder genau eine markierte Kernaussage, in allen drei Sprachen.
+
+## Stand 18.12.2026 (spätnachmittags): Arbeitsweise stärker verlinkt, Filmraster gerade
+- **Startseite:** „Mehr über unsere Arbeitsweise“ ist kein kleiner Textlink mehr, sondern ein Knopf zwischen „Paket buchen“ und „Kontakt“ im Band „Gutes Handwerk statt Künstlerattitüde.“ (Daniels Vorschlag 2).
+- **Fußzeile:** Der Slogan „Gutes Handwerk statt Künstlerattitüde.“ ist auf jeder Seite ein Link mit Pfeil auf `/eventfilm-frankfurt/#arbeitsweise` (in EN/ES auf die jeweilige Sprachfassung). Adresse kommt aus `arbeitsweise_href()` in `build.py` (Vorschlag 5).
+- **Filmraster:** Die Kacheln (`<button class="vid">`) stehen jetzt oben bündig (`.vgrid>.vid{align-self:start}`). Vorher rutschte die rechte Kachel nach unten, wenn die Bildunterschrift links zweizeilig war. **Regel:** Nach Änderungen an Filmtiteln Raster am Rechner ansehen.
+
+## Stand 18.12.2026 (abends): Stufe 6 – Leistungsseiten gestrafft, Spanisch vereinheitlicht
+- **Leistungsseiten straffen, ohne Inhalt zu streichen** (Daniel: „ohne inhaltliche Verluste"): `tighten()` in `build.py` stellt kurze Abschnitte paarweise nebeneinander (`.duo`), macht „Häufige Fragen" zum Aufklappen und setzt nach dem Ablauf ein großes Bild (`MID_IMG`) und ein Kundenzitat (das zweite Zitat aus dem Preisabschnitt, `.quote.pull`). Texte werden dabei nie gekürzt – wer kürzen will, fragt Daniel.
+- **Spanisch:** Stadtname einheitlich „Fráncfort" (Daniel, 18.12.2026) – geschieht automatisch beim Schreiben aller Seiten unter `es/`. Eigennamen (Messe Frankfurt, Flughafen Frankfurt, Museum für Kommunikation Frankfurt) und die Postanschrift bleiben deutsch. Anrede immer „usted" (Sie-Form), nie „tú".
+- Doppelte Überschrift auf der englischen und spanischen Eventfilm-Seite behoben (`VALUE_H2`).
+- Startseite: Abstand vor „Leistungen" und unter „Eindrücke" halbiert. Projektseiten am Handy: Faktenzeile kompakt (Bezeichnung links, Wert rechts).
+- **Kopfbild „Eventfilm Frankfurt“** (Dachterrasse, zwei gut erkennbare Gäste): von Daniel am 18.12.2026 freigegeben („ja, kann bleiben“) – nicht erneut nachfragen.
