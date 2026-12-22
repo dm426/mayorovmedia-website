@@ -187,6 +187,27 @@ LEGAL = {
 }
 
 POSTS = [
+ {"slug": "neue-website-jahreswechsel", "date": "2026-12-22", "date_h": "22.12.2026",
+  "title": "Neue Website: Mayorov Media zum Jahreswechsel neu gestaltet",
+  "teaser": "Pünktlich zu Weihnachten zeigt sich mayorovmedia.com in neuem Design. Was neu ist, was gleich bleibt und wo Sie was finden.",
+  "image": "neue-website-rechner-handy.jpg", "image_alt": "Die neue Startseite von Mayorov Media auf dem Rechner und auf dem Handy: Kameramann im Gegenlicht, daneben der Satz „Unkompliziert Eventfilme buchen.“",
+  "html": """<p>Zum Jahresende hat Mayorov Media ein neues Gesicht bekommen. Unsere Website ist in neuem Design online: dunkler, ruhiger und mit deutlich mehr Platz für Bilder und Filme. Wer uns kennt, findet alles Gewohnte wieder, nur übersichtlicher. Wer uns noch nicht kennt, sieht in wenigen Sekunden, wie wir arbeiten.</p>
+<h2>Was sich am Auftritt geändert hat</h2>
+<p>Ganz oben steht jetzt ein Kameramann im Gegenlicht statt langer Texte. Die Seite arbeitet mit einem klaren Markenrot und einer neuen, kräftigen Titelschrift. Statt vieler Kästen gliedern breite helle und dunkle Bänder die Startseite, sodass Fotos und Filme mehr Raum bekommen.</p>
+<p>Besonders viel Arbeit steckt in der Handy-Ansicht. Viele Veranstalter schauen sich einen Dienstleister zuerst unterwegs an. Menü, Paketauswahl und der Knopf zum Buchen sind deshalb auf dem Handy genauso gut erreichbar wie am Rechner. Die englischen und spanischen Leistungsseiten haben wir auf denselben Stand gebracht wie die deutschen.</p>
+<h2>Die Kernaussagen auf einen Blick</h2>
+<p>An unserem Angebot hat sich nichts geändert. Es steht jetzt nur dort, wo man zuerst hinschaut:</p>
+<ul><li><strong>Schnelle Lieferung:</strong> Fotos spätestens am Folgetag der Veranstaltung, ein erster Videoschnitt nach höchstens 48 Stunden.</li><li><strong>Festpreis nach Eventdauer:</strong> drei Pakete mit 2, 4 oder 8 Stunden Dreh. Postproduktion und lizenzierte Musik sind immer enthalten.</li><li><strong>Nutzungsrechte inklusive:</strong> Sie setzen Fotos und Film so ein, wie Sie möchten.</li><li><strong>Ortskenntnis:</strong> In fast jeder Eventlocation im Rhein-Main-Gebiet haben wir schon produziert. Fotos der Location oder eine Vorab-Besichtigung brauchen wir deshalb in der Regel nicht.</li></ul>
+<figure><img src="{{ROOT}}assets/img/gallery/neue-website-preise.jpg" alt="Ausschnitt der neuen Website: drei Pakete Kompakt, Halbtag und Ganztag nebeneinander mit Leistungen und Buchen-Knöpfen" loading="lazy" width="1200" height="916"><figcaption>Die drei Pakete stehen nebeneinander, die Leistungen jeweils auf gleicher Höhe.</figcaption></figure>
+<h2>Neu: Filme, die sich schon vor dem Klick bewegen</h2>
+<p>Unter „Eventfilme“ zeigen die Kacheln jetzt kurze Vorschau-Clips. So sehen Sie schon vor dem Abspielen, welche Stimmung ein Film hat, ob Sommerfest, Hoteleröffnung oder Firmenfeier. Auf dem Rechner starten die Clips, wenn Sie mit der Maus darüberfahren. Den ganzen Film lädt die Seite erst, wenn Sie ihn anklicken.</p>
+<figure><img src="{{ROOT}}assets/img/gallery/neue-website-eventfilme.jpg" alt="Ausschnitt der neuen Website: Raster mit Eventfilmen, ein großer Film links, zwei kleinere rechts" loading="lazy" width="1200" height="650"><figcaption>Der Bereich „Eventfilme“ auf der neuen Startseite.</figcaption></figure>
+<h2>Hinter die Kulissen schauen</h2>
+<p>Im Abschnitt <a href="{{ROOT}}#team">„So arbeiten wir“</a> sehen Sie Fotos und kurze Filme vom Set: Interview-Dreh mit Kontrollmonitor, Teamfotos und Making-of-Clips. Dazu kommen vier kurze Clips aus der Postproduktion, die zeigen, was nach dem Dreh am Schnittplatz passiert. Wie ein kompletter Eventtag bei uns abläuft, lesen Sie auf der Seite <a href="{{ROOT}}einblicke/eventtag-hinter-den-kulissen/">„Eventtag hinter den Kulissen“</a>.</p>
+<h2>Was unsere Kunden sagen</h2>
+<p>Die Google-Note steht jetzt schon ganz oben auf der Startseite: 5,0 Sterne aus 15 Bewertungen. Weiter unten lesen Sie einige Bewertungen im Wortlaut. Dafür bedanken wir uns herzlich bei allen, die sich die Zeit genommen haben. Wenn Sie schon mit uns gearbeitet haben und noch keine Bewertung abgegeben haben, freuen wir uns über ein paar Zeilen auf Google.</p>
+<h2>Schauen Sie vorbei</h2>
+<p>Am besten wirkt die neue Seite live, auf dem Rechner und auf dem Handy. Starten Sie auf der <a href="{{ROOT}}">Startseite</a>, sehen Sie sich die <a href="{{ROOT}}#preise">Pakete</a> an oder planen Sie direkt Ihr nächstes Event über die <a href="{{ROOT}}buchen/">Buchungsseite</a>. Wir wünschen Ihnen schöne Feiertage und einen guten Start ins neue Jahr.</p>"""},
  {"slug": "interview-licht-seitlich", "date": "2026-12-18", "date_h": "18.12.2026",
   "title": "Interview-Licht: Warum wir selten frontal beleuchten",
   "teaser": "Licht schräg von vorn statt direkt ins Gesicht: wie wir Interviews ausleuchten und was Sie bei der Raumwahl beachten können.",
