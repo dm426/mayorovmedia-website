@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "suite": "security-passive",
+    "base": "http://127.0.0.1:8102",
+    "label": "v2",
+    "date": "2026-12-20T12:47:31.262Z",
+    "note": "Nur passive GETs; keine Angriffe, kein Scannen von Pfaden.",
+    "tls": null,
+    "httpRedirect": null
+  },
+  "findings": [
+    {
+      "sev": "medium",
+      "title": "Header fehlt: strict-transport-security",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "medium",
+      "title": "Header fehlt: content-security-policy",
+      "detail": "auf 6/6 geprüften Seiten (teilweise per <meta> gesetzt)"
+    },
+    {
+      "sev": "low",
+      "title": "Header fehlt: x-frame-options",
+      "detail": "auf 6/6 geprüften Seiten – Clickjacking-Schutz nur via CSP frame-ancestors möglich (nicht per <meta>); GitHub Pages erlaubt keine eigenen Header"
+    },
+    {
+      "sev": "low",
+      "title": "Header fehlt: referrer-policy",
+      "detail": "auf 6/6 geprüften Seiten (per <meta name=referrer>: strict-origin-when-cross-origin)"
+    },
+    {
+      "sev": "low",
+      "title": "Header fehlt: permissions-policy",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "low",
+      "title": "Header fehlt: x-content-type-options",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "info",
+      "title": "Header fehlt: cross-origin-opener-policy",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "info",
+      "title": "target=_blank",
+      "detail": "alle mit rel=noopener oder keine vorhanden"
+    },
+    {
+      "sev": "info",
+      "title": "Mixed Content (http://-Ressourcen)",
+      "detail": "keine"
+    },
+    {
+      "sev": "info",
+      "title": "Sensible Dateien im veröffentlichten Docroot",
+      "detail": "keine (/home/user/mayorovmedia-website/v2/dist)"
+    }
+  ],
+  "rows": [
+    {
+      "page": "/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "SimpleHTTP/0.6 Python/3.13.18",
+        "x-powered-by": null
+      },
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
+      "extScripts": [],
+      "plainScriptTags": [],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [],
+      "forms": [
+        {
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "page": "/buchen/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "SimpleHTTP/0.6 Python/3.13.18",
+        "x-powered-by": null
+      },
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
+      "extScripts": [],
+      "plainScriptTags": [],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [],
+      "forms": [
+        {
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "page": "/en/booking/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "SimpleHTTP/0.6 Python/3.13.18",
+        "x-powered-by": null
+      },
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
+      "extScripts": [],
+      "plainScriptTags": [],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [],
+      "forms": [
+        {
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "page": "/es/reservar/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "SimpleHTTP/0.6 Python/3.13.18",
+        "x-powered-by": null
+      },
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
+      "extScripts": [],
+      "plainScriptTags": [],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [],
+      "forms": [
+        {
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "page": "/projekte/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "SimpleHTTP/0.6 Python/3.13.18",
+        "x-powered-by": null
+      },
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
+      "extScripts": [],
+      "plainScriptTags": [],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [],
+      "forms": []
+    },
+    {
+      "page": "/datenschutz/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "SimpleHTTP/0.6 Python/3.13.18",
+        "x-powered-by": null
+      },
+      "metaCsp": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; media-src 'self'; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com",
+      "metaReferrer": "strict-origin-when-cross-origin",
+      "extScripts": [],
+      "plainScriptTags": [],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [],
+      "forms": []
+    }
+  ]
+}

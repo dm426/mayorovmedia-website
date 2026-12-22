@@ -1,0 +1,4583 @@
+{
+  "meta": {
+    "suite": "crawl",
+    "mode": "full",
+    "base": "http://127.0.0.1:8101",
+    "label": "v1",
+    "date": "2026-12-20T00:30:18.121Z",
+    "pages": 78,
+    "sitemapUrls": 67,
+    "robots": "ok",
+    "delayMs": 0,
+    "statusDist": {
+      "200": 78
+    },
+    "issueCounts": {
+      "info": 5,
+      "low": 2
+    }
+  },
+  "issues": [
+    {
+      "sev": "info",
+      "type": "Parameter-Varianten mit korrektem Canonical (von Duplikat-/hreflang-Prüfung ausgenommen)",
+      "url": "/buchen/?paket=2h, /buchen/?paket=4h, /buchen/?paket=8h, /en/booking/?paket=2h, /en/booking/?paket=4h, /en/booking/?paket=8h, /es/reservar/?paket=2h, /es/reservar/?paket=4h, /es/reservar/?paket=8h",
+      "detail": ""
+    },
+    {
+      "sev": "low",
+      "type": "Description-Länge",
+      "url": "/datenschutz/",
+      "detail": "39 Zeichen"
+    },
+    {
+      "sev": "info",
+      "type": "noindex",
+      "url": "/datenschutz/",
+      "detail": "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    },
+    {
+      "sev": "low",
+      "type": "Description-Länge",
+      "url": "/impressum/",
+      "detail": "47 Zeichen"
+    },
+    {
+      "sev": "info",
+      "type": "noindex",
+      "url": "/impressum/",
+      "detail": "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    },
+    {
+      "sev": "info",
+      "type": "Nicht verlinkter Weiterleitungs-Stub (meta refresh)",
+      "url": "/blog-1/",
+      "detail": "→ /blog/ (Client-Redirect statt 301)"
+    },
+    {
+      "sev": "info",
+      "type": "Nicht verlinkter Weiterleitungs-Stub (meta refresh)",
+      "url": "/imprint/",
+      "detail": "→ /impressum/ (Client-Redirect statt 301)"
+    }
+  ],
+  "extra": [],
+  "pages": [
+    {
+      "url": "/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm & Eventfotograf Frankfurt | Mayorov Media",
+      "description": "Eventfilm und Eventfotografie in Frankfurt und Rhein-Main: feste Pakete ab 890 €, Fotos am Tag nach dem Event, erster Videoschnitt in 48 Stunden.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/"
+        }
+      ],
+      "og": {
+        "title": "Eventfilm & Eventfotograf Frankfurt | Mayorov Media",
+        "description": "Eventfilm und Eventfotografie in Frankfurt und Rhein-Main: feste Pakete ab 890 €, Fotos am Tag nach dem Event, erster Videoschnitt in 48 Stunden.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "Offer",
+            "Offer",
+            "Offer",
+            "WebSite"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 14,
+      "mixed": []
+    },
+    {
+      "url": "/buchen/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm-Paket buchen: 2, 4 oder 8 Stunden | Mayorov Media",
+      "description": "Eventfilm in Frankfurt online buchen: Paket für 2, 4 oder 8 Stunden wählen, auf Wunsch 40 Fotos dazu, Datum eintragen – wir bestätigen per E-Mail.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/buchen/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Eventfilm-Paket buchen: 2, 4 oder 8 Stunden | Mayorov Media",
+        "description": "Eventfilm in Frankfurt online buchen: Paket für 2, 4 oder 8 Stunden wählen, auf Wunsch 40 Fotos dazu, Datum eintragen – wir bestätigen per E-Mail.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/buchen/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/faq/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "FAQ Eventfilm Frankfurt: Preise & Ablauf | Mayorov Media",
+      "description": "Antworten auf die häufigsten Fragen zu Eventfilm und Eventfotografie in Frankfurt: Kosten, Buchung, Lieferzeit, Team, Korrekturen, Musik und Nutzungsrechte.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/faq/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/faq/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/faq/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/preguntas-frecuentes/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/faq/"
+        }
+      ],
+      "og": {
+        "title": "FAQ Eventfilm Frankfurt: Preise & Ablauf | Mayorov Media",
+        "description": "Antworten auf die häufigsten Fragen zu Eventfilm und Eventfotografie in Frankfurt: Kosten, Buchung, Lieferzeit, Team, Korrekturen, Musik und Nutzungsrechte.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/faq/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/en/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Event Videographer & Photographer Frankfurt | Mayorov Media",
+      "description": "Local event video and photo team in Frankfurt, Germany. Fixed-price packages from €890, photos the day after the event, first video cut within 48 hours.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/"
+        }
+      ],
+      "og": {
+        "title": "Event Videographer & Photographer Frankfurt | Mayorov Media",
+        "description": "Local event video and photo team in Frankfurt, Germany. Fixed-price packages from €890, photos the day after the event, first video cut within 48 hours.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "Offer",
+            "Offer",
+            "Offer",
+            "WebSite"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 14,
+      "mixed": []
+    },
+    {
+      "url": "/en/booking/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Book Event Video in Frankfurt: 2, 4 or 8 Hours | Mayorov Media",
+      "description": "Book your event film in Frankfurt online: choose a 2, 4 or 8-hour package, add 40 photos if you like, enter your date – we confirm by email.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/booking/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Book Event Video in Frankfurt: 2, 4 or 8 Hours | Mayorov Media",
+        "description": "Book your event film in Frankfurt online: choose a 2, 4 or 8-hour package, add 40 photos if you like, enter your date – we confirm by email.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/booking/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/en/faq/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Event Video Frankfurt FAQ: Prices & Delivery | Mayorov Media",
+      "description": "Answers to the most common questions about event video and photography in Frankfurt: cost, booking, delivery time, crew, revisions, music and usage rights.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/faq/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/faq/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/faq/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/preguntas-frecuentes/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/faq/"
+        }
+      ],
+      "og": {
+        "title": "Event Video Frankfurt FAQ: Prices & Delivery | Mayorov Media",
+        "description": "Answers to the most common questions about event video and photography in Frankfurt: cost, booking, delivery time, crew, revisions, music and usage rights.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/faq/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/es/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Vídeo y fotografía de eventos en Fráncfort | Mayorov Media",
+      "description": "Vídeo y foto de eventos en Fráncfort: paquetes con precio fijo desde 890 €, fotos al día siguiente del evento y primer montaje en 48 horas.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/"
+        }
+      ],
+      "og": {
+        "title": "Vídeo y fotografía de eventos en Fráncfort | Mayorov Media",
+        "description": "Vídeo y foto de eventos en Fráncfort: paquetes con precio fijo desde 890 €, fotos al día siguiente del evento y primer montaje en 48 horas.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "Offer",
+            "Offer",
+            "Offer",
+            "WebSite"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 14,
+      "mixed": []
+    },
+    {
+      "url": "/es/reservar/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Reservar vídeo de eventos en Fráncfort | Mayorov Media",
+      "description": "Reserve en línea su vídeo de evento en Fráncfort: elija un paquete de 2, 4 u 8 horas, añada 40 fotos si quiere e indique la fecha. Confirmamos por correo.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/reservar/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Reservar vídeo de eventos en Fráncfort | Mayorov Media",
+        "description": "Reserve en línea su vídeo de evento en Fráncfort: elija un paquete de 2, 4 u 8 horas, añada 40 fotos si quiere e indique la fecha. Confirmamos por correo.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/reservar/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/es/preguntas-frecuentes/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Preguntas frecuentes: vídeo de eventos | Mayorov Media",
+      "description": "Respuestas sobre vídeo y fotografía de eventos en Fráncfort: precios, reserva, plazos de entrega, equipo, correcciones y derechos de uso.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/preguntas-frecuentes/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/faq/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/faq/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/preguntas-frecuentes/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/faq/"
+        }
+      ],
+      "og": {
+        "title": "Preguntas frecuentes: vídeo de eventos | Mayorov Media",
+        "description": "Respuestas sobre vídeo y fotografía de eventos en Fráncfort: precios, reserva, plazos de entrega, equipo, correcciones y derechos de uso.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/preguntas-frecuentes/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/blog/interview-licht-seitlich/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Interview-Licht: Warum wir selten frontal beleuchten",
+      "description": "Licht schräg von vorn statt direkt ins Gesicht: wie wir Interviews ausleuchten und was Sie bei der Raumwahl beachten können.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/blog/interview-licht-seitlich/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "Interview-Licht: Warum wir selten frontal beleuchten",
+        "description": "Licht schräg von vorn statt direkt ins Gesicht: wie wir Interviews ausleuchten und was Sie bei der Raumwahl beachten können.",
+        "image": "https://mayorovmedia.com/assets/img/gallery/interview-licht-kontrollmonitor.jpg",
+        "url": "https://mayorovmedia.com/blog/interview-licht-seitlich/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/blog/gimbal-stativ-handkamera/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Gimbal, Stativ, Handkamera: Welches Werkzeug wofür?",
+      "description": "Stativ für Reden, Handkamera fürs Gedränge, Gimbal für Bewegung: Wann wir bei Events in Frankfurt welches Werkzeug einsetzen und warum.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/blog/gimbal-stativ-handkamera/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "Gimbal, Stativ, Handkamera: Welches Werkzeug wofür?",
+        "description": "Stativ für Reden, Handkamera fürs Gedränge, Gimbal für Bewegung: Wann wir bei Events in Frankfurt welches Werkzeug einsetzen und warum.",
+        "image": "https://mayorovmedia.com/assets/img/gallery/kamera-handkamera-eroeffnung.jpg",
+        "url": "https://mayorovmedia.com/blog/gimbal-stativ-handkamera/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/blog/how-we-work-postproduktion/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "How we work: Vier Handgriffe aus unserer Postproduktion",
+      "description": "Lichtakzente, Schärfe, Übergänge, Logos: Vier kurze Clips zeigen, was nach dem Dreh am Schnittplatz mit Ihrem Eventfilm passiert.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/blog/how-we-work-postproduktion/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "How we work: Vier Handgriffe aus unserer Postproduktion",
+        "description": "Lichtakzente, Schärfe, Übergänge, Logos: Vier kurze Clips zeigen, was nach dem Dreh am Schnittplatz mit Ihrem Eventfilm passiert.",
+        "image": "https://mayorovmedia.com/assets/img/gallery/how-we-work-postproduktion.jpg",
+        "url": "https://mayorovmedia.com/blog/how-we-work-postproduktion/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 4,
+      "mixed": []
+    },
+    {
+      "url": "/blog/eventfilm-in-48-stunden-ablauf/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm in 48 Stunden: So läuft die Zusammenarbeit ab",
+      "description": "Von der Buchung bis zum fertigen Film: Was Sie vor, während und nach Ihrem Event in Frankfurt von uns erwarten können.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/blog/eventfilm-in-48-stunden-ablauf/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "Eventfilm in 48 Stunden: So läuft die Zusammenarbeit ab",
+        "description": "Von der Buchung bis zum fertigen Film: Was Sie vor, während und nach Ihrem Event in Frankfurt von uns erwarten können.",
+        "image": "https://mayorovmedia.com/assets/img/gallery/konferenz-uebersetzerkabine.jpg",
+        "url": "https://mayorovmedia.com/blog/eventfilm-in-48-stunden-ablauf/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/eventfilm-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm Frankfurt ab 890 € – Schnitt in 48 h | Mayorov Media",
+      "description": "Eventfilm für Konferenzen, Firmenevents und Feiern in Frankfurt und Rhein-Main. Feste Pakete ab 890 €, erster Schnitt in 48 Stunden.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/eventfilm-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/eventfilm-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/event-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-de-eventos-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/eventfilm-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Eventfilm Frankfurt ab 890 € – Schnitt in 48 h | Mayorov Media",
+        "description": "Eventfilm für Konferenzen, Firmenevents und Feiern in Frankfurt und Rhein-Main. Feste Pakete ab 890 €, erster Schnitt in 48 Stunden.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/eventfilm-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 6,
+      "mixed": []
+    },
+    {
+      "url": "/konferenz-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Konferenz filmen & aufzeichnen Frankfurt | Mayorov Media",
+      "description": "Vorträge, Panels und Keynotes mit mehreren Kameras aufzeichnen – mit Folien im Bild und Ton vom Saalpult. Festpreise, erster Schnitt in 48 h.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/konferenz-video-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/konferenz-video-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/conference-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-de-conferencias-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/konferenz-video-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Konferenz filmen & aufzeichnen Frankfurt | Mayorov Media",
+        "description": "Vorträge, Panels und Keynotes mit mehreren Kameras aufzeichnen – mit Folien im Bild und Ton vom Saalpult. Festpreise, erster Schnitt in 48 h.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/konferenz-video-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 6,
+      "mixed": []
+    },
+    {
+      "url": "/eventfotograf-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfotograf Frankfurt für Firmenevents | Mayorov Media",
+      "description": "Eventfotografie für Konferenzen und Firmenevents in Frankfurt: Bühne, Publikum, Networking, Details – sortiert und bearbeitet geliefert.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/eventfotograf-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/eventfotograf-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/event-photographer-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/fotografo-de-eventos-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/eventfotograf-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Eventfotograf Frankfurt für Firmenevents | Mayorov Media",
+        "description": "Eventfotografie für Konferenzen und Firmenevents in Frankfurt: Bühne, Publikum, Networking, Details – sortiert und bearbeitet geliefert.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/eventfotograf-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/imagefilm-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Imagefilm Frankfurt mit echten Mitarbeitenden | Mayorov Media",
+      "description": "Imagefilme mit Ihren echten Mitarbeitenden – im Büro, in der Halle, im Betrieb. Wir planen den Drehtag so, dass Ihr Betrieb weiterläuft.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/imagefilm-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/imagefilm-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/corporate-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-corporativo-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/imagefilm-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Imagefilm Frankfurt mit echten Mitarbeitenden | Mayorov Media",
+        "description": "Imagefilme mit Ihren echten Mitarbeitenden – im Büro, in der Halle, im Betrieb. Wir planen den Drehtag so, dass Ihr Betrieb weiterläuft.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/imagefilm-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 5,
+      "mixed": []
+    },
+    {
+      "url": "/projekte/konferenz-aufzeichnung-medizin-gipfel/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Konferenz mit 3 Kameras & Regie filmen | Mayorov Media",
+      "description": "Projektbericht: Zweitägiger Medizin-Gipfel mit drei Kameras, Bildmischer und Folien direkt im Bild – mit Kameraplan und Fotos vom Aufbau.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/projekte/konferenz-aufzeichnung-medizin-gipfel/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/konferenz-aufzeichnung-medizin-gipfel/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/conference-recording-medical-summit/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/grabacion-conferencia-cumbre-medica/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/konferenz-aufzeichnung-medizin-gipfel/"
+        }
+      ],
+      "og": {
+        "title": "Konferenz mit 3 Kameras & Regie filmen | Mayorov Media",
+        "description": "Projektbericht: Zweitägiger Medizin-Gipfel mit drei Kameras, Bildmischer und Folien direkt im Bild – mit Kameraplan und Fotos vom Aufbau.",
+        "image": "https://mayorovmedia.com/assets/img/content/konferenz-buehne-led-waende.jpg",
+        "url": "https://mayorovmedia.com/projekte/konferenz-aufzeichnung-medizin-gipfel/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/projekte/videodreh-klinik-op/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Videodreh in Klinik & OP: Praxisbericht | Mayorov Media",
+      "description": "Interviews mit Ärztinnen und Ärzten, Aufnahmen im OP mit Robotik: So drehen wir in sensiblen Klinikbereichen – ruhig, sauber, mit gutem Licht.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/projekte/videodreh-klinik-op/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/videodreh-klinik-op/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/hospital-video-shoot/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/rodaje-hospital-quirofano/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/videodreh-klinik-op/"
+        }
+      ],
+      "og": {
+        "title": "Videodreh in Klinik & OP: Praxisbericht | Mayorov Media",
+        "description": "Interviews mit Ärztinnen und Ärzten, Aufnahmen im OP mit Robotik: So drehen wir in sensiblen Klinikbereichen – ruhig, sauber, mit gutem Licht.",
+        "image": "https://mayorovmedia.com/assets/img/content/klinik-interview-set-flur.jpg",
+        "url": "https://mayorovmedia.com/projekte/videodreh-klinik-op/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/projekte/recruitingfilm-geiger/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Recruitingvideo mit eigenen Mitarbeitern | Mayorov Media",
+      "description": "Projektbericht: Recruitingfilm für Geiger mit echten Mitarbeitenden – im Lager, in der Werkstatt und im Büro, quer und hochkant.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/projekte/recruitingfilm-geiger/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/recruitingfilm-geiger/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/recruiting-video-geiger/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-reclutamiento-geiger/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/recruitingfilm-geiger/"
+        }
+      ],
+      "og": {
+        "title": "Recruitingvideo mit eigenen Mitarbeitern | Mayorov Media",
+        "description": "Projektbericht: Recruitingfilm für Geiger mit echten Mitarbeitenden – im Lager, in der Werkstatt und im Büro, quer und hochkant.",
+        "image": "https://mayorovmedia.com/assets/img/content/interview-dreh-lager-team.jpg",
+        "url": "https://mayorovmedia.com/projekte/recruitingfilm-geiger/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 3,
+      "mixed": []
+    },
+    {
+      "url": "/projekte/interviewfilm-frankfurt-mainufer/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Interviewfilm in Frankfurt: Praxisbericht | Mayorov Media",
+      "description": "Frankfurter Teil eines Wissenschaftsfilms über Paul Ehrlich: Gespräch am Mainufer und Sitzinterview im historischen Raum. So haben wir es umgesetzt.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/projekte/interviewfilm-frankfurt-mainufer/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/interviewfilm-frankfurt-mainufer/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/interview-film-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-entrevista-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/interviewfilm-frankfurt-mainufer/"
+        }
+      ],
+      "og": {
+        "title": "Interviewfilm in Frankfurt: Praxisbericht | Mayorov Media",
+        "description": "Frankfurter Teil eines Wissenschaftsfilms über Paul Ehrlich: Gespräch am Mainufer und Sitzinterview im historischen Raum. So haben wir es umgesetzt.",
+        "image": "https://mayorovmedia.com/assets/img/content/interviewfilm-sitzinterview.jpg",
+        "url": "https://mayorovmedia.com/projekte/interviewfilm-frankfurt-mainufer/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/projekte/ausstellungseroeffnung-museum-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Ausstellungseröffnung filmen: Praxisbericht | Mayorov Media",
+      "description": "Volles Foyer, dunkle Ausstellungsräume: Wie wir die Eröffnung von „STREIT. Eine Annäherung“ im Museum für Kommunikation gefilmt haben.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/projekte/ausstellungseroeffnung-museum-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/ausstellungseroeffnung-museum-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/exhibition-opening-museum-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/inauguracion-exposicion-museo-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/ausstellungseroeffnung-museum-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Ausstellungseröffnung filmen: Praxisbericht | Mayorov Media",
+        "description": "Volles Foyer, dunkle Ausstellungsräume: Wie wir die Eröffnung von „STREIT. Eine Annäherung“ im Museum für Kommunikation gefilmt haben.",
+        "image": "https://mayorovmedia.com/assets/img/content/ausstellungseroeffnung-foyer.jpg",
+        "url": "https://mayorovmedia.com/projekte/ausstellungseroeffnung-museum-frankfurt/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 2,
+      "mixed": []
+    },
+    {
+      "url": "/einblicke/eventtag-hinter-den-kulissen/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm: So läuft ein Drehtag ab | Mayorov Media",
+      "description": "Packen, Aufbau, Dreh, Schnitt noch am Event: ein ehrlicher Blick hinter die Kulissen eines Eventtags von Mayorov Media.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/einblicke/eventtag-hinter-den-kulissen/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/einblicke/eventtag-hinter-den-kulissen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/insights/event-day-behind-the-scenes/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/entre-bastidores/dia-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/einblicke/eventtag-hinter-den-kulissen/"
+        }
+      ],
+      "og": {
+        "title": "Eventfilm: So läuft ein Drehtag ab | Mayorov Media",
+        "description": "Packen, Aufbau, Dreh, Schnitt noch am Event: ein ehrlicher Blick hinter die Kulissen eines Eventtags von Mayorov Media.",
+        "image": "https://mayorovmedia.com/assets/img/content/eventtag-transportwagen-equipment.jpg",
+        "url": "https://mayorovmedia.com/einblicke/eventtag-hinter-den-kulissen/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 3,
+      "mixed": []
+    },
+    {
+      "url": "/projekte/eventfilm-same-day-edit-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Same-Day-Edit: Eventfilm am selben Tag | Mayorov Media",
+      "description": "Projektbericht: Eventfilm zur Investment Management Exhibition 2023 in Frankfurt – gedreht, geschnitten und geliefert am selben Tag.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/projekte/eventfilm-same-day-edit-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/eventfilm-same-day-edit-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/same-day-edit-event-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-de-evento-el-mismo-dia-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/eventfilm-same-day-edit-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Same-Day-Edit: Eventfilm am selben Tag | Mayorov Media",
+        "description": "Projektbericht: Eventfilm zur Investment Management Exhibition 2023 in Frankfurt – gedreht, geschnitten und geliefert am selben Tag.",
+        "image": "https://mayorovmedia.com/assets/img/content/same-day-edit-ime-2023-ausstellerstand.jpg",
+        "url": "https://mayorovmedia.com/projekte/eventfilm-same-day-edit-frankfurt/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 2,
+      "mixed": []
+    },
+    {
+      "url": "/ratgeber/interview-video-unternehmen/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Interview-Video fürs Unternehmen: Ablauf | Mayorov Media",
+      "description": "Wie ein Interview-Dreh abläuft, wie lange er dauert und wie sich Gesprächspartner vorbereiten – mit Skizze unseres Interview-Aufbaus.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/ratgeber/interview-video-unternehmen/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/interview-video-unternehmen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/corporate-interview-video/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/video-entrevista-para-empresas/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/interview-video-unternehmen/"
+        }
+      ],
+      "og": {
+        "title": "Interview-Video fürs Unternehmen: Ablauf | Mayorov Media",
+        "description": "Wie ein Interview-Dreh abläuft, wie lange er dauert und wie sich Gesprächspartner vorbereiten – mit Skizze unseres Interview-Aufbaus.",
+        "image": "https://mayorovmedia.com/assets/img/content/klinik-interview-set-flur.jpg",
+        "url": "https://mayorovmedia.com/ratgeber/interview-video-unternehmen/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/ratgeber/konferenz-filmen-checkliste/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Konferenz filmen: Checkliste | Mayorov Media",
+      "description": "Was Veranstalter vor dem Dreh klären sollten: Programm, Kamerapositionen, Folien, Ton, Einwilligungen, Lieferformate – mit Zeitplan und Kosten.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/ratgeber/konferenz-filmen-checkliste/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/konferenz-filmen-checkliste/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/filming-a-conference-checklist/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/grabar-una-conferencia-lista/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/konferenz-filmen-checkliste/"
+        }
+      ],
+      "og": {
+        "title": "Konferenz filmen: Checkliste | Mayorov Media",
+        "description": "Was Veranstalter vor dem Dreh klären sollten: Programm, Kamerapositionen, Folien, Ton, Einwilligungen, Lieferformate – mit Zeitplan und Kosten.",
+        "image": "https://mayorovmedia.com/assets/img/content/konferenz-hauptkamera-kontrollmonitor.jpg",
+        "url": "https://mayorovmedia.com/ratgeber/konferenz-filmen-checkliste/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/ratgeber/eventvideo-verwendungen/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventvideo: 6 Verwendungen für einen Drehtag | Mayorov Media",
+      "description": "Highlight-Film, Speaker-Clips, Pressefotos, Sponsoren-Report, Teaser, Dokumentation: Wie Veranstalter aus einem Drehtag Material für Monate gewinnen.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/ratgeber/eventvideo-verwendungen/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/eventvideo-verwendungen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/event-video-uses/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/usos-del-video-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/eventvideo-verwendungen/"
+        }
+      ],
+      "og": {
+        "title": "Eventvideo: 6 Verwendungen für einen Drehtag | Mayorov Media",
+        "description": "Highlight-Film, Speaker-Clips, Pressefotos, Sponsoren-Report, Teaser, Dokumentation: Wie Veranstalter aus einem Drehtag Material für Monate gewinnen.",
+        "image": "https://mayorovmedia.com/assets/img/content/bts-kameramann-gimbal-messehalle-frankfurt.jpg",
+        "url": "https://mayorovmedia.com/ratgeber/eventvideo-verwendungen/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/ratgeber/eventfilm-kosten/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Was kostet ein Eventfilm? Preise erklärt | Mayorov Media",
+      "description": "Eventfilm ab 890 €: Was in unseren Paketen steckt, welche Faktoren den Preis bestimmen und wie Sie das passende Paket für Ihr Event finden.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/ratgeber/eventfilm-kosten/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/eventfilm-kosten/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/event-video-cost/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/cuanto-cuesta-un-video-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/eventfilm-kosten/"
+        }
+      ],
+      "og": {
+        "title": "Was kostet ein Eventfilm? Preise erklärt | Mayorov Media",
+        "description": "Eventfilm ab 890 €: Was in unseren Paketen steckt, welche Faktoren den Preis bestimmen und wie Sie das passende Paket für Ihr Event finden.",
+        "image": "https://mayorovmedia.com/assets/img/content/bts-kameramann-dreh-kongress-frankfurt.jpg",
+        "url": "https://mayorovmedia.com/ratgeber/eventfilm-kosten/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/videograf-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Videograf Frankfurt: Eventvideo ab 890 € | Mayorov Media",
+      "description": "Videograf für Events, Konferenzen und Unternehmen in Frankfurt: feste Pakete ab 890 €, erster Schnitt in 48 Stunden, 40 Fotos auf Wunsch dazu.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/videograf-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "Videograf Frankfurt: Eventvideo ab 890 € | Mayorov Media",
+        "description": "Videograf für Events, Konferenzen und Unternehmen in Frankfurt: feste Pakete ab 890 €, erster Schnitt in 48 Stunden, 40 Fotos auf Wunsch dazu.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/videograf-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 4,
+      "mixed": []
+    },
+    {
+      "url": "/eventfilm-rhein-main/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm Rhein-Main: Wiesbaden, Mainz, Darmstadt | Mayorov Media",
+      "description": "Eventfilm und Eventfotos in Wiesbaden, Mainz, Darmstadt, Offenbach, Hanau und Bad Homburg – aus Frankfurt, mit festen Paketen ab 890 €.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/eventfilm-rhein-main/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "Eventfilm Rhein-Main: Wiesbaden, Mainz, Darmstadt | Mayorov Media",
+        "description": "Eventfilm und Eventfotos in Wiesbaden, Mainz, Darmstadt, Offenbach, Hanau und Bad Homburg – aus Frankfurt, mit festen Paketen ab 890 €.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/eventfilm-rhein-main/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 3,
+      "mixed": []
+    },
+    {
+      "url": "/projekte/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Projekte: Eventfilm & Imagefilm Frankfurt | Mayorov Media",
+      "description": "Fallbeispiele aus unserer Arbeit in Frankfurt und Rhein-Main: Konferenzaufzeichnung, Recruitingfilm, Interviewfilm und Eventfilm am selben Tag.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/projekte/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/"
+        }
+      ],
+      "og": {
+        "title": "Projekte: Eventfilm & Imagefilm Frankfurt | Mayorov Media",
+        "description": "Fallbeispiele aus unserer Arbeit in Frankfurt und Rhein-Main: Konferenzaufzeichnung, Recruitingfilm, Interviewfilm und Eventfilm am selben Tag.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/projekte/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 7,
+      "mixed": []
+    },
+    {
+      "url": "/ratgeber/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Ratgeber Eventfilm: Kosten, Ablauf, Checklisten | Mayorov Media",
+      "description": "Antworten auf die Fragen, die Veranstalter und Unternehmen vor einem Dreh haben: Kosten, Ablauf und Checklisten.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/ratgeber/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/"
+        }
+      ],
+      "og": {
+        "title": "Ratgeber Eventfilm: Kosten, Ablauf, Checklisten | Mayorov Media",
+        "description": "Antworten auf die Fragen, die Veranstalter und Unternehmen vor einem Dreh haben: Kosten, Ablauf und Checklisten.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/ratgeber/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 8,
+      "mixed": []
+    },
+    {
+      "url": "/en/event-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Event Video Frankfurt – First Cut in 48 h | Mayorov Media",
+      "description": "Event videos for conferences, corporate events and celebrations in Frankfurt and Rhine-Main. Fixed packages from €890, first cut within 48 hours.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/event-video-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/eventfilm-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/event-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-de-eventos-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/eventfilm-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Event Video Frankfurt – First Cut in 48 h | Mayorov Media",
+        "description": "Event videos for conferences, corporate events and celebrations in Frankfurt and Rhine-Main. Fixed packages from €890, first cut within 48 hours.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/event-video-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 6,
+      "mixed": []
+    },
+    {
+      "url": "/en/conference-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Conference Filming & Recording Frankfurt | Mayorov Media",
+      "description": "Record talks, panels and keynotes with several cameras – slides in the picture, sound from the venue desk. Fixed prices, first cut in 48 h.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/conference-video-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/konferenz-video-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/conference-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-de-conferencias-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/konferenz-video-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Conference Filming & Recording Frankfurt | Mayorov Media",
+        "description": "Record talks, panels and keynotes with several cameras – slides in the picture, sound from the venue desk. Fixed prices, first cut in 48 h.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/conference-video-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 6,
+      "mixed": []
+    },
+    {
+      "url": "/en/event-photographer-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Event Photographer Frankfurt | Mayorov Media",
+      "description": "Event photography for conferences and corporate events in Frankfurt: stage, audience, networking, details – delivered sorted and edited.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/event-photographer-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/eventfotograf-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/event-photographer-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/fotografo-de-eventos-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/eventfotograf-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Event Photographer Frankfurt | Mayorov Media",
+        "description": "Event photography for conferences and corporate events in Frankfurt: stage, audience, networking, details – delivered sorted and edited.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/event-photographer-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/en/corporate-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Corporate & Recruiting Video Frankfurt | Mayorov Media",
+      "description": "Corporate videos with your real employees – in the office, on the shop floor, on site. We plan the shooting day so that your business keeps running.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/corporate-video-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/imagefilm-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/corporate-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-corporativo-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/imagefilm-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Corporate & Recruiting Video Frankfurt | Mayorov Media",
+        "description": "Corporate videos with your real employees – in the office, on the shop floor, on site. We plan the shooting day so that your business keeps running.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/corporate-video-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 5,
+      "mixed": []
+    },
+    {
+      "url": "/en/projects/conference-recording-medical-summit/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Filming a Conference with 3 Cameras | Mayorov Media",
+      "description": "Project report: two-day medical summit with three cameras, vision mixer and slides directly in the picture – with camera plan and set-up photos.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/projects/conference-recording-medical-summit/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/konferenz-aufzeichnung-medizin-gipfel/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/conference-recording-medical-summit/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/grabacion-conferencia-cumbre-medica/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/konferenz-aufzeichnung-medizin-gipfel/"
+        }
+      ],
+      "og": {
+        "title": "Filming a Conference with 3 Cameras | Mayorov Media",
+        "description": "Project report: two-day medical summit with three cameras, vision mixer and slides directly in the picture – with camera plan and set-up photos.",
+        "image": "https://mayorovmedia.com/assets/img/content/konferenz-buehne-led-waende.jpg",
+        "url": "https://mayorovmedia.com/en/projects/conference-recording-medical-summit/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/en/projects/hospital-video-shoot/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Video Shoot in Hospital & Operating Theatre | Mayorov Media",
+      "description": "Interviews with doctors, footage in the operating theatre with robotics: how we film in sensitive hospital areas – calm, clean, well lit.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/projects/hospital-video-shoot/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/videodreh-klinik-op/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/hospital-video-shoot/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/rodaje-hospital-quirofano/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/videodreh-klinik-op/"
+        }
+      ],
+      "og": {
+        "title": "Video Shoot in Hospital & Operating Theatre | Mayorov Media",
+        "description": "Interviews with doctors, footage in the operating theatre with robotics: how we film in sensitive hospital areas – calm, clean, well lit.",
+        "image": "https://mayorovmedia.com/assets/img/content/klinik-interview-set-flur.jpg",
+        "url": "https://mayorovmedia.com/en/projects/hospital-video-shoot/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/en/projects/recruiting-video-geiger/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Recruiting Video with Your Own Employees | Mayorov Media",
+      "description": "Project report: recruiting video for Geiger with real employees – in the warehouse, the workshop and the office, landscape and vertical.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/projects/recruiting-video-geiger/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/recruitingfilm-geiger/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/recruiting-video-geiger/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-reclutamiento-geiger/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/recruitingfilm-geiger/"
+        }
+      ],
+      "og": {
+        "title": "Recruiting Video with Your Own Employees | Mayorov Media",
+        "description": "Project report: recruiting video for Geiger with real employees – in the warehouse, the workshop and the office, landscape and vertical.",
+        "image": "https://mayorovmedia.com/assets/img/content/interview-dreh-lager-team.jpg",
+        "url": "https://mayorovmedia.com/en/projects/recruiting-video-geiger/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 3,
+      "mixed": []
+    },
+    {
+      "url": "/en/projects/interview-film-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Interview Film in Frankfurt: Project Report | Mayorov Media",
+      "description": "The Frankfurt part of a science film about Paul Ehrlich: conversation on the banks of the Main and a seated interview in a historic room.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/projects/interview-film-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/interviewfilm-frankfurt-mainufer/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/interview-film-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-entrevista-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/interviewfilm-frankfurt-mainufer/"
+        }
+      ],
+      "og": {
+        "title": "Interview Film in Frankfurt: Project Report | Mayorov Media",
+        "description": "The Frankfurt part of a science film about Paul Ehrlich: conversation on the banks of the Main and a seated interview in a historic room.",
+        "image": "https://mayorovmedia.com/assets/img/content/interviewfilm-sitzinterview.jpg",
+        "url": "https://mayorovmedia.com/en/projects/interview-film-frankfurt/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/en/projects/exhibition-opening-museum-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Filming an Exhibition Opening: Project Report | Mayorov Media",
+      "description": "Full foyer, dark exhibition rooms: how we filmed the opening of “STREIT. Eine Annäherung” at the Museum für Kommunikation Frankfurt.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/projects/exhibition-opening-museum-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/ausstellungseroeffnung-museum-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/exhibition-opening-museum-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/inauguracion-exposicion-museo-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/ausstellungseroeffnung-museum-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Filming an Exhibition Opening: Project Report | Mayorov Media",
+        "description": "Full foyer, dark exhibition rooms: how we filmed the opening of “STREIT. Eine Annäherung” at the Museum für Kommunikation Frankfurt.",
+        "image": "https://mayorovmedia.com/assets/img/content/ausstellungseroeffnung-foyer.jpg",
+        "url": "https://mayorovmedia.com/en/projects/exhibition-opening-museum-frankfurt/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 2,
+      "mixed": []
+    },
+    {
+      "url": "/en/insights/event-day-behind-the-scenes/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Event Video: How a Shooting Day Works | Mayorov Media",
+      "description": "Packing, set-up, filming, editing while the event is still running: an honest look behind the scenes of an event day with Mayorov Media.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/insights/event-day-behind-the-scenes/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/einblicke/eventtag-hinter-den-kulissen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/insights/event-day-behind-the-scenes/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/entre-bastidores/dia-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/einblicke/eventtag-hinter-den-kulissen/"
+        }
+      ],
+      "og": {
+        "title": "Event Video: How a Shooting Day Works | Mayorov Media",
+        "description": "Packing, set-up, filming, editing while the event is still running: an honest look behind the scenes of an event day with Mayorov Media.",
+        "image": "https://mayorovmedia.com/assets/img/content/eventtag-transportwagen-equipment.jpg",
+        "url": "https://mayorovmedia.com/en/insights/event-day-behind-the-scenes/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 3,
+      "mixed": []
+    },
+    {
+      "url": "/en/projects/same-day-edit-event-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Same-Day Edit: Event Video on the Same Day | Mayorov Media",
+      "description": "Project report: event video for the Investment Management Exhibition 2023 in Frankfurt – filmed, edited and delivered on the same day.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/projects/same-day-edit-event-video-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/eventfilm-same-day-edit-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/same-day-edit-event-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-de-evento-el-mismo-dia-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/eventfilm-same-day-edit-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Same-Day Edit: Event Video on the Same Day | Mayorov Media",
+        "description": "Project report: event video for the Investment Management Exhibition 2023 in Frankfurt – filmed, edited and delivered on the same day.",
+        "image": "https://mayorovmedia.com/assets/img/content/same-day-edit-ime-2023-ausstellerstand.jpg",
+        "url": "https://mayorovmedia.com/en/projects/same-day-edit-event-video-frankfurt/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 2,
+      "mixed": []
+    },
+    {
+      "url": "/en/guides/corporate-interview-video/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Corporate Interview Video: How It Works | Mayorov Media",
+      "description": "How an interview shoot works, how long it takes and how interviewees prepare – with a sketch of our interview set-up.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/guides/corporate-interview-video/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/interview-video-unternehmen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/corporate-interview-video/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/video-entrevista-para-empresas/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/interview-video-unternehmen/"
+        }
+      ],
+      "og": {
+        "title": "Corporate Interview Video: How It Works | Mayorov Media",
+        "description": "How an interview shoot works, how long it takes and how interviewees prepare – with a sketch of our interview set-up.",
+        "image": "https://mayorovmedia.com/assets/img/content/klinik-interview-set-flur.jpg",
+        "url": "https://mayorovmedia.com/en/guides/corporate-interview-video/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/en/guides/filming-a-conference-checklist/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Filming a Conference: Checklist | Mayorov Media",
+      "description": "What organisers should clarify before the shoot: programme, camera positions, slides, sound, consent, delivery formats – with timeline and cost.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/guides/filming-a-conference-checklist/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/konferenz-filmen-checkliste/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/filming-a-conference-checklist/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/grabar-una-conferencia-lista/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/konferenz-filmen-checkliste/"
+        }
+      ],
+      "og": {
+        "title": "Filming a Conference: Checklist | Mayorov Media",
+        "description": "What organisers should clarify before the shoot: programme, camera positions, slides, sound, consent, delivery formats – with timeline and cost.",
+        "image": "https://mayorovmedia.com/assets/img/content/konferenz-hauptkamera-kontrollmonitor.jpg",
+        "url": "https://mayorovmedia.com/en/guides/filming-a-conference-checklist/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/en/guides/event-video-uses/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Event Video: 6 Uses for One Shooting Day | Mayorov Media",
+      "description": "Highlight film, speaker clips, press photos, sponsor report, teaser, documentation: how organisers get months of material from one shooting day.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/guides/event-video-uses/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/eventvideo-verwendungen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/event-video-uses/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/usos-del-video-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/eventvideo-verwendungen/"
+        }
+      ],
+      "og": {
+        "title": "Event Video: 6 Uses for One Shooting Day | Mayorov Media",
+        "description": "Highlight film, speaker clips, press photos, sponsor report, teaser, documentation: how organisers get months of material from one shooting day.",
+        "image": "https://mayorovmedia.com/assets/img/content/bts-kameramann-gimbal-messehalle-frankfurt.jpg",
+        "url": "https://mayorovmedia.com/en/guides/event-video-uses/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/en/guides/event-video-cost/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "How Much Does an Event Video Cost? | Mayorov Media",
+      "description": "Event video from €890: what our packages include, which factors determine the price and how to find the right package for your event.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/guides/event-video-cost/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/eventfilm-kosten/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/event-video-cost/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/cuanto-cuesta-un-video-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/eventfilm-kosten/"
+        }
+      ],
+      "og": {
+        "title": "How Much Does an Event Video Cost? | Mayorov Media",
+        "description": "Event video from €890: what our packages include, which factors determine the price and how to find the right package for your event.",
+        "image": "https://mayorovmedia.com/assets/img/content/bts-kameramann-dreh-kongress-frankfurt.jpg",
+        "url": "https://mayorovmedia.com/en/guides/event-video-cost/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/en/projects/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Projects: Event & Corporate Video Frankfurt | Mayorov Media",
+      "description": "Case studies from our work in Frankfurt and the Rhine-Main region: conference recording, recruiting video, interview film and same-day event video.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/projects/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/"
+        }
+      ],
+      "og": {
+        "title": "Projects: Event & Corporate Video Frankfurt | Mayorov Media",
+        "description": "Case studies from our work in Frankfurt and the Rhine-Main region: conference recording, recruiting video, interview film and same-day event video.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/projects/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 7,
+      "mixed": []
+    },
+    {
+      "url": "/en/guides/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Event Video Guides: Cost, Process, Checklists | Mayorov Media",
+      "description": "Answers to the questions organisers and companies have before a shoot: cost, process and checklists.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/guides/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/"
+        }
+      ],
+      "og": {
+        "title": "Event Video Guides: Cost, Process, Checklists | Mayorov Media",
+        "description": "Answers to the questions organisers and companies have before a shoot: cost, process and checklists.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/guides/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 4,
+      "mixed": []
+    },
+    {
+      "url": "/es/video-de-eventos-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Vídeo de eventos en Fráncfort: montaje en 48 h | Mayorov Media",
+      "description": "Vídeos de conferencias, eventos de empresa y celebraciones en Fráncfort y Rin-Meno. Paquetes fijos desde 890 €, primer montaje en 48 horas.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/video-de-eventos-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/eventfilm-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/event-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-de-eventos-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/eventfilm-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Vídeo de eventos en Fráncfort: montaje en 48 h | Mayorov Media",
+        "description": "Vídeos de conferencias, eventos de empresa y celebraciones en Fráncfort y Rin-Meno. Paquetes fijos desde 890 €, primer montaje en 48 horas.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/video-de-eventos-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 6,
+      "mixed": []
+    },
+    {
+      "url": "/es/video-de-conferencias-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Grabación de conferencias en Fráncfort | Mayorov Media",
+      "description": "Grabamos ponencias, mesas redondas y keynotes con varias cámaras: diapositivas en imagen y sonido de la mesa de sala. Precios fijos, montaje en 48 h.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/video-de-conferencias-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/konferenz-video-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/conference-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-de-conferencias-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/konferenz-video-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Grabación de conferencias en Fráncfort | Mayorov Media",
+        "description": "Grabamos ponencias, mesas redondas y keynotes con varias cámaras: diapositivas en imagen y sonido de la mesa de sala. Precios fijos, montaje en 48 h.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/video-de-conferencias-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 6,
+      "mixed": []
+    },
+    {
+      "url": "/es/fotografo-de-eventos-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Fotógrafo de eventos en Fráncfort | Mayorov Media",
+      "description": "Fotografía de conferencias y eventos de empresa en Fráncfort: escenario, público, networking y detalles, con entrega ordenada y editada.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/fotografo-de-eventos-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/eventfotograf-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/event-photographer-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/fotografo-de-eventos-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/eventfotograf-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Fotógrafo de eventos en Fráncfort | Mayorov Media",
+        "description": "Fotografía de conferencias y eventos de empresa en Fráncfort: escenario, público, networking y detalles, con entrega ordenada y editada.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/fotografo-de-eventos-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/es/video-corporativo-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Vídeo corporativo en Fráncfort | Mayorov Media",
+      "description": "Vídeos corporativos con sus empleados reales: en la oficina, en la nave, en la empresa. Planificamos el rodaje para que su actividad no se detenga.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/video-corporativo-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/imagefilm-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/corporate-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/video-corporativo-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/imagefilm-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Vídeo corporativo en Fráncfort | Mayorov Media",
+        "description": "Vídeos corporativos con sus empleados reales: en la oficina, en la nave, en la empresa. Planificamos el rodaje para que su actividad no se detenga.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/video-corporativo-frankfurt/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "ProfessionalService",
+            "PostalAddress",
+            "City",
+            "AdministrativeArea",
+            "Person",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 5,
+      "mixed": []
+    },
+    {
+      "url": "/es/proyectos/grabacion-conferencia-cumbre-medica/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Grabar una conferencia con 3 cámaras | Mayorov Media",
+      "description": "Informe de proyecto: cumbre médica de dos días con tres cámaras, mezclador de vídeo y diapositivas en imagen, con plano de cámaras y fotos del montaje.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/proyectos/grabacion-conferencia-cumbre-medica/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/konferenz-aufzeichnung-medizin-gipfel/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/conference-recording-medical-summit/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/grabacion-conferencia-cumbre-medica/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/konferenz-aufzeichnung-medizin-gipfel/"
+        }
+      ],
+      "og": {
+        "title": "Grabar una conferencia con 3 cámaras | Mayorov Media",
+        "description": "Informe de proyecto: cumbre médica de dos días con tres cámaras, mezclador de vídeo y diapositivas en imagen, con plano de cámaras y fotos del montaje.",
+        "image": "https://mayorovmedia.com/assets/img/content/konferenz-buehne-led-waende.jpg",
+        "url": "https://mayorovmedia.com/es/proyectos/grabacion-conferencia-cumbre-medica/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/es/proyectos/rodaje-hospital-quirofano/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Rodaje en hospital y quirófano: caso práctico | Mayorov Media",
+      "description": "Entrevistas con médicas y médicos, imágenes en quirófano con robótica: así grabamos en áreas sensibles de un hospital, con calma, limpieza y buena luz.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/proyectos/rodaje-hospital-quirofano/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/videodreh-klinik-op/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/hospital-video-shoot/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/rodaje-hospital-quirofano/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/videodreh-klinik-op/"
+        }
+      ],
+      "og": {
+        "title": "Rodaje en hospital y quirófano: caso práctico | Mayorov Media",
+        "description": "Entrevistas con médicas y médicos, imágenes en quirófano con robótica: así grabamos en áreas sensibles de un hospital, con calma, limpieza y buena luz.",
+        "image": "https://mayorovmedia.com/assets/img/content/klinik-interview-set-flur.jpg",
+        "url": "https://mayorovmedia.com/es/proyectos/rodaje-hospital-quirofano/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/es/proyectos/video-reclutamiento-geiger/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Vídeo de reclutamiento con empleados | Mayorov Media",
+      "description": "Informe de proyecto: vídeo de reclutamiento para Geiger con empleados reales, en el almacén, el taller y la oficina, en horizontal y en vertical.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/proyectos/video-reclutamiento-geiger/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/recruitingfilm-geiger/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/recruiting-video-geiger/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-reclutamiento-geiger/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/recruitingfilm-geiger/"
+        }
+      ],
+      "og": {
+        "title": "Vídeo de reclutamiento con empleados | Mayorov Media",
+        "description": "Informe de proyecto: vídeo de reclutamiento para Geiger con empleados reales, en el almacén, el taller y la oficina, en horizontal y en vertical.",
+        "image": "https://mayorovmedia.com/assets/img/content/interview-dreh-lager-team.jpg",
+        "url": "https://mayorovmedia.com/es/proyectos/video-reclutamiento-geiger/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 3,
+      "mixed": []
+    },
+    {
+      "url": "/es/proyectos/video-entrevista-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Vídeo de entrevistas en Fráncfort | Mayorov Media",
+      "description": "La parte de Fráncfort de una película científica sobre Paul Ehrlich: conversación a orillas del Meno y entrevista sentada en una sala histórica.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/proyectos/video-entrevista-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/interviewfilm-frankfurt-mainufer/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/interview-film-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-entrevista-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/interviewfilm-frankfurt-mainufer/"
+        }
+      ],
+      "og": {
+        "title": "Vídeo de entrevistas en Fráncfort | Mayorov Media",
+        "description": "La parte de Fráncfort de una película científica sobre Paul Ehrlich: conversación a orillas del Meno y entrevista sentada en una sala histórica.",
+        "image": "https://mayorovmedia.com/assets/img/content/interviewfilm-sitzinterview.jpg",
+        "url": "https://mayorovmedia.com/es/proyectos/video-entrevista-frankfurt/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 1,
+      "mixed": []
+    },
+    {
+      "url": "/es/proyectos/inauguracion-exposicion-museo-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Grabar la inauguración de una exposición | Mayorov Media",
+      "description": "Vestíbulo lleno, salas oscuras: cómo grabamos la inauguración de «STREIT. Eine Annäherung» en el Museum für Kommunikation de Fráncfort.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/proyectos/inauguracion-exposicion-museo-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/ausstellungseroeffnung-museum-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/exhibition-opening-museum-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/inauguracion-exposicion-museo-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/ausstellungseroeffnung-museum-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Grabar la inauguración de una exposición | Mayorov Media",
+        "description": "Vestíbulo lleno, salas oscuras: cómo grabamos la inauguración de «STREIT. Eine Annäherung» en el Museum für Kommunikation de Fráncfort.",
+        "image": "https://mayorovmedia.com/assets/img/content/ausstellungseroeffnung-foyer.jpg",
+        "url": "https://mayorovmedia.com/es/proyectos/inauguracion-exposicion-museo-frankfurt/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 2,
+      "mixed": []
+    },
+    {
+      "url": "/es/entre-bastidores/dia-de-evento/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Vídeo de evento: así es un día de rodaje | Mayorov Media",
+      "description": "Preparar el equipo, montar, grabar y editar durante el propio evento: una mirada sincera entre bastidores de un día de evento con Mayorov Media.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/entre-bastidores/dia-de-evento/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/einblicke/eventtag-hinter-den-kulissen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/insights/event-day-behind-the-scenes/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/entre-bastidores/dia-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/einblicke/eventtag-hinter-den-kulissen/"
+        }
+      ],
+      "og": {
+        "title": "Vídeo de evento: así es un día de rodaje | Mayorov Media",
+        "description": "Preparar el equipo, montar, grabar y editar durante el propio evento: una mirada sincera entre bastidores de un día de evento con Mayorov Media.",
+        "image": "https://mayorovmedia.com/assets/img/content/eventtag-transportwagen-equipment.jpg",
+        "url": "https://mayorovmedia.com/es/entre-bastidores/dia-de-evento/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 3,
+      "mixed": []
+    },
+    {
+      "url": "/es/proyectos/video-de-evento-el-mismo-dia-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Same-day edit: vídeo de evento el mismo día | Mayorov Media",
+      "description": "Informe de proyecto: vídeo de la Investment Management Exhibition 2023 en Fráncfort, grabado, montado y entregado el mismo día.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/proyectos/video-de-evento-el-mismo-dia-frankfurt/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/eventfilm-same-day-edit-frankfurt/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/same-day-edit-event-video-frankfurt/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/video-de-evento-el-mismo-dia-frankfurt/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/eventfilm-same-day-edit-frankfurt/"
+        }
+      ],
+      "og": {
+        "title": "Same-day edit: vídeo de evento el mismo día | Mayorov Media",
+        "description": "Informe de proyecto: vídeo de la Investment Management Exhibition 2023 en Fráncfort, grabado, montado y entregado el mismo día.",
+        "image": "https://mayorovmedia.com/assets/img/content/same-day-edit-ime-2023-ausstellerstand.jpg",
+        "url": "https://mayorovmedia.com/es/proyectos/video-de-evento-el-mismo-dia-frankfurt/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "VideoObject",
+            "VideoObject"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 2,
+      "mixed": []
+    },
+    {
+      "url": "/es/guias/video-entrevista-para-empresas/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Vídeo de entrevistas para empresas: proceso | Mayorov Media",
+      "description": "Cómo es un rodaje de entrevistas, cuánto dura y cómo se preparan los entrevistados, con un esquema de nuestro montaje de entrevista.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/guias/video-entrevista-para-empresas/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/interview-video-unternehmen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/corporate-interview-video/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/video-entrevista-para-empresas/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/interview-video-unternehmen/"
+        }
+      ],
+      "og": {
+        "title": "Vídeo de entrevistas para empresas: proceso | Mayorov Media",
+        "description": "Cómo es un rodaje de entrevistas, cuánto dura y cómo se preparan los entrevistados, con un esquema de nuestro montaje de entrevista.",
+        "image": "https://mayorovmedia.com/assets/img/content/klinik-interview-set-flur.jpg",
+        "url": "https://mayorovmedia.com/es/guias/video-entrevista-para-empresas/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/es/guias/grabar-una-conferencia-lista/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Grabar una conferencia: lista de comprobación | Mayorov Media",
+      "description": "Lo que conviene aclarar antes del rodaje: programa, posiciones de cámara, diapositivas, sonido, consentimientos y formatos, con calendario y precios.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/guias/grabar-una-conferencia-lista/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/konferenz-filmen-checkliste/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/filming-a-conference-checklist/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/grabar-una-conferencia-lista/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/konferenz-filmen-checkliste/"
+        }
+      ],
+      "og": {
+        "title": "Grabar una conferencia: lista de comprobación | Mayorov Media",
+        "description": "Lo que conviene aclarar antes del rodaje: programa, posiciones de cámara, diapositivas, sonido, consentimientos y formatos, con calendario y precios.",
+        "image": "https://mayorovmedia.com/assets/img/content/konferenz-hauptkamera-kontrollmonitor.jpg",
+        "url": "https://mayorovmedia.com/es/guias/grabar-una-conferencia-lista/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/es/guias/usos-del-video-de-evento/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Vídeo de evento: 6 usos de un día de rodaje | Mayorov Media",
+      "description": "Vídeo resumen, clips de ponentes, fotos de prensa, informe para patrocinadores, teaser y documentación: material para meses de un solo día de rodaje.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/guias/usos-del-video-de-evento/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/eventvideo-verwendungen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/event-video-uses/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/usos-del-video-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/eventvideo-verwendungen/"
+        }
+      ],
+      "og": {
+        "title": "Vídeo de evento: 6 usos de un día de rodaje | Mayorov Media",
+        "description": "Vídeo resumen, clips de ponentes, fotos de prensa, informe para patrocinadores, teaser y documentación: material para meses de un solo día de rodaje.",
+        "image": "https://mayorovmedia.com/assets/img/content/bts-kameramann-gimbal-messehalle-frankfurt.jpg",
+        "url": "https://mayorovmedia.com/es/guias/usos-del-video-de-evento/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/es/guias/cuanto-cuesta-un-video-de-evento/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "¿Cuánto cuesta un vídeo de evento? | Mayorov Media",
+      "description": "Vídeo de evento desde 890 €: qué incluyen nuestros paquetes, qué factores determinan el precio y cómo encontrar el paquete adecuado para su evento.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/guias/cuanto-cuesta-un-video-de-evento/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/eventfilm-kosten/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/event-video-cost/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/cuanto-cuesta-un-video-de-evento/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/eventfilm-kosten/"
+        }
+      ],
+      "og": {
+        "title": "¿Cuánto cuesta un vídeo de evento? | Mayorov Media",
+        "description": "Vídeo de evento desde 890 €: qué incluyen nuestros paquetes, qué factores determinan el precio y cómo encontrar el paquete adecuado para su evento.",
+        "image": "https://mayorovmedia.com/assets/img/content/bts-kameramann-dreh-kongress-frankfurt.jpg",
+        "url": "https://mayorovmedia.com/es/guias/cuanto-cuesta-un-video-de-evento/",
+        "type": "article"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Article",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem",
+            "ListItem",
+            "FAQPage",
+            "Question",
+            "Answer",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/es/proyectos/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Proyectos de vídeo en Fráncfort | Mayorov Media",
+      "description": "Casos prácticos de Fráncfort y Rin-Meno: grabación de conferencias, vídeo de reclutamiento, entrevistas y vídeo de evento el mismo día.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/proyectos/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/projekte/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/projects/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/proyectos/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/projekte/"
+        }
+      ],
+      "og": {
+        "title": "Proyectos de vídeo en Fráncfort | Mayorov Media",
+        "description": "Casos prácticos de Fráncfort y Rin-Meno: grabación de conferencias, vídeo de reclutamiento, entrevistas y vídeo de evento el mismo día.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/proyectos/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 7,
+      "mixed": []
+    },
+    {
+      "url": "/es/guias/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Guías de vídeo de eventos: precios y proceso | Mayorov Media",
+      "description": "Respuestas a las preguntas que organizadores y empresas se hacen antes de un rodaje: precios, proceso y listas de comprobación.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/guias/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/ratgeber/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/guides/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/guias/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/ratgeber/"
+        }
+      ],
+      "og": {
+        "title": "Guías de vídeo de eventos: precios y proceso | Mayorov Media",
+        "description": "Respuestas a las preguntas que organizadores y empresas se hacen antes de un rodaje: precios, proceso y listas de comprobación.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/guias/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 4,
+      "mixed": []
+    },
+    {
+      "url": "/blog/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Blog: Eventfilm & Eventfotografie in Frankfurt | Mayorov Media",
+      "description": "Einblicke in Dreharbeiten, Abläufe und Tipps rund um Eventfilm und Eventfotografie in Frankfurt und Rhein-Main.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/blog/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "Blog: Eventfilm & Eventfotografie in Frankfurt | Mayorov Media",
+        "description": "Einblicke in Dreharbeiten, Abläufe und Tipps rund um Eventfilm und Eventfotografie in Frankfurt und Rhein-Main.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/blog/",
+        "type": "website"
+      },
+      "jsonld": [],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 4,
+      "mixed": []
+    },
+    {
+      "url": "/buchen/?paket=2h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm-Paket buchen: 2, 4 oder 8 Stunden | Mayorov Media",
+      "description": "Eventfilm in Frankfurt online buchen: Paket für 2, 4 oder 8 Stunden wählen, auf Wunsch 40 Fotos dazu, Datum eintragen – wir bestätigen per E-Mail.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/buchen/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Eventfilm-Paket buchen: 2, 4 oder 8 Stunden | Mayorov Media",
+        "description": "Eventfilm in Frankfurt online buchen: Paket für 2, 4 oder 8 Stunden wählen, auf Wunsch 40 Fotos dazu, Datum eintragen – wir bestätigen per E-Mail.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/buchen/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    },
+    {
+      "url": "/buchen/?paket=4h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm-Paket buchen: 2, 4 oder 8 Stunden | Mayorov Media",
+      "description": "Eventfilm in Frankfurt online buchen: Paket für 2, 4 oder 8 Stunden wählen, auf Wunsch 40 Fotos dazu, Datum eintragen – wir bestätigen per E-Mail.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/buchen/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Eventfilm-Paket buchen: 2, 4 oder 8 Stunden | Mayorov Media",
+        "description": "Eventfilm in Frankfurt online buchen: Paket für 2, 4 oder 8 Stunden wählen, auf Wunsch 40 Fotos dazu, Datum eintragen – wir bestätigen per E-Mail.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/buchen/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    },
+    {
+      "url": "/buchen/?paket=8h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Eventfilm-Paket buchen: 2, 4 oder 8 Stunden | Mayorov Media",
+      "description": "Eventfilm in Frankfurt online buchen: Paket für 2, 4 oder 8 Stunden wählen, auf Wunsch 40 Fotos dazu, Datum eintragen – wir bestätigen per E-Mail.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/buchen/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Eventfilm-Paket buchen: 2, 4 oder 8 Stunden | Mayorov Media",
+        "description": "Eventfilm in Frankfurt online buchen: Paket für 2, 4 oder 8 Stunden wählen, auf Wunsch 40 Fotos dazu, Datum eintragen – wir bestätigen per E-Mail.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/buchen/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    },
+    {
+      "url": "/datenschutz/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Datenschutzerklärung | Mayorov Media",
+      "description": "Datenschutzerklärung von Mayorov Media.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/datenschutz/",
+      "robots": "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "Datenschutzerklärung | Mayorov Media",
+        "description": "Datenschutzerklärung von Mayorov Media.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/datenschutz/",
+        "type": "website"
+      },
+      "jsonld": [],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/impressum/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "de",
+      "title": "Impressum | Mayorov Media",
+      "description": "Impressum von Mayorov Media, Frankfurt am Main.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/impressum/",
+      "robots": "noindex, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [],
+      "og": {
+        "title": "Impressum | Mayorov Media",
+        "description": "Impressum von Mayorov Media, Frankfurt am Main.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/impressum/",
+        "type": "website"
+      },
+      "jsonld": [],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": []
+    },
+    {
+      "url": "/en/booking/?paket=2h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Book Event Video in Frankfurt: 2, 4 or 8 Hours | Mayorov Media",
+      "description": "Book your event film in Frankfurt online: choose a 2, 4 or 8-hour package, add 40 photos if you like, enter your date – we confirm by email.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/booking/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Book Event Video in Frankfurt: 2, 4 or 8 Hours | Mayorov Media",
+        "description": "Book your event film in Frankfurt online: choose a 2, 4 or 8-hour package, add 40 photos if you like, enter your date – we confirm by email.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/booking/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    },
+    {
+      "url": "/en/booking/?paket=4h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Book Event Video in Frankfurt: 2, 4 or 8 Hours | Mayorov Media",
+      "description": "Book your event film in Frankfurt online: choose a 2, 4 or 8-hour package, add 40 photos if you like, enter your date – we confirm by email.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/booking/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Book Event Video in Frankfurt: 2, 4 or 8 Hours | Mayorov Media",
+        "description": "Book your event film in Frankfurt online: choose a 2, 4 or 8-hour package, add 40 photos if you like, enter your date – we confirm by email.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/booking/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    },
+    {
+      "url": "/en/booking/?paket=8h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "en",
+      "title": "Book Event Video in Frankfurt: 2, 4 or 8 Hours | Mayorov Media",
+      "description": "Book your event film in Frankfurt online: choose a 2, 4 or 8-hour package, add 40 photos if you like, enter your date – we confirm by email.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/en/booking/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Book Event Video in Frankfurt: 2, 4 or 8 Hours | Mayorov Media",
+        "description": "Book your event film in Frankfurt online: choose a 2, 4 or 8-hour package, add 40 photos if you like, enter your date – we confirm by email.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/en/booking/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    },
+    {
+      "url": "/es/reservar/?paket=2h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Reservar vídeo de eventos en Fráncfort | Mayorov Media",
+      "description": "Reserve en línea su vídeo de evento en Fráncfort: elija un paquete de 2, 4 u 8 horas, añada 40 fotos si quiere e indique la fecha. Confirmamos por correo.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/reservar/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Reservar vídeo de eventos en Fráncfort | Mayorov Media",
+        "description": "Reserve en línea su vídeo de evento en Fráncfort: elija un paquete de 2, 4 u 8 horas, añada 40 fotos si quiere e indique la fecha. Confirmamos por correo.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/reservar/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    },
+    {
+      "url": "/es/reservar/?paket=4h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Reservar vídeo de eventos en Fráncfort | Mayorov Media",
+      "description": "Reserve en línea su vídeo de evento en Fráncfort: elija un paquete de 2, 4 u 8 horas, añada 40 fotos si quiere e indique la fecha. Confirmamos por correo.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/reservar/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Reservar vídeo de eventos en Fráncfort | Mayorov Media",
+        "description": "Reserve en línea su vídeo de evento en Fráncfort: elija un paquete de 2, 4 u 8 horas, añada 40 fotos si quiere e indique la fecha. Confirmamos por correo.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/reservar/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    },
+    {
+      "url": "/es/reservar/?paket=8h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html",
+      "lang": "es",
+      "title": "Reservar vídeo de eventos en Fráncfort | Mayorov Media",
+      "description": "Reserve en línea su vídeo de evento en Fráncfort: elija un paquete de 2, 4 u 8 horas, añada 40 fotos si quiere e indique la fecha. Confirmamos por correo.",
+      "h1": 1,
+      "canonical": "https://mayorovmedia.com/es/reservar/",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "hreflang": [
+        {
+          "lang": "de",
+          "href": "https://mayorovmedia.com/buchen/"
+        },
+        {
+          "lang": "en",
+          "href": "https://mayorovmedia.com/en/booking/"
+        },
+        {
+          "lang": "es",
+          "href": "https://mayorovmedia.com/es/reservar/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://mayorovmedia.com/buchen/"
+        }
+      ],
+      "og": {
+        "title": "Reservar vídeo de eventos en Fráncfort | Mayorov Media",
+        "description": "Reserve en línea su vídeo de evento en Fráncfort: elija un paquete de 2, 4 u 8 horas, añada 40 fotos si quiere e indique la fecha. Confirmamos por correo.",
+        "image": "https://mayorovmedia.com/assets/img/share.jpg",
+        "url": "https://mayorovmedia.com/es/reservar/",
+        "type": "website"
+      },
+      "jsonld": [
+        {
+          "ok": true,
+          "types": [
+            "Service",
+            "Offer",
+            "Offer",
+            "Offer",
+            "BreadcrumbList",
+            "ListItem",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgNoAlt": [],
+      "imgEmptyAlt": 0,
+      "mixed": [],
+      "variant": true
+    }
+  ]
+}

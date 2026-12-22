@@ -1,0 +1,29 @@
+{
+  "id": "J-12",
+  "title": "Interne Budgetfreigabe",
+  "entry": "/preise/",
+  "goal": "Preis netto/brutto für Freigabe weitergeben",
+  "status": "Pass",
+  "interactions": 4,
+  "clicks": 4,
+  "inputs": 0,
+  "keys": 0,
+  "seconds": 1,
+  "sent": 0,
+  "checks": {
+    "nettoUndBrutto": true,
+    "alleKombinationen": true,
+    "teilenLink": true,
+    "linkStelltAuswahlHer": true
+  },
+  "notes": "http://127.0.0.1:8102/buchen/?leistung=eventfilm&paket=4h&fotos=1",
+  "error": null,
+  "jsErrors": [],
+  "steps": [
+    "Klick a[href*=\"paket=4h\"]",
+    "Haken extras=photos",
+    "Klick form.rq [data-act=\"share\"]"
+  ],
+  "payloadExcerpt": null,
+  "screenshot": "journeys/J-12.jpg"
+}

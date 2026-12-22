@@ -1,0 +1,205 @@
+"""V2: neue Navigation und neue Seiten (Leistungen, Preise und Pakete, Über uns, Kontakt) in DE/EN/ES.
+
+Nur bestätigte Angaben (README „Feste Regeln“, FAQ von V1). Was nicht bestätigt ist, steht als „Auf Anfrage“
+und ist in BUSINESS_DECISIONS.md mit BD-Nummer gelistet.
+"""
+
+V2_PATHS = {
+    "de": {"services": "leistungen/", "prices": "preise/", "about": "ueber-uns/", "contact": "kontakt/", "refs": "projekte/"},
+    "en": {"services": "en/services/", "prices": "en/prices/", "about": "en/about/", "contact": "en/contact/", "refs": "en/projects/"},
+    "es": {"services": "es/servicios/", "prices": "es/precios/", "about": "es/sobre-nosotros/", "contact": "es/contacto/", "refs": "es/proyectos/"},
+}
+
+NAV = {
+    "de": {"items": [("Leistungen", "services"), ("Preise und Pakete", "prices"), ("Referenzen", "refs"), ("Über uns", "about"), ("FAQ", "faq"), ("Kontakt", "contact")],
+           "cta": "Projekt anfragen", "cta_short": "Anfragen"},
+    "en": {"items": [("Services", "services"), ("Prices & packages", "prices"), ("References", "refs"), ("About us", "about"), ("FAQ", "faq"), ("Contact", "contact")],
+           "cta": "Request a project", "cta_short": "Request"},
+    "es": {"items": [("Servicios", "services"), ("Precios y paquetes", "prices"), ("Referencias", "refs"), ("Sobre nosotros", "about"), ("Preguntas", "faq"), ("Contacto", "contact")],
+           "cta": "Solicitar proyecto", "cta_short": "Solicitar"},
+}
+
+FOOT_MORE = {
+    "de": [("Preise und Pakete", "prices"), ("Referenzen &amp; Fallbeispiele", "refs"), ("Über uns", "about"), ("Ratgeber", "ratgeber/"), ("Blog", "blog/"), ("Häufige Fragen", "faq"), ("Kontakt", "contact"), ("Projekt anfragen", "book")],
+    "en": [("Prices &amp; packages", "prices"), ("References &amp; case studies", "refs"), ("About us", "about"), ("Guides", "en/guides/"), ("FAQ", "faq"), ("Contact", "contact"), ("Request a project", "book"), ("Blog (German)", "blog/")],
+    "es": [("Precios y paquetes", "prices"), ("Referencias y casos prácticos", "refs"), ("Sobre nosotros", "about"), ("Guías", "es/guias/"), ("Preguntas frecuentes", "faq"), ("Contacto", "contact"), ("Solicitar proyecto", "book"), ("Blog (en alemán)", "blog/")],
+}
+
+HERO = {
+    "de": {"h1": "Eventfilme und Eventfotografie für Unternehmen.",
+           "p": "Professionelle Eventvideos und Eventfotos für Messen, Konferenzen und Firmenveranstaltungen in Frankfurt und Rhein-Main. Transparente Paketpreise ab {{PRICE:2h}} netto. Erster Videoschnitt innerhalb von 48 Stunden.",
+           "kicker": "Eventfilm · Eventfotografie · Konferenzaufzeichnung",
+           "cta": "Passendes Paket finden", "cta2": "Referenzen ansehen"},
+    "en": {"h1": "Event videos and event photography for businesses.",
+           "p": "Professional event videos and photos for trade fairs, conferences and corporate events in Frankfurt and the Rhine-Main area. Transparent package prices from {{PRICE:2h}} net. First video cut within 48 hours.",
+           "kicker": "Event video · Event photography · Conference recording",
+           "cta": "Find the right package", "cta2": "View references"},
+    "es": {"h1": "Vídeo y fotografía de eventos para empresas.",
+           "p": "Vídeos y fotos profesionales de ferias, congresos y eventos de empresa en Fráncfort y la región Rin-Meno. Paquetes con precios transparentes desde {{PRICE:2h}} sin IVA. Primer montaje del vídeo en un máximo de 48 horas.",
+           "kicker": "Vídeo de eventos · Fotografía de eventos · Grabación de congresos",
+           "cta": "Encontrar el paquete adecuado", "cta2": "Ver referencias"},
+}
+
+NET = {"de": "netto", "en": "net", "es": "sin IVA"}
+
+SERVICES_PAGE = {
+    "de": {"title": "Leistungen: Eventfilm, Eventfotografie, Konferenz, Imagefilm | Mayorov Media",
+           "desc": "Alle Leistungen von Mayorov Media im Überblick: Eventfilm, Eventfotografie, Foto + Video, Konferenzaufzeichnung, Imagefilm und Recruitingvideo in Frankfurt und Rhein-Main.",
+           "h1": "Leistungen", "intro": "Für Unternehmen, Agenturen, Messen, Konferenzen und Eventveranstalter. Für Eventfilme gibt es feste Pakete, alles andere kalkulieren wir individuell.",
+           "photovideo": ("Foto + Video", "Eventfilm-Paket mit 40 bearbeiteten Fotos – für {{PRICE:photos}} netto zusätzlich zum Paketpreis."),
+           "extras_h": "Zusatzleistungen", "extras_p": "Auf Anfrage, jeweils mit Preis im Angebot: zusätzliche Stunden, weitere Kameraperson, Kurzinterviews, Untertitel, Hochformat für Social Media, Drohnenaufnahmen, Schnitt am selben Tag und Livestream.",
+           "region_h": "Einsatzgebiet", "region_p": "Unsere Pakete sind für Events in Frankfurt und im Rhein-Main-Gebiet kalkuliert. Für Einsätze außerhalb der Region erhalten Sie vorab ein Angebot, in dem alle Kosten stehen. Mehr: <a href=\"{{ROOT}}videograf-frankfurt/\">Videograf in Frankfurt</a> · <a href=\"{{ROOT}}eventfilm-rhein-main/\">Eventfilm im Rhein-Main-Gebiet</a>.",
+           "prices_link": "Preise und Pakete vergleichen", "more": "Mehr erfahren", "from": "ab", "ask": "Preis auf Anfrage"},
+    "en": {"title": "Services: Event Video, Photography, Conferences | Mayorov Media",
+           "desc": "All Mayorov Media services at a glance: event video, event photography, photo + video, conference recording, corporate and recruiting videos in Frankfurt and the Rhine-Main area.",
+           "h1": "Services", "intro": "For companies, agencies, trade fairs, conferences and event organisers. Event videos come in fixed packages; everything else is quoted individually.",
+           "photovideo": ("Photo + video", "Event video package with 40 edited photos – {{PRICE:photos}} net on top of the package price."),
+           "extras_h": "Extras", "extras_p": "On request, each priced in your quote: additional hours, an additional camera operator, short interviews, subtitles, vertical versions for social media, drone footage, same-day edit and livestream.",
+           "region_h": "Service area", "region_p": "Our packages are priced for events in Frankfurt and the Rhine-Main area. For jobs outside the region you receive a quote listing all costs in advance.",
+           "prices_link": "Compare prices and packages", "more": "Learn more", "from": "from", "ask": "Price on request"},
+    "es": {"title": "Servicios: vídeo y fotografía de eventos, congresos | Mayorov Media",
+           "desc": "Todos los servicios de Mayorov Media: vídeo de eventos, fotografía de eventos, foto + vídeo, grabación de congresos y vídeos corporativos y de captación en Fráncfort y la región Rin-Meno.",
+           "h1": "Servicios", "intro": "Para empresas, agencias, ferias, congresos y organizadores de eventos. Los vídeos de eventos tienen paquetes fijos; todo lo demás lo presupuestamos a medida.",
+           "photovideo": ("Foto + vídeo", "Paquete de vídeo de evento con 40 fotos editadas: {{PRICE:photos}} sin IVA además del precio del paquete."),
+           "extras_h": "Servicios adicionales", "extras_p": "A consultar, con precio en el presupuesto: horas adicionales, operador de cámara adicional, entrevistas breves, subtítulos, formato vertical para redes sociales, tomas con dron, montaje el mismo día y retransmisión en directo.",
+           "region_h": "Zona de trabajo", "region_p": "Nuestros paquetes están calculados para eventos en Fráncfort y la región Rin-Meno. Para trabajos fuera de la región recibe antes un presupuesto con todos los costes.",
+           "prices_link": "Comparar precios y paquetes", "more": "Más información", "from": "desde", "ask": "Precio a consultar"},
+}
+
+# Leistungsmatrix: (Zeile, Werte je Paket oder ein Wert für alle). "?" = Auf Anfrage (offene Geschäftsentscheidung)
+PRICES_PAGE = {
+    "de": {"title": "Preise und Pakete: Eventfilm ab {{PRICE:2h}} netto | Mayorov Media",
+           "desc": "Eventfilm-Pakete mit 2, 4 oder 8 Stunden Drehzeit: {{PRICE:2h}}, {{PRICE:4h}} oder {{PRICE:8h}} netto, 40 Fotos für {{PRICE:photos}} netto dazu. Alle Leistungen im Vergleich, Preise mit und ohne MwSt.",
+           "h1": "Preise und Pakete", "intro": "Feste Pakete für Eventfilme. Alle Preise sind Nettopreise zuzüglich 19 % MwSt.; den Bruttobetrag sehen Sie direkt darunter. Was keinen festen Preis hat, steht als „auf Anfrage“ und kommt mit Preis in Ihr Angebot – nichts davon ist versteckt.",
+           "gross": "brutto inkl. 19 % MwSt.", "choose": "Paket anfragen", "photos_h": "Fotos dazu", "photos_p": "40 bearbeitete Fotos zu jedem Paket für {{PRICE:photos}} netto ({{GROSS:photos}} brutto). Lieferung spätestens am Tag nach dem Event.",
+           "sums_h": "Alle Kombinationen", "sums_cols": ("Auswahl", "Netto", "Brutto (19 % MwSt.)"), "with_photos": "+ Fotos",
+           "matrix_h": "Leistungen im Vergleich", "matrix_cap": "Leistungsumfang der Eventfilm-Pakete", "row_h": "Leistung",
+           "ask": "auf Anfrage", "incl": "inklusive",
+           "rows": [
+               ("Drehzeit vor Ort", ["2 Std.", "4 Std.", "8 Std."]),
+               ("Auflösung", ["Full HD", "4K", "4K"]),
+               ("Schnitt (Postproduktion)", "inklusive"),
+               ("Lizenzierte Musik", "inklusive"),
+               ("Korrekturrunden", ["keine¹", "2", "3"]),
+               ("Erster Videoschnitt", "innerhalb von 48 Std. nach dem Event"),
+               ("Filmlänge (Highlightfilm)", "meist 60 Sek. bis gut 2 Min."),
+               ("Team (Kamera, Foto)", "richtet sich nach Ihrem Event"),
+               ("Nutzungsrechte", "inklusive: Social Media, Website, interne Kommunikation, Bewerbung der nächsten Veranstaltung²"),
+               ("40 bearbeitete Fotos", "+ {{PRICE:photos}} netto, Lieferung spätestens am Tag nach dem Event"),
+               ("Einsatzgebiet zum Paketpreis", "Frankfurt und Rhein-Main; außerhalb individuelles Angebot"),
+               ("Anzahl Videos / weitere Fassungen", "?"), ("Hochformat für Social Media", "?"), ("Kurzinterviews / O-Töne", "?"),
+               ("Untertitel", "?"), ("Zusätzliche Stunden", "?"), ("Weitere Kameraperson", "?"), ("Drohnenaufnahmen", "?"),
+               ("Schnitt am selben Tag", "?"), ("Finale Lieferung", "?"), ("Rohmaterial", "?"), ("Fahrtkosten außerhalb Rhein-Main", "?"), ("Aufbauzeit", "?"),
+           ],
+           "notes": ["¹ Personen, die nicht gezeigt werden möchten, nehmen wir in jedem Paket heraus – auch im Kompaktpaket.",
+                     "² Nutzung für Paid Media, TV/Kino oder Weitergabe an Dritte klären wir im Angebot."],
+           "custom_h": "Nicht das Passende dabei?", "custom_p": "Konferenzaufzeichnungen, reine Eventfotografie, mehrtägige Events, Imagefilme und Recruitingvideos kalkulieren wir individuell. Beschreiben Sie uns Ihr Vorhaben – Sie erhalten ein Angebot mit allen Kosten.",
+           "custom_btn": "Individuell anfragen", "help_h": "Welches Paket passt?",
+           "help": [("Kompakt", "Ein paar Eindrücke für Social Media, das Programm wiederholt sich."), ("Halbtag", "Ein Abendevent mit Reden, Buffet und Networking."), ("Ganztag", "Konferenz, Townhall-Meeting oder Teamevent mit Programm.")],
+           "share": "Link zu diesem Paket"},
+    "en": {"title": "Prices & Packages: Event Video from {{PRICE:2h}} net | Mayorov Media",
+           "desc": "Event video packages with 2, 4 or 8 hours of filming: {{PRICE:2h}}, {{PRICE:4h}} or {{PRICE:8h}} net, add 40 photos for {{PRICE:photos}} net. All deliverables compared, prices with and without VAT.",
+           "h1": "Prices and packages", "intro": "Fixed packages for event videos. All prices are net prices plus 19% German VAT; the gross amount is shown directly below. Anything without a fixed price is marked “on request” and priced in your quote – nothing is hidden.",
+           "gross": "gross incl. 19% VAT", "choose": "Request this package", "photos_h": "Add photos", "photos_p": "40 edited photos with any package for {{PRICE:photos}} net ({{GROSS:photos}} gross). Delivered by the day after the event at the latest.",
+           "sums_h": "All combinations", "sums_cols": ("Selection", "Net", "Gross (19% VAT)"), "with_photos": "+ photos",
+           "matrix_h": "Deliverables compared", "matrix_cap": "Scope of the event video packages", "row_h": "Deliverable",
+           "ask": "on request", "incl": "included",
+           "rows": [
+               ("Filming time on site", ["2 h", "4 h", "8 h"]),
+               ("Resolution", ["Full HD", "4K", "4K"]),
+               ("Editing (post-production)", "included"),
+               ("Licensed music", "included"),
+               ("Revision rounds", ["none¹", "2", "3"]),
+               ("First video cut", "within 48 h after the event"),
+               ("Length (highlight video)", "usually 60 sec. to just over 2 min."),
+               ("Crew (camera, photo)", "depends on your event"),
+               ("Usage rights", "included: social media, website, internal communication, promoting your next event²"),
+               ("40 edited photos", "+ {{PRICE:photos}} net, delivered by the day after the event at the latest"),
+               ("Area covered by package prices", "Frankfurt and Rhine-Main; elsewhere individual quote"),
+               ("Number of videos / extra versions", "?"), ("Vertical version for social media", "?"), ("Short interviews / sound bites", "?"),
+               ("Subtitles", "?"), ("Additional hours", "?"), ("Additional camera operator", "?"), ("Drone footage", "?"),
+               ("Same-day edit", "?"), ("Final delivery", "?"), ("Raw footage", "?"), ("Travel costs outside Rhine-Main", "?"), ("Set-up time", "?"),
+           ],
+           "notes": ["¹ People who do not want to appear are removed in every package – including the Compact package.",
+                     "² Use for paid media, TV/cinema or passing on to third parties is agreed in the quote."],
+           "custom_h": "Nothing quite right?", "custom_p": "Conference recordings, photography only, multi-day events, corporate and recruiting videos are quoted individually. Describe your project and you will receive a quote listing all costs.",
+           "custom_btn": "Request a custom quote", "help_h": "Which package fits?",
+           "help": [("Compact", "A few impressions for social media; the programme repeats itself."), ("Half day", "An evening event with speeches, buffet and networking."), ("Full day", "Conference, town hall meeting or team event with a programme.")],
+           "share": "Link to this package"},
+    "es": {"title": "Precios y paquetes: vídeo de evento desde {{PRICE:2h}} | Mayorov Media",
+           "desc": "Paquetes de vídeo de eventos con 2, 4 u 8 horas de grabación: {{PRICE:2h}}, {{PRICE:4h}} o {{PRICE:8h}} sin IVA; 40 fotos por {{PRICE:photos}} más. Todas las prestaciones comparadas, precios con y sin IVA.",
+           "h1": "Precios y paquetes", "intro": "Paquetes fijos para vídeos de eventos. Todos los precios son netos, más el 19 % de IVA alemán; el importe bruto figura justo debajo. Lo que no tiene precio fijo aparece como «a consultar» y se incluye con precio en su presupuesto: nada queda oculto.",
+           "gross": "bruto con 19 % de IVA", "choose": "Solicitar este paquete", "photos_h": "Añadir fotos", "photos_p": "40 fotos editadas con cualquier paquete por {{PRICE:photos}} sin IVA ({{GROSS:photos}} con IVA). Entrega, como muy tarde, al día siguiente del evento.",
+           "sums_h": "Todas las combinaciones", "sums_cols": ("Selección", "Sin IVA", "Con IVA (19 %)"), "with_photos": "+ fotos",
+           "matrix_h": "Prestaciones comparadas", "matrix_cap": "Alcance de los paquetes de vídeo de eventos", "row_h": "Prestación",
+           "ask": "a consultar", "incl": "incluido",
+           "rows": [
+               ("Tiempo de grabación", ["2 h", "4 h", "8 h"]),
+               ("Resolución", ["Full HD", "4K", "4K"]),
+               ("Montaje (posproducción)", "incluido"),
+               ("Música con licencia", "incluida"),
+               ("Rondas de correcciones", ["ninguna¹", "2", "3"]),
+               ("Primer montaje", "en un máximo de 48 h tras el evento"),
+               ("Duración (vídeo resumen)", "normalmente de 60 s a algo más de 2 min"),
+               ("Equipo (cámara, foto)", "según su evento"),
+               ("Derechos de uso", "incluidos: redes sociales, web, comunicación interna, promoción de su próximo evento²"),
+               ("40 fotos editadas", "+ {{PRICE:photos}} sin IVA, entrega como muy tarde al día siguiente del evento"),
+               ("Zona incluida en el precio", "Fráncfort y Rin-Meno; fuera, presupuesto individual"),
+               ("Número de vídeos / versiones adicionales", "?"), ("Formato vertical para redes sociales", "?"), ("Entrevistas breves / declaraciones", "?"),
+               ("Subtítulos", "?"), ("Horas adicionales", "?"), ("Operador de cámara adicional", "?"), ("Tomas con dron", "?"),
+               ("Montaje el mismo día", "?"), ("Entrega final", "?"), ("Material en bruto", "?"), ("Desplazamiento fuera de Rin-Meno", "?"), ("Tiempo de montaje", "?"),
+           ],
+           "notes": ["¹ Las personas que no quieren aparecer se eliminan en todos los paquetes, también en el compacto.",
+                     "² El uso en medios pagados, TV/cine o la cesión a terceros se acuerda en el presupuesto."],
+           "custom_h": "¿No encuentra lo que busca?", "custom_p": "Las grabaciones de congresos, la fotografía sola, los eventos de varios días y los vídeos corporativos o de captación se presupuestan a medida. Describa su proyecto y recibirá un presupuesto con todos los costes.",
+           "custom_btn": "Solicitar presupuesto a medida", "help_h": "¿Qué paquete encaja?",
+           "help": [("Compacto", "Algunas impresiones para redes sociales; el programa se repite."), ("Medio día", "Un evento de tarde con discursos, bufé y networking."), ("Día completo", "Congreso, reunión general o evento de equipo con programa.")],
+           "share": "Enlace a este paquete"},
+}
+
+ABOUT_PAGE = {
+    "de": {"title": "Über uns: Mayorov Media, Eventfilm in Frankfurt | Mayorov Media",
+           "desc": "Mayorov Media aus Frankfurt: zehn Jahre, mehr als 400 Events, gelisteter Dienstleister der Messe Frankfurt. Team, Arbeitsweise, Referenzen und Arbeitssprachen.",
+           "h1": "Über uns", "lang_h": "Sprachen", "lang_p": "Wir arbeiten auf Deutsch und Englisch – vor Ort, in der Abstimmung und in der Kommunikation mit Ihnen. Die Website gibt es zusätzlich auf Spanisch.",
+           "office_h": "Büro", "office_p": "Mayorov Media · Platz der Einheit 2 · 60327 Frankfurt am Main (kein Postempfang; Anschrift für Post siehe Impressum).",
+           "how_h": "So arbeiten wir", "refs_h": "Referenzen", "track_h": "Erfahrung"},
+    "en": {"title": "About Us: Mayorov Media, Event Video in Frankfurt | Mayorov Media",
+           "desc": "Mayorov Media from Frankfurt: ten years, more than 400 events, listed service provider of Messe Frankfurt. Team, way of working, references and working languages.",
+           "h1": "About us", "lang_h": "Languages", "lang_p": "We work in German and English – on site, when planning and when communicating with you. This website is also available in Spanish.",
+           "office_h": "Office", "office_p": "Mayorov Media · Platz der Einheit 2 · 60327 Frankfurt am Main, Germany (no mail delivery; postal address see imprint).",
+           "how_h": "How we work", "refs_h": "References", "track_h": "Experience"},
+    "es": {"title": "Sobre nosotros: Mayorov Media en Fráncfort | Mayorov Media",
+           "desc": "Mayorov Media, de Fráncfort: diez años, más de 400 eventos, proveedor listado de Messe Frankfurt. Equipo, forma de trabajar, referencias e idiomas de trabajo.",
+           "h1": "Sobre nosotros", "lang_h": "Idiomas", "lang_p": "Trabajamos en alemán e inglés: en el lugar, en la planificación y en la comunicación con usted. Este sitio web también está disponible en español.",
+           "office_h": "Oficina", "office_p": "Mayorov Media · Platz der Einheit 2 · 60327 Frankfurt am Main, Alemania (sin recepción de correo; dirección postal en el aviso legal).",
+           "how_h": "Así trabajamos", "refs_h": "Referencias", "track_h": "Experiencia"},
+}
+
+CONTACT_PAGE = {
+    "de": {"title": "Kontakt: Mayorov Media, Frankfurt | Mayorov Media", "desc": "Kontakt zu Mayorov Media: Telefon, E-Mail und Nachricht. Für Eventfilm-Pakete direkt die unverbindliche Projektanfrage nutzen.",
+           "h1": "Kontakt", "intro": "Rufen Sie an, schreiben Sie eine E-Mail oder nutzen Sie das Formular. Für ein Eventfilm-Paket geht es mit der Projektanfrage am schnellsten.",
+           "or": "Sie wissen schon, was Sie brauchen?", "ways_h": "So erreichen Sie uns"},
+    "en": {"title": "Contact: Mayorov Media, Frankfurt | Mayorov Media", "desc": "Contact Mayorov Media: phone, email or message. For event video packages, use the non-binding project request.",
+           "h1": "Contact", "intro": "Call us, send an email or use the form. For an event video package the project request is the quickest way.",
+           "or": "Already know what you need?", "ways_h": "How to reach us"},
+    "es": {"title": "Contacto: Mayorov Media, Fráncfort | Mayorov Media", "desc": "Contacto con Mayorov Media: teléfono, correo o mensaje. Para paquetes de vídeo de eventos, use la solicitud de proyecto sin compromiso.",
+           "h1": "Contacto", "intro": "Llámenos, escríbanos un correo o use el formulario. Para un paquete de vídeo de evento, lo más rápido es la solicitud de proyecto.",
+           "or": "¿Ya sabe lo que necesita?", "ways_h": "Cómo contactarnos"},
+}
+
+# Leistungsseiten: passende Vorauswahl im Anfrageformular (TC-36) und passende Randspalte je Leistung
+SVC_OF = {"/eventfilm-frankfurt/": "eventfilm", "/konferenz-video-frankfurt/": "konferenz", "/eventfotograf-frankfurt/": "fotografie",
+          "/imagefilm-frankfurt/": "imagefilm", "/videograf-frankfurt/": "eventfilm", "/eventfilm-rhein-main/": "eventfilm",
+          "/projekte/konferenz-aufzeichnung-medizin-gipfel/": "konferenz", "/projekte/recruitingfilm-geiger/": "imagefilm",
+          "/projekte/videodreh-klinik-op/": "imagefilm", "/projekte/interviewfilm-frankfurt-mainufer/": "imagefilm",
+          "/projekte/ausstellungseroeffnung-museum-frankfurt/": "eventfilm", "/projekte/eventfilm-same-day-edit-frankfurt/": "eventfilm",
+          "/einblicke/eventtag-hinter-den-kulissen/": "eventfilm", "/ratgeber/konferenz-filmen-checkliste/": "konferenz",
+          "/ratgeber/interview-video-unternehmen/": "imagefilm"}
+SIDE = {
+    "de": {"konferenz": ("Konferenz filmen", ["Highlightfilm: Eventfilm-Pakete ab {{PRICE:2h}} netto", "Vollständige Aufzeichnung, mehrere Bühnen, Livestream: individuelles Angebot", "Lieferzeit legen wir im Angebot fest"], "Preise netto, zzgl. 19 % MwSt."),
+           "fotografie": ("Eventfotos", ["40 bearbeitete Fotos für {{PRICE:photos}} netto zu jedem Eventfilm-Paket", "Lieferung spätestens am Tag nach dem Event", "Nur Fotografie oder mehr Fotos: individuelles Angebot"], "Preise netto, zzgl. 19 % MwSt.")},
+    "en": {"konferenz": ("Conference filming", ["Highlight video: event video packages from {{PRICE:2h}} net", "Full recording, several stages, livestream: individual quote", "Delivery time is set in the quote"], "Net prices, plus 19% VAT"),
+           "fotografie": ("Event photos", ["40 edited photos for {{PRICE:photos}} net with any event video package", "Delivered by the day after the event at the latest", "Photography only or more photos: individual quote"], "Net prices, plus 19% VAT")},
+    "es": {"konferenz": ("Grabar un congreso", ["Vídeo resumen: paquetes de vídeo de evento desde {{PRICE:2h}} sin IVA", "Grabación completa, varios escenarios, directo: presupuesto individual", "El plazo de entrega se fija en el presupuesto"], "Precios sin IVA, más 19 % de IVA"),
+           "fotografie": ("Fotos de eventos", ["40 fotos editadas por {{PRICE:photos}} sin IVA con cualquier paquete de vídeo", "Entrega, como muy tarde, al día siguiente del evento", "Solo fotografía o más fotos: presupuesto individual"], "Precios sin IVA, más 19 % de IVA")},
+}

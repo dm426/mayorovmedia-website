@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "suite": "perf",
+    "type": "LAB (Lighthouse, simuliertes Throttling)",
+    "base": "https://mayorovmedia.com",
+    "label": "v1",
+    "date": "2026-12-20T00:44:10.220Z",
+    "lighthouse": "12.8.2",
+    "chrome": "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome",
+    "runs": 1,
+    "forms": [
+      "mobile"
+    ],
+    "note": "Labordaten, keine Felddaten. INP nicht messbar (Feldmetrik) → TBT als Labor-Proxy. Netzwerkpfad über Egress-Proxy der Testumgebung: TTFB/LCP gegenüber echten Nutzern tendenziell erhöht. Median aus 1 Läufen."
+  },
+  "rows": [
+    {
+      "page": "/eventfilm-frankfurt/",
+      "form": "mobile",
+      "runs": 1,
+      "errors": [],
+      "perf": 89,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "LCP": 3795,
+      "CLS": 0,
+      "TBT": 20,
+      "FCP": 930,
+      "SI": 2073.4285182015765,
+      "TTFB": 17.533999999999992,
+      "bytes": 868819,
+      "requests": 10,
+      "failedAudits": [
+        "largest-contentful-paint",
+        "interactive",
+        "largest-contentful-paint-element",
+        "uses-long-cache-ttl",
+        "render-blocking-resources",
+        "unused-css-rules",
+        "modern-image-formats",
+        "uses-responsive-images",
+        "cache-insight",
+        "forced-reflow-insight",
+        "image-delivery-insight",
+        "network-dependency-tree-insight",
+        "render-blocking-insight"
+      ],
+      "lcpElement": "main#main > article.panel > figure.lead-fig > img <img src=\"../assets/img/content/eventfilm-rooftop-sommerfest.jpg\" alt=\"Eventfilm Frankfurt\" width=\"2400\" height=\"1600\" fetchpriority=\"high\">"
+    },
+    {
+      "page": "/projekte/",
+      "form": "mobile",
+      "runs": 1,
+      "errors": [],
+      "perf": 84,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100,
+      "LCP": 4605,
+      "CLS": 0.003374446446104041,
+      "TBT": 0,
+      "FCP": 1080,
+      "SI": 1235.3125769401408,
+      "TTFB": 14.022999999999996,
+      "bytes": 1703509,
+      "requests": 15,
+      "failedAudits": [
+        "largest-contentful-paint",
+        "interactive",
+        "largest-contentful-paint-element",
+        "uses-long-cache-ttl",
+        "render-blocking-resources",
+        "unused-css-rules",
+        "modern-image-formats",
+        "uses-responsive-images",
+        "cache-insight",
+        "image-delivery-insight",
+        "lcp-discovery-insight",
+        "network-dependency-tree-insight",
+        "render-blocking-insight"
+      ],
+      "lcpElement": "article.panel > div.proj-grid > a.proj-card > img <img src=\"../assets/img/content/interview-dreh-lager-team.jpg\" alt=\"\" loading=\"eager\" width=\"1600\" height=\"900\">"
+    }
+  ]
+}

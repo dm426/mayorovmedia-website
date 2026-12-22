@@ -1,0 +1,48 @@
+{
+ "suite": "extra",
+ "base": "http://127.0.0.1:8102",
+ "label": "v2",
+ "date": "2026-12-20T12:40:51.821Z",
+ "results": [
+  {
+   "id": "E-01",
+   "title": "Individuelle Einstellungen speichern",
+   "expected": "Einstellungen zunächst zugeklappt, aufklappbar, nur Statistik aktiviert, gespeichert; im Testmodus kein echtes Analytics",
+   "actual": "vorher zugeklappt=true; nach Klick sichtbar=true; gespeichert={\"stats\":true}; Analytics würde laden=true; Drittanbieter-Requests=0",
+   "status": "Pass",
+   "evidence": "extra/E-01.jpg"
+  },
+  {
+   "id": "E-02",
+   "title": "Widerruf über „Cookie-Einstellungen“",
+   "expected": "Link öffnet Banner mit aktuellem Stand; „Nur notwendige“ widerruft; danach keine Messung mit Einwilligung",
+   "actual": "Banner wieder offen; Statistik vorher angehakt=true; danach stats=false; nächstes Ereignis consent=false; Drittanbieter-Requests=0",
+   "status": "Pass",
+   "evidence": "extra/E-02.jpg"
+  },
+  {
+   "id": "E-03",
+   "title": "Erneuter Besuch / andere Sprache",
+   "expected": "Kein erneutes Banner, gespeicherte Entscheidung gilt",
+   "actual": "Banner beim zweiten Seitenaufruf=false, im neuen Tab (EN)=false; stats=false",
+   "status": "Pass",
+   "evidence": ""
+  },
+  {
+   "id": "E-04",
+   "title": "Querformat Handy/Tablet",
+   "expected": "Kein horizontales Scrollen; Anfrage-Schritt bedienbar",
+   "actual": "phone-landscape /: scroll 844/844; phone-landscape /buchen/: scroll 844/844, Schritt 2 erreicht=true; phone-landscape /preise/: scroll 844/844; phone-landscape /projekte/: scroll 844/844; phone-landscape /en/booking/: scroll 844/844, Schritt 2 erreicht=true; tablet-landscape /: scroll 1024/1024; tablet-landscape /buchen/: scroll 1024/1024, Schritt 2 erreicht=true; tablet-landscape /preise/: scroll 1024/1024; tablet-landscape /projekte/: scroll 1024/1024; tablet-landscape /en/booking/: scroll 1024/1024, Schritt 2 erreicht=true",
+   "status": "Pass",
+   "evidence": "extra/E-04_*.jpg"
+  },
+  {
+   "id": "E-05",
+   "title": "Spamschutz der Anfrage",
+   "expected": "Honeypot/zu viele Links/Mengenbegrenzung: kein Versand (Links und Begrenzung mit Hinweis); normale Anfrage geht durch",
+   "actual": "Honeypot ausgefüllt: gesendet=0; 3 Links in der Nachricht: gesendet=0, Hinweis „Bitte senden Sie die Nachricht ohne Links. Unterlagen können Sie uns danach per E-Mail schicken.“; 5. Anfrage in einer Stunde: gesendet=0, Hinweis „Sie haben gerade mehrere Anfragen gesendet. Bitte rufen Sie uns an oder schreiben Sie eine E-Mail.“; Gegenprobe normal: gesendet=1, Bestätigung=true",
+   "status": "Pass",
+   "evidence": ""
+  }
+ ]
+}

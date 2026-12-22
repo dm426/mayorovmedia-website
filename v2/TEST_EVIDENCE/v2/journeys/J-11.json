@@ -1,0 +1,41 @@
+{
+  "id": "J-11",
+  "title": "Individuelles Imagefilmprojekt",
+  "entry": "/imagefilm-frankfurt/",
+  "goal": "Imagefilm ohne festen Termin anfragen",
+  "status": "Pass",
+  "interactions": 17,
+  "clicks": 8,
+  "inputs": 9,
+  "keys": 0,
+  "seconds": 7,
+  "sent": 1,
+  "checks": {
+    "vorauswahl": true,
+    "datumOptional": true,
+    "keinPreis": true,
+    "bestaetigt": true
+  },
+  "notes": "",
+  "error": null,
+  "jsErrors": [],
+  "steps": [
+    "Klick .page-side a.btn",
+    "Auswahl ev_area=rm",
+    "Haken consent"
+  ],
+  "payloadExcerpt": {
+    "subject": "Projektanfrage: Imagefilm / Recruitingvideo (MM-261220-ENKQ) [TEST]",
+    "Leistung": "Imagefilm / Recruitingvideo [imagefilm]",
+    "Paket": "–",
+    "Zusatzleistungen": "–",
+    "Summe netto laut Formular": "auf Anfrage",
+    "Offene Kostenpunkte": "–",
+    "Projekt": "Imagefilm für Website und Messe, 2 Minuten, Interviews mit Geschäftsführung\nErgebnis: –\nZeitraum: Frühjahr 2027\nBudget: noch offen",
+    "Datum": "offen",
+    "Zeit": "–",
+    "Einsatzort": "Frankfurt / Rhein-Main · Eschborn",
+    "Sprache": "de"
+  },
+  "screenshot": "journeys/J-11.jpg"
+}

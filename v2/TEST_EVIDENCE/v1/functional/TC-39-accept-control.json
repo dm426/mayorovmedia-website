@@ -1,0 +1,16 @@
+{
+  "tc": "TC-39",
+  "errors": [],
+  "dialogs": [],
+  "formApi": [],
+  "trackers": [
+    {
+      "t": "2026-12-20T00:47:07.194Z",
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5",
+      "phase": ""
+    }
+  ],
+  "blockedOther": [],
+  "formApiSeenByBrowser": 0,
+  "screenshot": "functional/TC-39-accept-control.jpg"
+}

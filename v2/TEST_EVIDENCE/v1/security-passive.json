@@ -1,0 +1,357 @@
+{
+  "meta": {
+    "suite": "security-passive",
+    "base": "https://mayorovmedia.com",
+    "label": "v1",
+    "date": "2026-12-20T00:38:40.977Z",
+    "note": "Nur passive GETs; keine Angriffe, kein Scannen von Pfaden.",
+    "tls": {
+      "protocol": "TLS 1.3",
+      "issuer": "CCR agent-proxy interception CA (production) 2026-08",
+      "subject": "mayorovmedia.com",
+      "validTo": "2027-12-20"
+    },
+    "httpRedirect": "301 → https://mayorovmedia.com/"
+  },
+  "findings": [
+    {
+      "sev": "medium",
+      "title": "Header fehlt: strict-transport-security",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "medium",
+      "title": "Header fehlt: content-security-policy",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "low",
+      "title": "Header fehlt: x-frame-options",
+      "detail": "auf 6/6 geprüften Seiten – Clickjacking-Schutz nur via CSP frame-ancestors möglich (nicht per <meta>); GitHub Pages erlaubt keine eigenen Header"
+    },
+    {
+      "sev": "low",
+      "title": "Header fehlt: referrer-policy",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "low",
+      "title": "Header fehlt: permissions-policy",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "low",
+      "title": "Header fehlt: x-content-type-options",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "info",
+      "title": "Header fehlt: cross-origin-opener-policy",
+      "detail": "auf 6/6 geprüften Seiten"
+    },
+    {
+      "sev": "medium",
+      "title": "Öffentlich einsehbarer Formular-Schlüssel im Quelltext",
+      "detail": "web3forms access key (JSON \"key\"): 393d…6da9 (auf 6 Seiten) – erlaubt Dritten, Anfragen im Namen der Site an das Postfach zu senden (Spam-Risiko); bei web3forms technisch so vorgesehen, Domain-Beschränkung im web3forms-Konto prüfen. NICHT verwendet."
+    },
+    {
+      "sev": "low",
+      "title": "Externes Skript ohne SRI",
+      "detail": "https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js"
+    },
+    {
+      "sev": "low",
+      "title": "Externes Skript ohne SRI",
+      "detail": "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+    },
+    {
+      "sev": "info",
+      "title": "target=_blank",
+      "detail": "alle mit rel=noopener oder keine vorhanden"
+    },
+    {
+      "sev": "info",
+      "title": "Mixed Content (http://-Ressourcen)",
+      "detail": "keine"
+    },
+    {
+      "sev": "info",
+      "title": "TLS",
+      "detail": "NICHT AUSSAGEKRÄFTIG: TLS wird in der Testumgebung von einem Egress-Proxy neu terminiert (Aussteller „CCR agent-proxy interception CA (production) 2026-08“). Zertifikat/Protokoll des Origins extern prüfen (z. B. SSL Labs)."
+    },
+    {
+      "sev": "info",
+      "title": "Messweg",
+      "detail": "Header über den Egress-Proxy der Testumgebung beobachtet. Ein Entfernen von Headern durch den Proxy ist nicht ausgeschlossen → fehlende Header (insb. HSTS) extern gegenprüfen (z. B. securityheaders.com / curl außerhalb)."
+    },
+    {
+      "sev": "info",
+      "title": "Sensible Dateien im veröffentlichten Docroot",
+      "detail": "keine (/home/user/mayorovmedia-website/docs)"
+    }
+  ],
+  "rows": [
+    {
+      "page": "/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "GitHub.com",
+        "x-powered-by": null
+      },
+      "metaCsp": null,
+      "metaReferrer": null,
+      "extScripts": [
+        {
+          "src": "https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js"
+        },
+        {
+          "src": "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+        }
+      ],
+      "plainScriptTags": [
+        "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+      ],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [
+        {
+          "name": "web3forms access key (JSON \"key\")",
+          "value": "393d…6da9"
+        },
+        {
+          "name": "GA Measurement ID (öffentlich, erwartbar)",
+          "value": "G-H5…VDC5"
+        }
+      ],
+      "forms": [
+        {
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "page": "/buchen/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "GitHub.com",
+        "x-powered-by": null
+      },
+      "metaCsp": null,
+      "metaReferrer": null,
+      "extScripts": [
+        {
+          "src": "https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js"
+        },
+        {
+          "src": "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+        }
+      ],
+      "plainScriptTags": [
+        "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+      ],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [
+        {
+          "name": "web3forms access key (JSON \"key\")",
+          "value": "393d…6da9"
+        },
+        {
+          "name": "GA Measurement ID (öffentlich, erwartbar)",
+          "value": "G-H5…VDC5"
+        }
+      ],
+      "forms": [
+        {
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "page": "/en/booking/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "GitHub.com",
+        "x-powered-by": null
+      },
+      "metaCsp": null,
+      "metaReferrer": null,
+      "extScripts": [
+        {
+          "src": "https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js"
+        },
+        {
+          "src": "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+        }
+      ],
+      "plainScriptTags": [
+        "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+      ],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [
+        {
+          "name": "web3forms access key (JSON \"key\")",
+          "value": "393d…6da9"
+        },
+        {
+          "name": "GA Measurement ID (öffentlich, erwartbar)",
+          "value": "G-H5…VDC5"
+        }
+      ],
+      "forms": [
+        {
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "page": "/es/reservar/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "GitHub.com",
+        "x-powered-by": null
+      },
+      "metaCsp": null,
+      "metaReferrer": null,
+      "extScripts": [
+        {
+          "src": "https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js"
+        },
+        {
+          "src": "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+        }
+      ],
+      "plainScriptTags": [
+        "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+      ],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [
+        {
+          "name": "web3forms access key (JSON \"key\")",
+          "value": "393d…6da9"
+        },
+        {
+          "name": "GA Measurement ID (öffentlich, erwartbar)",
+          "value": "G-H5…VDC5"
+        }
+      ],
+      "forms": [
+        {
+          "method": "post"
+        }
+      ]
+    },
+    {
+      "page": "/projekte/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "GitHub.com",
+        "x-powered-by": null
+      },
+      "metaCsp": null,
+      "metaReferrer": null,
+      "extScripts": [
+        {
+          "src": "https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js"
+        },
+        {
+          "src": "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+        }
+      ],
+      "plainScriptTags": [
+        "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+      ],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [
+        {
+          "name": "web3forms access key (JSON \"key\")",
+          "value": "393d…6da9"
+        },
+        {
+          "name": "GA Measurement ID (öffentlich, erwartbar)",
+          "value": "G-H5…VDC5"
+        }
+      ],
+      "forms": []
+    },
+    {
+      "page": "/datenschutz/",
+      "status": 200,
+      "headers": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-frame-options": null,
+        "referrer-policy": null,
+        "permissions-policy": null,
+        "x-content-type-options": null,
+        "cross-origin-opener-policy": null,
+        "server": "GitHub.com",
+        "x-powered-by": null
+      },
+      "metaCsp": null,
+      "metaReferrer": null,
+      "extScripts": [
+        {
+          "src": "https://www.freeprivacypolicy.com/public/cookie-consent/4.2.0/cookie-consent.js"
+        },
+        {
+          "src": "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+        }
+      ],
+      "plainScriptTags": [
+        "https://www.googletagmanager.com/gtag/js?id=G-H5TB2QVDC5"
+      ],
+      "blankNoopener": [],
+      "mixed": [],
+      "keys": [
+        {
+          "name": "web3forms access key (JSON \"key\")",
+          "value": "393d…6da9"
+        },
+        {
+          "name": "GA Measurement ID (öffentlich, erwartbar)",
+          "value": "G-H5…VDC5"
+        }
+      ],
+      "forms": []
+    }
+  ]
+}
