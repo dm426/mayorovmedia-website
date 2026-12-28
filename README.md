@@ -11,6 +11,7 @@ Veröffentlicht wird mit GitHub Pages aus dem Ordner `docs/` im Zweig `main`.
 | `i18n.py` | Startseite Spanisch, Navigation, Buchung, Formulare, Referenzen (DE/EN/ES) |
 | `pages.py` | Leistungsseiten, Fallbeispiele (Projekte), Ratgeber und Filmverzeichnis |
 | `faq.py` | Häufige Fragen in drei Sprachen |
+| `jobs.py` | Freelancer-Pool (`/freelancer-pool/`, `/en/freelancers/`, `/es/freelancers/`) – Regeln stehen oben in der Datei |
 | `reviews.json` | Kundenbewertungen der Startseite |
 | `static/` | Bilder, Schriften, Video, CSS, JavaScript (Quelle) |
 | `build.py` | Baut aus den Inhalten die fertigen Seiten |
@@ -170,3 +171,8 @@ Dritte Bewertung des Webdesign-Agenten: Schnitt 4,9 → 6,9 → 7,7 (Startseite 
 - Doppelte Überschrift auf der englischen und spanischen Eventfilm-Seite behoben (`VALUE_H2`).
 - Startseite: Abstand vor „Leistungen" und unter „Eindrücke" halbiert. Projektseiten am Handy: Faktenzeile kompakt (Bezeichnung links, Wert rechts).
 - **Kopfbild „Eventfilm Frankfurt“** (Dachterrasse, zwei gut erkennbare Gäste): von Daniel am 18.12.2026 freigegeben („ja, kann bleiben“) – nicht erneut nachfragen.
+
+## Stand 28.12.2026: Freelancer-Pool
+- Neue Seite für freie Kameraleute, Fotografen, Cutter und Assistenz (`jobs.py`), nur im Fußbereich unter „Mehr" verlinkt, in der Sitemap, drei Sprachen.
+- **Regel:** Nur ehrliche Angaben. Die Seite sagt offen, dass es ein Pool für projektweise Zusammenarbeit ist und keine feste Stelle. Keine erfundenen Stellen, keine JobPosting-Angaben für den allgemeinen Pool (Google erlaubt sie nur für konkrete offene Positionen). Konkreter Bedarf mit Termin und Ort = eigener Eintrag, erst dann JobPosting.
+- Bewerbungen gehen per Mail an die Kontaktadresse; kein Formular, keine Speicherung auf der Website.

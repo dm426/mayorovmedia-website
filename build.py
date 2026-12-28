@@ -18,6 +18,8 @@ from faq import FAQ, CATS
 from i18n import PATHS, HOME_SEO, ES, U, REFS, HR_FILM
 import pages_en, pages_es
 
+import jobs
+
 LOC = {"en": pages_en, "es": pages_es}
 import pages_extra_loc as XL
 
@@ -222,7 +224,7 @@ def arbeitsweise_href(lang, root):
 def footer(lang, root):
     t, u = T[lang], U[lang]
     services = "".join(f'<li><a href="{root}{lpath(lang, p["path"]).strip("/")}/">{e(loc_page(p, lang)["h1"])}</a></li>' for p in PAGES if p["kind"] == "leistung" and avail(p, lang))
-    more = "".join(f'<li><a href="{link(lang, root, tg)}">{n}</a></li>' for n, tg in u["foot_links"])
+    more = "".join(f'<li><a href="{link(lang, root, tg)}">{n}</a></li>' for n, tg in u["foot_links"] + [(jobs.FOOT[lang], jobs.PATHS[lang])])
     conf = {"key": W3F_KEY, "mail": EMAIL, "lang": lang, "close": LOOK[lang]["close"], "to_submit": LOOK[lang]["to_submit"], "msg": {k: u[k] for k in ("err", "err_fast", "err_links", "err_limit", "sending", "sum_none", "mail_hint")}}
     return f"""<footer class="foot">
   <div class="foot-in">
@@ -596,6 +598,33 @@ def faq_page(lang):
     return page(lang, u["faq_title"], u["faq_desc"], alts[lang], body, root, alts, extra)
 
 
+# ---------- Freelancer-Pool (jobs.py) ----------
+def jobs_page(lang):
+    """Seite für freie Mitarbeit. Bewusst ohne JobPosting-Angaben: es ist ein Pool, keine konkrete offene Stelle (siehe jobs.py)."""
+    j, u = jobs.TEXT[lang], U[lang]
+    root = "../" * jobs.PATHS[lang].count("/")
+    alts = {l: "/" + jobs.PATHS[l] for l in LANGS}
+    roles = "".join(f"<h3>{e(n)}</h3><p>{e(d)}</p>" for n, d in j["roles"])
+    terms = "".join(f"<dt>{e(k)}</dt><dd>{e(v)}</dd>" for k, v in j["terms"])
+    todo = "".join(f"<li>{e(x)}</li>" for x in j["apply_list"])
+    body = f"""<p class="crumb"><a href="{(root + PATHS[lang]["home"]) or "./"}">{u["home"]}</a></p>
+<h1>{e(j["h1"])}</h1>
+<p class="intro">{e(j["intro"])}</p>
+<h2>{e(j["note_h"])}</h2>
+<p>{e(j["note"])}</p>
+<h2>{e(j["roles_h"])}</h2>
+{roles}
+<h2>{e(j["terms_h"])}</h2>
+<dl class="facts">{terms}</dl>
+<h2>{e(j["apply_h"])}</h2>
+<p>{j["apply"]}</p>
+<ul>{todo}</ul>
+<p class="note left">{e(j["privacy"])}</p>
+<p class="note left">{j["stand"]}: {datetime.date.today().strftime("%d.%m.%Y")}</p>"""
+    return page(lang, j["title"] + " | Mayorov Media", j["desc"], alts[lang], body, root, alts,
+                ld(crumbs_ld([(u["home"], "/" + PATHS[lang]["home"]), (j["h1"], alts[lang])])))
+
+
 # ---------- Leistungsseiten, Fallbeispiele, Ratgeber (pages.py) ----------
 UI_DE = {
     "home": "Startseite", "projects": "Projekte", "guides": "Ratgeber", "more": "Weiterlesen", "faq": "Häufige Fragen",
@@ -943,6 +972,9 @@ def main():
         for kind, fn in (("home", home), ("book", booking), ("faq", faq_page)):
             write(PATHS[lang][kind] + "index.html", fn(lang))
             urls.append("/" + PATHS[lang][kind])
+    for lang in LANGS:
+        write(jobs.PATHS[lang] + "index.html", jobs_page(lang))
+        urls.append("/" + jobs.PATHS[lang])
     noidx = lambda h: h.replace('content="index, follow', 'content="noindex, follow')  # Rechtsseiten nicht in Google (Privatadresse)
     write("impressum/index.html", noidx(page("de", "Impressum | Mayorov Media", "Impressum von Mayorov Media, Frankfurt am Main.", "/impressum/", LEGAL["impressum"], "../")))
     ds = LEGAL["datenschutz"].replace("{{FORMULAR}}", LEGAL["formular_dienst" if W3F_KEY else "formular_mail"])
