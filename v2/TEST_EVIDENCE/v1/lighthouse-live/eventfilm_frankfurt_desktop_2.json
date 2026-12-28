@@ -1,0 +1,33 @@
+{
+  "url": "https://mayorovmedia.com/eventfilm-frankfurt/",
+  "form": "desktop",
+  "run": 2,
+  "perf": 99,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "LCP": 908.089,
+  "CLS": 0,
+  "TBT": 0,
+  "FCP": 288.089,
+  "SI": 502.52933761789126,
+  "TTFB": 41.48599999999999,
+  "bytes": 868813,
+  "requests": 10,
+  "lcpElement": "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,0,ARTICLE,3,FIGURE,0,IMG\",\"selector\":\"",
+  "failedAudits": [
+    "uses-long-cache-ttl",
+    "unused-css-rules",
+    "modern-image-formats",
+    "uses-responsive-images",
+    "cache-insight",
+    "forced-reflow-insight",
+    "image-delivery-insight",
+    "network-dependency-tree-insight",
+    "render-blocking-insight"
+  ],
+  "lhVersion": "12.8.2",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "warnings": [],
+  "secs": 12
+}

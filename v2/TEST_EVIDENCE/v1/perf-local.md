@@ -1,0 +1,41 @@
+# Performance (LABOR) – v1
+
+http://127.0.0.1:8101 · 2026-12-20T11:55:07.048Z · Lighthouse 12.8.2 · Labordaten, keine Felddaten. INP nicht messbar (Feldmetrik) → TBT als Labor-Proxy. Netzwerkpfad über Egress-Proxy der Testumgebung: TTFB/LCP gegenüber echten Nutzern tendenziell erhöht. Median aus 2 Läufen.
+
+| Seite | Profil | Perf | LCP ms | CLS | TBT ms | FCP ms | TTFB ms | KB | Req | A11y | BP | SEO | Läufe |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| / | mobile | 91 | 3455 | 0.000 | 66 | 1205 | 1 | 958 | 29 | 97 | 100 | 100 | 2 |
+| / | desktop | 99 | 1043 | 0.000 | 0 | 283 | 0 | 1126 | 29 | 97 | 100 | 100 | 2 |
+| /buchen/ | mobile | 99 | 2179 | 0.000 | 23 | 1054 | 1 | 313 | 10 | 97 | 100 | 100 | 2 |
+| /buchen/ | desktop | 100 | 463 | 0.000 | 0 | 303 | 1 | 313 | 10 | 97 | 100 | 100 | 2 |
+| /eventfilm-frankfurt/ | mobile | 82 | 4954 | 0.000 | 12 | 1204 | 0 | 930 | 10 | 100 | 100 | 100 | 2 |
+| /eventfilm-frankfurt/ | desktop | 99 | 924 | 0.000 | 0 | 304 | 1 | 930 | 10 | 100 | 100 | 100 | 2 |
+| /eventfotograf-frankfurt/ | mobile | 83 | 4765 | 0.002 | 8 | 1202 | 1 | 1759 | 20 | 100 | 100 | 100 | 2 |
+| /eventfotograf-frankfurt/ | desktop | 100 | 775 | 0.000 | 0 | 325 | 0 | 1759 | 20 | 100 | 100 | 100 | 2 |
+| /konferenz-video-frankfurt/ | mobile | 88 | 3905 | 0.000 | 15 | 1205 | 0 | 695 | 13 | 100 | 100 | 100 | 2 |
+| /konferenz-video-frankfurt/ | desktop | 100 | 764 | 0.000 | 0 | 324 | 1 | 695 | 13 | 100 | 100 | 100 | 2 |
+| /projekte/ | mobile | 76.5 | 7242 | 0.002 | 0 | 1054 | 0 | 1734 | 15 | 100 | 100 | 100 | 2 |
+| /projekte/ | desktop | 97 | 1305 | 0.000 | 0 | 325 | 0 | 1734 | 15 | 100 | 100 | 100 | 2 |
+| /en/ | mobile | 90.5 | 3528 | 0.000 | 57 | 1203 | 0 | 957 | 29 | 97 | 100 | 100 | 2 |
+| /en/ | desktop | 98.5 | 1045 | 0.000 | 0 | 285 | 0 | 1125 | 29 | 97 | 100 | 100 | 2 |
+| /es/ | mobile | 90 | 3528 | 0.000 | 90 | 1203 | 1 | 958 | 29 | 97 | 100 | 100 | 2 |
+| /es/ | desktop | 98 | 1045 | 0.000 | 0 | 285 | 1 | 1126 | 29 | 97 | 100 | 100 | 2 |
+
+## Audits < 0,9 (Vereinigung über Läufe)
+
+- / mobile: largest-contentful-paint, largest-contentful-paint-element, unsized-images, color-contrast, uses-long-cache-ttl, offscreen-images, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, forced-reflow-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- / desktop: unsized-images, color-contrast, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, forced-reflow-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /buchen/ mobile: color-contrast, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, forced-reflow-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /buchen/ desktop: color-contrast, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /eventfilm-frankfurt/ mobile: largest-contentful-paint, interactive, largest-contentful-paint-element, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /eventfilm-frankfurt/ desktop: uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /eventfotograf-frankfurt/ mobile: largest-contentful-paint, interactive, largest-contentful-paint-element, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, forced-reflow-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /eventfotograf-frankfurt/ desktop: uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /konferenz-video-frankfurt/ mobile: largest-contentful-paint, interactive, largest-contentful-paint-element, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight, forced-reflow-insight
+- /konferenz-video-frankfurt/ desktop: uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /projekte/ mobile: largest-contentful-paint, interactive, largest-contentful-paint-element, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, lcp-discovery-insight, network-dependency-tree-insight, render-blocking-insight
+- /projekte/ desktop: largest-contentful-paint, largest-contentful-paint-element, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, lcp-discovery-insight, network-dependency-tree-insight, render-blocking-insight
+- /en/ mobile: largest-contentful-paint, largest-contentful-paint-element, unsized-images, color-contrast, uses-long-cache-ttl, offscreen-images, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, forced-reflow-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /en/ desktop: unsized-images, color-contrast, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight
+- /es/ mobile: largest-contentful-paint, largest-contentful-paint-element, unsized-images, color-contrast, uses-long-cache-ttl, offscreen-images, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, forced-reflow-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight, max-potential-fid
+- /es/ desktop: unsized-images, color-contrast, uses-long-cache-ttl, render-blocking-resources, unminified-css, unminified-javascript, unused-css-rules, modern-image-formats, uses-text-compression, uses-responsive-images, cache-insight, document-latency-insight, forced-reflow-insight, image-delivery-insight, network-dependency-tree-insight, render-blocking-insight

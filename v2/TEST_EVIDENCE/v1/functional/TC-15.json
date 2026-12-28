@@ -1,0 +1,12 @@
+{
+  "tc": "TC-15",
+  "errors": [
+    "InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled"
+  ],
+  "dialogs": [],
+  "formApi": [],
+  "trackers": [],
+  "blockedOther": [],
+  "formApiSeenByBrowser": 0,
+  "screenshot": "functional/TC-15.jpg"
+}

@@ -1,0 +1,523 @@
+{
+  "meta": {
+    "suite": "crawl",
+    "mode": "status",
+    "base": "https://mayorovmedia.com",
+    "label": "v1",
+    "date": "2026-12-20T00:30:47.586Z",
+    "pages": 78,
+    "sitemapUrls": 67,
+    "robots": "ok",
+    "delayMs": 200,
+    "statusDist": {
+      "200": 78
+    },
+    "issueCounts": {}
+  },
+  "issues": [],
+  "extra": [
+    {
+      "url": "http://mayorovmedia.com/",
+      "status": 200,
+      "chain": [
+        "301→ https://mayorovmedia.com/"
+      ]
+    },
+    {
+      "url": "https://www.mayorovmedia.com/",
+      "status": 200,
+      "chain": [
+        "301→ https://mayorovmedia.com/"
+      ]
+    },
+    {
+      "url": "http://www.mayorovmedia.com/",
+      "status": 200,
+      "chain": [
+        "301→ https://mayorovmedia.com/"
+      ]
+    },
+    {
+      "url": "https://mayorovmedia.com/buchen",
+      "status": 200,
+      "chain": [
+        "301→ https://mayorovmedia.com/buchen/"
+      ]
+    },
+    {
+      "url": "https://mayorovmedia.com/does-not-exist-qa/",
+      "status": 404,
+      "chain": []
+    }
+  ],
+  "pages": [
+    {
+      "url": "/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/buchen/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/faq/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/booking/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/faq/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/reservar/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/preguntas-frecuentes/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/blog/interview-licht-seitlich/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/blog/gimbal-stativ-handkamera/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/blog/how-we-work-postproduktion/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/blog/eventfilm-in-48-stunden-ablauf/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/eventfilm-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/konferenz-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/eventfotograf-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/imagefilm-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/projekte/konferenz-aufzeichnung-medizin-gipfel/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/projekte/videodreh-klinik-op/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/projekte/recruitingfilm-geiger/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/projekte/interviewfilm-frankfurt-mainufer/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/projekte/ausstellungseroeffnung-museum-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/einblicke/eventtag-hinter-den-kulissen/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/projekte/eventfilm-same-day-edit-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/ratgeber/interview-video-unternehmen/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/ratgeber/konferenz-filmen-checkliste/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/ratgeber/eventvideo-verwendungen/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/ratgeber/eventfilm-kosten/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/videograf-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/eventfilm-rhein-main/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/projekte/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/ratgeber/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/event-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/conference-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/event-photographer-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/corporate-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/projects/conference-recording-medical-summit/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/projects/hospital-video-shoot/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/projects/recruiting-video-geiger/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/projects/interview-film-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/projects/exhibition-opening-museum-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/insights/event-day-behind-the-scenes/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/projects/same-day-edit-event-video-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/guides/corporate-interview-video/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/guides/filming-a-conference-checklist/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/guides/event-video-uses/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/guides/event-video-cost/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/projects/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/guides/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/video-de-eventos-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/video-de-conferencias-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/fotografo-de-eventos-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/video-corporativo-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/proyectos/grabacion-conferencia-cumbre-medica/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/proyectos/rodaje-hospital-quirofano/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/proyectos/video-reclutamiento-geiger/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/proyectos/video-entrevista-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/proyectos/inauguracion-exposicion-museo-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/entre-bastidores/dia-de-evento/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/proyectos/video-de-evento-el-mismo-dia-frankfurt/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/guias/video-entrevista-para-empresas/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/guias/grabar-una-conferencia-lista/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/guias/usos-del-video-de-evento/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/guias/cuanto-cuesta-un-video-de-evento/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/proyectos/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/guias/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/blog/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/buchen/?paket=2h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/buchen/?paket=4h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/buchen/?paket=8h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/datenschutz/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/impressum/",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/booking/?paket=2h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/booking/?paket=4h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/en/booking/?paket=8h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/reservar/?paket=2h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/reservar/?paket=4h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/es/reservar/?paket=8h",
+      "status": 200,
+      "chain": [],
+      "ct": "text/html; charset=utf-8"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "J-05",
+  "title": "Konferenz mit parallelen Bühnen",
+  "entry": "/konferenz-video-frankfurt/",
+  "goal": "Komplettaufzeichnung 3 Bühnen anfragen",
+  "status": "Pass",
+  "interactions": 23,
+  "clicks": 12,
+  "inputs": 11,
+  "keys": 0,
+  "seconds": 10,
+  "sent": 1,
+  "checks": {
+    "eventartVorbelegt": true,
+    "keinErfundenerPreis": true,
+    "buehnenInMail": true,
+    "bestaetigt": true
+  },
+  "notes": "",
+  "error": null,
+  "jsErrors": [],
+  "steps": [
+    "Klick .page-side a.btn",
+    "Haken conf_scope=full",
+    "Haken conf_scope=highlight",
+    "Haken extras=livestream",
+    "Haken ev_multi",
+    "Auswahl ev_area=rm",
+    "Haken consent"
+  ],
+  "payloadExcerpt": {
+    "subject": "Projektanfrage: Konferenzaufzeichnung (MM-261220-2UZ9) [TEST]",
+    "Leistung": "Konferenzaufzeichnung [konferenz]",
+    "Paket": "–",
+    "Zusatzleistungen": "Livestream [livestream]",
+    "Summe netto laut Formular": "auf Anfrage",
+    "Offene Kostenpunkte": "Livestream, Mehrtägiges Event",
+    "Konferenz": "Highlightfilm, Vollständige Aufzeichnung der Vorträge · Bühnen: 3 · Vorträge: 24",
+    "Datum": "2027-03-20 bis 2027-03-21 (mehrtägig)",
+    "Zeit": "–",
+    "Einsatzort": "Frankfurt / Rhein-Main · Kap Europa, Frankfurt am Main",
+    "Sprache": "de"
+  },
+  "screenshot": "journeys/J-05.jpg"
+}

@@ -1,0 +1,68 @@
+- main:
+  - article:
+    - paragraph:
+      - link "Startseite":
+        - /url: ../
+    - heading "Projekt anfragen" [level=1]
+    - paragraph: In wenigen Schritten zu Ihrer unverbindlichen Anfrage. Wir prüfen die Verfügbarkeit und melden uns mit einem Angebot. Ein Auftrag entsteht erst, wenn Sie unser Angebot bestätigen.
+    - list "Fortschritt":
+      - listitem: 1 Leistung
+      - listitem: 2 Umfang
+      - listitem: 3 Extras
+      - listitem: 4 Event
+      - listitem: 5 Kontakt
+      - listitem: 6 Prüfen
+    - paragraph: "Schritt 2 von 6: Umfang"
+    - paragraph: Felder mit * sind Pflichtfelder.
+    - heading "Umfang" [level=2]
+    - group "Paket wählen *":
+      - text: Paket wählen *
+      - radio "Kompakt 890 € 2 Std. Drehzeit Full HD-Qualität Keine Korrekturrunde"
+      - strong: Kompakt
+      - text: 890 €
+      - list:
+        - listitem: 2 Std. Drehzeit
+        - listitem: Full HD-Qualität
+        - listitem: Keine Korrekturrunde
+      - radio "Halbtag 1.490 € 4 Std. Drehzeit 4K-Qualität 2 Korrekturrunden"
+      - strong: Halbtag
+      - text: 1.490 €
+      - list:
+        - listitem: 4 Std. Drehzeit
+        - listitem: 4K-Qualität
+        - listitem: 2 Korrekturrunden
+      - radio "Ganztag 1.990 € 8 Std. Drehzeit 4K-Qualität 3 Korrekturrunden"
+      - strong: Ganztag
+      - text: 1.990 €
+      - list:
+        - listitem: 8 Std. Drehzeit
+        - listitem: 4K-Qualität
+        - listitem: 3 Korrekturrunden
+      - radio "Individuelle Drehdauer Preis auf Anfrage Mehr als 8 Stunden oder ein anderer Ablauf – Preis auf Anfrage."
+      - strong: Individuelle Drehdauer
+      - text: Preis auf Anfrage Mehr als 8 Stunden oder ein anderer Ablauf – Preis auf Anfrage.
+    - paragraph: Die Drehzeit ist die Zeit, in der wir vor Ort filmen. Dauert Ihr Event länger, klären wir Mehrstunden mit Ihnen (Preis auf Anfrage).
+    - button "Zurück"
+    - button "Weiter"
+    - button "Auswahl teilen"
+    - complementary "Ihre Auswahl":
+      - heading "Ihre Auswahl" [level=2]
+      - term: Leistung
+      - definition: Eventfilm
+      - term: Paket
+      - definition: noch offen
+      - term: Zusatzleistungen
+      - definition: keine
+      - term: Datum
+      - definition: noch offen
+      - term: Ort
+      - definition: noch offen
+      - paragraph:
+        - text: Summe netto
+        - strong: Preis auf Anfrage
+      - paragraph: Preis auf Anfrage – Sie erhalten ein Angebot
+      - paragraph: Alle Preise netto zzgl. 19 % MwSt. Fahrtkosten außerhalb von Frankfurt/Rhein-Main und Zusatzleistungen ohne Preis nennen wir Ihnen vorab im Angebot.
+      - paragraph:
+        - text: Lieber erst kurz sprechen?
+        - link "+49 176 2266 2285":
+          - /url: tel:+4917622662285

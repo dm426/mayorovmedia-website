@@ -1,0 +1,42 @@
+TC-01 Pass           Einstieg Kompakt → richtiges Paket
+TC-02 Pass           Einstieg Halbtag → richtiges Paket
+TC-03 Pass           Einstieg Ganztag → richtiges Paket
+TC-04 Pass           Mehrfacher Paketwechsel → Preis korrekt
+TC-05 Pass           Fotos an/aus → Aufpreis korrekt
+TC-06 Pass           Vergangenes Datum → verständliche Validierung
+TC-07 Fail           Kurzfristiges Event (morgen) → sinnvolle Behandlung
+TC-08 Fail           Leeres Formular → Pflichtfelder markiert
+TC-09 Pass           Ungültige E-Mail → verständlicher Fehler
+TC-10 Pass           Internationale Telefonnummer → akzeptiert
+TC-11 Pass           Sonderzeichen / lange Eingaben → keine Fehler
+TC-12 Pass           Fehlende Datenschutz-Bestätigung → Validierung
+TC-13 Pass           Mehrfaches Absenden → keine Duplikate
+TC-14 Pass           Netzwerkfehler → Fehlermeldung, Daten erhalten
+TC-15 Fail           Sprachwechsel → Daten erhalten
+TC-16 Fail           Zurück-Navigation → Daten erhalten
+TC-17 Pass           Testanfrage → korrekte Bestätigung, Daten = Zusammenfassung
+TC-18 Pass           Tastaturbedienung → alle Elemente erreichbar
+TC-19 Pass           Ungültiger Paketparameter → sicherer Standard
+TC-20 Pass           Mobile Ansicht (Chromium-Emulation iPhone 13, 390×664) → keine Überlagerung
+TC-21 Fail           Manipulierter Preis (DOM) → nicht übernommen
+TC-22 Fail           Außerhalb Einsatzgebiet (Hamburg) → individuelle Kalkulation
+TC-23 Fail           Event über Mitternacht (22:00–02:00) → Datum/Dauer logisch
+TC-24 Fail           Nur Fotografie → kein Videopaket nötig
+TC-25 Fail           Konferenz → relevante Felder
+TC-26 Fail           Individuelles Projekt → kein erfundener Preis
+TC-27 Fail           Mehrtägiges Event → korrekte Behandlung
+TC-28 Pass           Unbekannte Location → Anfrage möglich
+TC-29 Fail           Unbekannte Zusatzkosten → klarer Hinweis
+TC-30 Not applicable Dienstleistungswechsel → keine unpassenden Extras
+TC-31 Pass           Sechs Preiskombinationen → Soll-Werte
+TC-32 Pass           Übermittlung DE → Bestätigung in der Sprache
+TC-33 Pass           Übermittlung EN → Bestätigung in der Sprache
+TC-34 Pass           Übermittlung ES → Bestätigung in der Sprache
+TC-35 Pass           Browser-Neuladen → definiertes Verhalten
+TC-36 Fail           Einstieg von Leistungsseite → passende Vorauswahl
+TC-37 Pass           Navigationslinks (Header/Footer/Sprache) → korrekte Ziele
+TC-38 Blocked        Referenzvideos → Wiedergabe funktioniert
+TC-39 Pass           Cookies ablehnen → kein unzulässiges Tracking
+TC-40 Pass           Testumgebung → keine produktiven Nebenwirkungen
+
+ { Pass: 25, Fail: 13, 'Not applicable': 1, Blocked: 1 }

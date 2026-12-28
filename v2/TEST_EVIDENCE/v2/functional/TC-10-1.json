@@ -1,0 +1,42 @@
+{
+  "tc": "TC-10",
+  "errors": [],
+  "dialogs": [],
+  "formApi": [
+    {
+      "t": "2026-12-20T12:30:01.111Z",
+      "method": "GET",
+      "url": "http://127.0.0.1:8102/assets/mock/submit-ok.json?t=1797769801109&d=%7B%22subject%22%3A%22Projektanfrage%3A%20Eventfilm%20%E2%80%93%20Halbtag%20(MM-261220-FX1Y)%20%5BTEST%5D%22%2C%22from_name%22%3A%22Website%20mayorovmedia.com%22%2C%22Vorgangsnummer%22%3A%22MM-261220-FX1Y%22%2C%22Leistung%22%3A%22Eventfilm%20%5Beventfilm%5D%22%2C%22Paket%22%3A%22Halbtag%20%5B4h%5D%2C%204%20Std.%20Drehzeit%22%2C%22Zusatzleistungen%22%3A%22%E2%80%93%22%2C%22Summe%20netto%20laut%20Formular%22%3A%221490%20EUR%22%2C%22Summe%20brutto%20laut%20Formular%22%3A%221773.10%20EUR%20(inkl.%2019%20%25%20MwSt.)%22%2C%22Preishinweis%22%3A%22Im%20Browser%20berechnet%2C%20nicht%20verbindlich%20%E2%80%93%20Preis%20anhand%20der%20Paketkennung%20pr%C3%BCfen.%22%2C%22Offene%20Kostenpunkte%22%3A%22%E2%80%93%22%2C%22Event%22%3A%22Konferenz%20%2F%20Kongress%22%2C%22Datum%22%3A%222027-02-18%22%2C%22Zeit%22%3A%2218%3A00%E2%80%93%3F%22%2C%22Einsatzort%22%3A%22Frankfurt%20%2F%20Rhein-Main%20%C2%B7%20Kap%20Europa%2C%20Osloer%20Str.%205%2C%2060327%20Frankfurt%20am%20Main%22%2C%22Teilnehmer%22%3A%22%E2%80%93%22%2C%22Name%22%3A%22QA%20Test%20(automatisiert%20%E2%80%93%20bitte%20ignorieren)%22%2C%22Firma%22%3A%22QA%20Test%20GmbH%22%2C%22email%22%3A%22qa-test%40example.com%22%2C%22Telefon%22%3A%22%2B44%2020%207946%200958%22%2C%22Nachricht%22%3A%22Automatisierter%20QA-Test.%20Kein%20echter%20Auftrag.%22%2C%22Sprache%22%3A%22de%22%2C%22Seite%22%3A%22%2Fbuchen%2F%22%2C%22Hinweis%22%3A%22Unverbindliche%20Anfrage%20(V2-Prozess).%20Verf%C3%BCgbarkeit%20pr%C3%BCfen%2C%20Angebot%20senden.%22%7D",
+      "mode": "success",
+      "fields": {
+        "subject": "Projektanfrage: Eventfilm – Halbtag (MM-261220-FX1Y) [TEST]",
+        "from_name": "Website mayorovmedia.com",
+        "Vorgangsnummer": "MM-261220-FX1Y",
+        "Leistung": "Eventfilm [eventfilm]",
+        "Paket": "Halbtag [4h], 4 Std. Drehzeit",
+        "Zusatzleistungen": "–",
+        "Summe netto laut Formular": "1490 EUR",
+        "Summe brutto laut Formular": "1773.10 EUR (inkl. 19 % MwSt.)",
+        "Preishinweis": "Im Browser berechnet, nicht verbindlich – Preis anhand der Paketkennung prüfen.",
+        "Offene Kostenpunkte": "–",
+        "Event": "Konferenz / Kongress",
+        "Datum": "2027-02-18",
+        "Zeit": "18:00–?",
+        "Einsatzort": "Frankfurt / Rhein-Main · Kap Europa, Osloer Str. 5, 60327 Frankfurt am Main",
+        "Teilnehmer": "–",
+        "Name": "QA Test (automatisiert – bitte ignorieren)",
+        "Firma": "QA Test GmbH",
+        "email": "qa-test@example.com",
+        "Telefon": "+44 20 7946 0958",
+        "Nachricht": "Automatisierter QA-Test. Kein echter Auftrag.",
+        "Sprache": "de",
+        "Seite": "/buchen/",
+        "Hinweis": "Unverbindliche Anfrage (V2-Prozess). Verfügbarkeit prüfen, Angebot senden."
+      }
+    }
+  ],
+  "trackers": [],
+  "blockedOther": [],
+  "formApiSeenByBrowser": 1,
+  "screenshot": "functional/TC-10-1.jpg"
+}

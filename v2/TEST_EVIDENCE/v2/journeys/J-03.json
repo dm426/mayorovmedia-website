@@ -1,0 +1,42 @@
+{
+  "id": "J-03",
+  "title": "Nur Fotograf",
+  "entry": "/eventfotograf-frankfurt/",
+  "goal": "Reine Eventfotografie anfragen",
+  "status": "Pass",
+  "interactions": 17,
+  "clicks": 8,
+  "inputs": 9,
+  "keys": 0,
+  "seconds": 7,
+  "sent": 1,
+  "checks": {
+    "vorauswahlFoto": true,
+    "keinVideopaket": true,
+    "preisAufAnfrage": true,
+    "bestaetigt": true,
+    "umfangInMail": true
+  },
+  "notes": "",
+  "error": null,
+  "jsErrors": [],
+  "steps": [
+    "Klick .page-side a.btn",
+    "Auswahl ev_area=rm",
+    "Haken consent"
+  ],
+  "payloadExcerpt": {
+    "subject": "Projektanfrage: Eventfotografie (MM-261220-MEPG) [TEST]",
+    "Leistung": "Eventfotografie [fotografie]",
+    "Paket": "–",
+    "Zusatzleistungen": "–",
+    "Summe netto laut Formular": "auf Anfrage",
+    "Offene Kostenpunkte": "–",
+    "Foto-Umfang": "Abendveranstaltung, ca. 150 Gäste, Bühnenprogramm und Networking",
+    "Datum": "2027-01-19",
+    "Zeit": "19:00–?",
+    "Einsatzort": "Frankfurt / Rhein-Main · Offenbach am Main",
+    "Sprache": "de"
+  },
+  "screenshot": "journeys/J-03.jpg"
+}

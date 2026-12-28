@@ -1,0 +1,17 @@
+J-01 Pass     Zweistündiger Eventfilm · 18 Interaktionen
+J-02 Pass     Ganztägiges Event · 17 Interaktionen
+J-03 Pass     Nur Fotograf · 17 Interaktionen
+J-04 Pass     Foto + Video · 18 Interaktionen
+J-05 Pass     Konferenz mit parallelen Bühnen · 23 Interaktionen
+J-06 Pass     Mehrtägiges Event · 17 Interaktionen
+J-07 Pass     Unbekannte Location · 17 Interaktionen
+J-08 Pass     Englischsprachiger Kunde · 18 Interaktionen
+J-09 Pass     Spanischsprachiger Kunde · 19 Interaktionen
+J-10 Pass     Außerhalb Einsatzgebiet · 14 Interaktionen
+J-11 Pass     Individuelles Imagefilmprojekt · 17 Interaktionen
+J-12 Pass     Interne Budgetfreigabe · 4 Interaktionen
+J-13 Pass     Nur Smartphone (iPhone 13, Emulation) · 16 Interaktionen
+J-14 Pass     Nur Tastatur · 89 Interaktionen
+J-15 Partial  Screenreader (strukturell) · 3 Interaktionen
+J-16 Pass     Langsame / instabile Verbindung · 15 Interaktionen
+{ Pass: 15, Partial: 1 }
